@@ -342,7 +342,7 @@ export interface Homepage {
       }[]
     | null;
   /**
-   * Drag to reorder cards within each column.
+   * Drag to set the card order used by the homepage.
    */
   cards?:
     | {
@@ -379,6 +379,9 @@ export interface Homepage {
               | '/images/projects/touch-grass.gif'
             )
           | null;
+        /**
+         * Saved for the original three-column layout.
+         */
         column: 'left' | 'middle' | 'right';
         aspect: '1' | '3/2' | '4/3' | '16/15' | '16/9' | 'auto';
         id?: string | null;

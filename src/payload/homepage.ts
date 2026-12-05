@@ -53,7 +53,7 @@ export const homepage: GlobalConfig = {
       name: "cards",
       label: "Project cards",
       type: "array",
-      admin: { initCollapsed: true, description: "Drag to reorder cards within each column." },
+      admin: { initCollapsed: true, description: "Drag to set the card order used by the homepage." },
       fields: [
         { name: "title", type: "text", required: true },
         { name: "tag", type: "text" },
@@ -69,7 +69,14 @@ export const homepage: GlobalConfig = {
         },
         // Keep the previous asset reference through the preview rollout.
         { name: "image", type: "select", options: thumbnails, admin: { hidden: true } },
-        { name: "column", type: "select", options: [...projectColumns], required: true, defaultValue: "left" },
+        {
+          name: "column",
+          type: "select",
+          options: [...projectColumns],
+          required: true,
+          defaultValue: "left",
+          admin: { description: "Saved for the original three-column layout." },
+        },
         { name: "aspect", label: "Thumbnail aspect ratio", type: "select", options: [...imageAspects], required: true, defaultValue: "4/3" },
       ],
     },

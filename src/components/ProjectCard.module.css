@@ -2,7 +2,7 @@
   -webkit-text-fill-color: inherit;
   background-image: none;
   background-clip: border-box;
-  border-radius: 4px;
+  border-radius: var(--radius-media);
   flex-flow: row;
   max-width: none;
   margin-bottom: 0;
@@ -22,10 +22,10 @@
 
 .media {
   width: 100%;
-  margin-bottom: 10px;
-  border-radius: 4px;
+  margin-bottom: var(--media-caption-gap);
+  border-radius: var(--radius-media);
   overflow: hidden;
-  background-color: #faf0d9;
+  background-color: var(--color-image-placeholder);
   position: relative;
 }
 
@@ -34,7 +34,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-radius: 4px;
+  border-radius: var(--radius-media);
   opacity: 0;
   transition: opacity 0.6s ease;
 }
@@ -76,35 +76,35 @@
 
 .title {
   opacity: 1;
-  color: var(--black);
+  color: var(--color-text);
   letter-spacing: 0.2px;
   margin-top: 0;
   margin-bottom: 0;
-  font-size: 15px;
-  font-weight: 400;
-  line-height: 19.5px;
+  font-size: var(--type-body-size);
+  font-weight: var(--weight-regular);
+  line-height: var(--type-body-leading);
   text-decoration: none;
 }
 
 .tag {
   opacity: 0.6;
-  color: var(--black);
+  color: var(--color-text);
   letter-spacing: 0.5px;
   margin-top: 0;
   margin-bottom: 0;
-  font-size: 15px;
-  font-weight: 400;
-  line-height: 19.5px;
+  font-size: var(--type-body-size);
+  font-weight: var(--weight-regular);
+  line-height: var(--type-body-leading);
 }
 
 .award {
   opacity: 0.8;
-  color: var(--award);
+  color: var(--color-award);
   letter-spacing: 0.5px;
   margin-top: 5px;
   margin-bottom: 0;
-  font-size: 14px;
-  font-weight: 400;
+  font-size: var(--type-label-size);
+  font-weight: var(--weight-regular);
   line-height: 15.6px;
 }
 

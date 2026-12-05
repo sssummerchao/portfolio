@@ -1,18 +1,18 @@
 .page {
   min-height: 100%;
   position: relative;
-  background-color: #fffbf4 !important;
+  background-color: var(--color-canvas) !important;
 }
 
 .home {
   z-index: 7777;
-  color: var(--black);
+  color: var(--color-text);
   background-color: transparent;
   margin-left: 16px;
   padding: 4px 8px;
-  font-size: 15px;
-  font-weight: 400;
-  line-height: 19.5px;
+  font-size: var(--type-body-size);
+  font-weight: var(--weight-regular);
+  line-height: var(--type-body-leading);
   transition: transform 0.15s;
   display: inline-block;
   position: fixed;
@@ -25,7 +25,7 @@
 
 .content {
   min-height: 100%;
-  background-color: #fffbf4 !important;
+  background-color: var(--color-canvas) !important;
 }
 
 .srOnly {

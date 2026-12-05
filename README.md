@@ -35,12 +35,18 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
 
+## Portfolio styles
+
+See the [portfolio style guide](STYLE_GUIDE.md) for the current palette, typography, layout, and media conventions.
+
 ## Payload pilot
 
 With the pilot enabled, **Homepage** in Payload controls the intro, contact
 links, and project cards. The homepage migration imports the 17 existing cards
 and carries over the first pilot's saved Ambient Co-Presence title. To reorder
-cards, drag them in the list. A card's column still determines where it appears.
+cards, drag them in the list. The balanced grid starts with that order and can
+swap cards within a row to fit their heights. The Column field retains the
+original placement.
 Open a card and use **Card image** to upload a GIF, JPEG, PNG, or WebP, or choose
 a file from **Media**. The field shows the attached image. The media migration
 registers the original thumbnails from `public/images/projects` and attaches
