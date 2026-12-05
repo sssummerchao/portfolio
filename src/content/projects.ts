@@ -15,6 +15,7 @@ export type PortfolioCard = {
   award?: string;
   /** Local path under /public once assets are downloaded */
   image: string;
+  imageAlt?: string;
   link: ProjectLink;
   column: (typeof projectColumns)[number];
   /** Grid media aspect — left/middle use 4/3; right uses 16/15 to even column bottoms */

@@ -40,15 +40,17 @@ export function ProjectCard({ project }: Props) {
   const inner = (
     <div className={styles.item}>
       <div className={mediaClass}>
-        {/* eslint-disable-next-line @next/next/no-img-element -- GIFs need native img */}
-        <img
-          ref={imgRef}
-          className={imageClass}
-          src={project.image}
-          alt=""
-          loading="lazy"
-          onLoad={handleLoad}
-        />
+        {project.image ? (
+          // eslint-disable-next-line @next/next/no-img-element -- Preserve original animated GIFs
+          <img
+            ref={imgRef}
+            className={imageClass}
+            src={project.image}
+            alt={project.imageAlt ?? ""}
+            loading="lazy"
+            onLoad={handleLoad}
+          />
+        ) : null}
       </div>
       <h3 className={styles.title}>{project.title}</h3>
       {project.tag ? <h3 className={styles.tag}>{project.tag}</h3> : null}

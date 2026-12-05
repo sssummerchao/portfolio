@@ -1,7 +1,9 @@
 import { postgresAdapter } from "@payloadcms/db-postgres";
 import { join } from "node:path";
 import { buildConfig } from "payload";
+import { blobStorage } from "./payload/blob-storage.ts";
 import { homepage } from "./payload/homepage.ts";
+import { media } from "./payload/media.ts";
 
 const databaseUrl = process.env.DATABASE_URL;
 if (
@@ -16,6 +18,7 @@ export default buildConfig({
   admin: {
     user: "users",
     importMap: {
+      baseDir: join(process.cwd(), "src"),
       importMapFile: join(process.cwd(), "src/app/(payload)/admin/importMap.js"),
     },
   },
@@ -25,7 +28,8 @@ export default buildConfig({
     migrationDir: join(process.cwd(), "src/migrations"),
   }),
   graphQL: { disable: true },
-  collections: [{ slug: "users", auth: true, fields: [] }],
+  plugins: [blobStorage],
+  collections: [{ slug: "users", auth: true, fields: [] }, media],
   globals: [
     homepage,
     {

@@ -15,7 +15,7 @@ async function getHomepage() {
       import("@/payload.config"),
     ]);
     const payload = await getPayload({ config });
-    const homepage = await payload.findGlobal({ slug: "homepage", overrideAccess: true });
+    const homepage = await payload.findGlobal({ slug: "homepage", depth: 1, overrideAccess: true });
     return homepage.name ? homepage : undefined;
   } catch {
     console.error("Could not load the homepage from Payload.");
@@ -36,16 +36,21 @@ export default async function Home() {
       }
     : homeIntro;
   const cards = homepage
-    ? (homepage.cards ?? []).map<PortfolioCard>(({ id, href, title, tag, award, image, column, aspect }, index) => ({
-        id: id ?? String(index),
-        title,
-        tag: tag ?? "",
-        award: award ?? undefined,
-        image,
-        column,
-        aspect,
-        link: { kind: /^https?:/i.test(href) ? "external" : "internal", href },
-      }))
+    ? (homepage.cards ?? []).map<PortfolioCard>((card, index) => {
+        const { id, href, title, tag, award, image, media, column, aspect } = card;
+        const selectedMedia = typeof media === "object" ? media : null;
+        return {
+          id: id ?? String(index),
+          title,
+          tag: tag ?? "",
+          award: award ?? undefined,
+          image: selectedMedia?.sourcePath ?? selectedMedia?.url ?? image ?? "",
+          imageAlt: selectedMedia?.alt ?? "",
+          column,
+          aspect,
+          link: { kind: /^https?:/i.test(href) ? "external" : "internal", href },
+        };
+      })
     : projects;
   return (
     <div>

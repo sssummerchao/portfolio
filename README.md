@@ -41,7 +41,16 @@ With the pilot enabled, **Homepage** in Payload controls the intro, contact
 links, and project cards. The homepage migration imports the 17 existing cards
 and carries over the first pilot's saved Ambient Co-Presence title. To reorder
 cards, drag them in the list. A card's column still determines where it appears.
-The thumbnail dropdown uses the original files in `public/images/projects`.
+Open a card and use **Card image** to upload a GIF, JPEG, PNG, or WebP, or choose
+a file from **Media**. The field shows the attached image. The media migration
+registers the original thumbnails from `public/images/projects` and attaches
+the corresponding file to each existing card.
+
+Connect a public Vercel Blob store to the Preview environment. Vercel supplies
+`BLOB_STORE_ID` and authenticates the server through OIDC. Payload signs a
+short-lived URL for each image, and the browser sends the image directly to
+Blob. Use the store for portfolio images intended to be published. Each image
+can be up to 25 MiB. No static read-write token is needed.
 
 The deployed public site reads the repository content while the pilot is
 limited to local development and protected previews.
@@ -61,6 +70,10 @@ Apply migrations to the dedicated pilot database before starting the local app o
 PAYLOAD_CONFIG_PATH=src/payload.config.ts npm exec -- payload --disable-transpile migrate
 npm run dev
 ```
+
+For the hosted preview database, run `npm run migrate:preview`. When prompted,
+paste the connection URL for the Neon branch used by the preview and press
+Return. The command hides the input and does not change `.env.local`.
 
 Open `/admin` and select **Homepage**. Check the imported bio, links, and card
 order. Save a test edit, refresh the homepage, and verify the change and the

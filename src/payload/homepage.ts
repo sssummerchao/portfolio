@@ -59,7 +59,16 @@ export const homepage: GlobalConfig = {
         { name: "tag", type: "text" },
         { name: "award", type: "text" },
         { name: "href", label: "Destination", type: "text", required: true, validate: validateHref },
-        { name: "image", label: "Thumbnail", type: "select", options: thumbnails, required: true },
+        {
+          name: "media",
+          label: "Card image",
+          type: "upload",
+          relationTo: "media",
+          required: true,
+          admin: { description: "Upload an image or select one from the Media library." },
+        },
+        // Keep the previous asset reference through the preview rollout.
+        { name: "image", type: "select", options: thumbnails, admin: { hidden: true } },
         { name: "column", type: "select", options: [...projectColumns], required: true, defaultValue: "left" },
         { name: "aspect", label: "Thumbnail aspect ratio", type: "select", options: [...imageAspects], required: true, defaultValue: "4/3" },
       ],

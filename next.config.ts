@@ -1,7 +1,9 @@
 import { withPayload } from "@payloadcms/next/withPayload";
 import type { NextConfig } from "next";
+import { getBlobOrigin } from "./src/payload/blob-store";
 
 const isDev = process.env.NODE_ENV === "development";
+const blobOrigin = getBlobOrigin();
 
 /**
  * CSP is intentionally strict for a static portfolio.
@@ -13,7 +15,7 @@ const contentSecurityPolicy = [
   "object-src 'none'",
   "frame-ancestors 'none'",
   "form-action 'self'",
-  "img-src 'self' data: blob: https://i.ytimg.com https://img.youtube.com",
+  `img-src 'self' data: blob: https://i.ytimg.com https://img.youtube.com${blobOrigin ? ` ${blobOrigin}` : ""}`,
   "media-src 'self' blob:",
   "font-src 'self'",
   // Next.js injects inline scripts/styles; nonces can tighten this later
@@ -59,6 +61,18 @@ const nextConfig: NextConfig = {
       {
         source: "/:path*",
         headers: securityHeaders,
+      },
+      {
+        source: "/admin/:path*",
+        headers: [
+          {
+            key: "Content-Security-Policy",
+            value: contentSecurityPolicy.replace(
+              "connect-src 'self'",
+              "connect-src 'self' https://vercel.com/api/blob https://vercel.com/api/blob/",
+            ),
+          },
+        ],
       },
     ];
   },
