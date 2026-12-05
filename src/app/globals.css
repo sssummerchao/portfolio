@@ -1,11 +1,25 @@
 :root {
-  --black: #48443c;
-  --background: #fffbf4;
-  --award: #c78500;
-  --home-button: #fffcf4;
-  --card-lt-bg: #f8f4eb;
-  --dark-grey: #acacac;
-  --foreground: var(--black);
+  --color-canvas: #fffbf4;
+  --color-text: #48443c;
+  --color-award: #c78500;
+  --color-panel: #f8f4eb;
+  --color-image-placeholder: #faf0d9;
+  --color-case-study-control: #fffcf4;
+  --color-case-study-grey: #acacac;
+
+  --type-body-size: 15px;
+  --type-body-leading: 19.5px;
+  --type-label-size: 14px;
+  --weight-regular: 400;
+  --weight-medium: 500;
+
+  --page-gutter: 20px;
+  --grid-column-gap: 1rem;
+  --grid-card-gap: 2rem;
+  --media-caption-gap: 10px;
+  --radius-media: 4px;
+  --content-width-stacked: 799px;
+  --content-width-wide: 1840px;
 }
 
 html {
@@ -23,10 +37,10 @@ body {
   min-height: 100%;
   margin: 0;
   margin-top: 30px;
-  color: var(--foreground);
-  background-color: var(--background);
+  color: var(--color-text);
+  background-color: var(--color-canvas);
   font-family: var(--font-general-sans), Arial, sans-serif;
-  font-weight: 400;
+  font-weight: var(--weight-regular);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }

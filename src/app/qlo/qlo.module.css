@@ -1,18 +1,18 @@
 .page {
   min-height: 100%;
   padding-bottom: 80px;
-  background-color: #fffbf4;
+  background-color: var(--color-canvas);
 }
 
 .home {
   z-index: 7777;
-  color: var(--black);
+  color: var(--color-text);
   background-color: transparent;
   margin-left: 16px;
   padding: 4px 8px;
-  font-size: 15px;
-  font-weight: 400;
-  line-height: 19.5px;
+  font-size: var(--type-body-size);
+  font-weight: var(--weight-regular);
+  line-height: var(--type-body-leading);
   transition: transform 0.15s;
   display: inline-block;
   position: fixed;
@@ -60,11 +60,11 @@
 }
 
 .title {
-  color: var(--black);
+  color: var(--color-text);
   letter-spacing: -0.5px;
   margin: -3px 0 10px;
   font-size: 30px;
-  font-weight: 400;
+  font-weight: var(--weight-regular);
   line-height: 36px;
 }
 
@@ -72,21 +72,21 @@
   color: #424242;
   letter-spacing: 0.4px;
   margin: 0;
-  font-size: 15px;
+  font-size: var(--type-body-size);
   font-weight: 300;
-  line-height: 19.5px;
+  line-height: var(--type-body-leading);
 }
 
 .paragraph,
 .paragraphWide,
 .metaText {
   opacity: 0.65;
-  color: var(--black);
+  color: var(--color-text);
   letter-spacing: 0.5px;
   margin-bottom: 0;
-  font-size: 15px;
-  font-weight: 400;
-  line-height: 19.5px;
+  font-size: var(--type-body-size);
+  font-weight: var(--weight-regular);
+  line-height: var(--type-body-leading);
 }
 
 .metaText {
@@ -116,12 +116,12 @@
 .eyebrow {
   opacity: 0.4;
   width: auto;
-  color: var(--black);
+  color: var(--color-text);
   letter-spacing: 1px;
   text-transform: uppercase;
   margin: 0 0 8px;
-  font-size: 14px;
-  font-weight: 500;
+  font-size: var(--type-label-size);
+  font-weight: var(--weight-medium);
   line-height: 21px;
 }
 
@@ -131,7 +131,7 @@
 
 .heroImg,
 .contentImg {
-  border-radius: 4px;
+  border-radius: var(--radius-media);
   width: 100%;
   margin-bottom: 30px;
   display: block;
@@ -145,8 +145,8 @@
 }
 
 .challengeCard {
-  background-color: var(--card-lt-bg);
-  border-radius: 4px;
+  background-color: var(--color-panel);
+  border-radius: var(--radius-media);
   display: flex;
   flex-flow: column;
   justify-content: center;
@@ -165,17 +165,17 @@
 }
 
 .challengeTitle {
-  color: var(--black);
+  color: var(--color-text);
   text-align: center;
   margin-bottom: 4px;
   font-size: 20px;
-  font-weight: 400;
+  font-weight: var(--weight-regular);
   line-height: 26px;
 }
 
 .challengeText {
   max-width: 450px;
-  color: var(--black);
+  color: var(--color-text);
   text-align: center;
   margin-bottom: 4px;
   font-size: 16px;
@@ -188,11 +188,11 @@
 }
 
 .featureTitle {
-  color: var(--black);
+  color: var(--color-text);
   letter-spacing: -0.2px;
   margin: 0 0 10px;
   font-size: 20px;
-  font-weight: 400;
+  font-weight: var(--weight-regular);
   line-height: 26px;
 }
 
@@ -223,7 +223,7 @@
 
 @media (max-width: 479px) {
   .container {
-    padding: 0 20px;
+    padding: 0 var(--page-gutter);
   }
 }
 

@@ -8,14 +8,14 @@
   max-width: 100%;
   height: auto;
   margin: 0;
-  padding: 20px 20px 60px;
+  padding: var(--page-gutter) var(--page-gutter) 60px;
   display: block;
   position: static;
 }
 
 .columns {
   display: flex;
-  gap: 1rem;
+  gap: var(--grid-column-gap);
   max-width: 100%;
   align-items: flex-start;
 }
@@ -27,7 +27,7 @@
   justify-content: flex-start;
   align-items: stretch;
   width: 33%;
-  gap: 2rem;
+  gap: var(--grid-card-gap);
 }
 
 @media (min-width: 1920px) {
@@ -35,13 +35,13 @@
     display: flex;
     flex-flow: row;
     align-items: stretch;
-    padding-top: 20px;
+    padding-top: var(--page-gutter);
   }
 
   .columns {
     justify-content: center;
     align-items: flex-start;
-    max-width: 1840px;
+    max-width: var(--content-width-wide);
     width: 100%;
   }
 
@@ -61,22 +61,22 @@
 
   .column {
     width: 100%;
-    max-width: 799px;
+    max-width: var(--content-width-stacked);
     margin-left: auto;
     margin-right: auto;
-    gap: calc(2rem + 20px);
+    gap: calc(var(--grid-card-gap) + 20px);
   }
 }
 
 @media (max-width: 767px) {
   .grid {
     margin: 0;
-    padding: 20px;
+    padding: var(--page-gutter);
     display: block;
   }
 
   .columns {
-    gap: calc(1rem + 20px);
+    gap: calc(var(--grid-column-gap) + 20px);
   }
 
   .column {

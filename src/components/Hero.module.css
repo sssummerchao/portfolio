@@ -2,7 +2,7 @@
   width: 100%;
   height: auto;
   margin-bottom: 0;
-  padding: 0 20px;
+  padding: 0 var(--page-gutter);
   display: block;
   position: static;
   background-color: transparent;
@@ -12,7 +12,7 @@
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   grid-template-rows: auto;
-  gap: 1rem;
+  gap: var(--grid-column-gap);
   justify-content: space-between;
   max-width: 100%;
   padding: 0 0 100px;
@@ -26,26 +26,26 @@
 
 .title {
   max-width: 900px;
-  color: var(--black);
+  color: var(--color-text);
   text-align: left;
   letter-spacing: -0.2px;
   align-self: flex-start;
   padding-right: 140px;
   font-size: 18px;
-  font-weight: 500;
+  font-weight: var(--weight-medium);
   line-height: 21.6px;
 }
 
 .bio {
   opacity: 0.6;
-  color: #48443c;
+  color: var(--color-text);
   text-align: left;
   letter-spacing: 0.3px;
   max-width: 550px;
   margin-bottom: 0;
-  font-size: 15px;
-  font-weight: 400;
-  line-height: 19.5px;
+  font-size: var(--type-body-size);
+  font-weight: var(--weight-regular);
+  line-height: var(--type-body-leading);
   display: block;
 }
 
@@ -82,12 +82,12 @@
 }
 
 .linkText {
-  color: var(--black);
+  color: var(--color-text);
   background-color: transparent;
   margin-bottom: 2px;
-  font-size: 15px;
+  font-size: var(--type-body-size);
   font-style: normal;
-  font-weight: 400;
+  font-weight: var(--weight-regular);
   line-height: 18.2px;
 }
 
@@ -97,13 +97,13 @@
     flex-flow: row;
     justify-content: center;
     align-items: stretch;
-    padding-left: 20px;
-    padding-right: 20px;
+    padding-left: var(--page-gutter);
+    padding-right: var(--page-gutter);
   }
 
   .grid {
     flex: 1;
-    max-width: 1840px;
+    max-width: var(--content-width-wide);
     display: grid;
   }
 }
@@ -116,8 +116,8 @@
     align-items: stretch;
     width: 100%;
     margin-bottom: 20px;
-    padding-left: 20px;
-    padding-right: 20px;
+    padding-left: var(--page-gutter);
+    padding-right: var(--page-gutter);
   }
 
   .grid {
@@ -127,7 +127,7 @@
     align-items: stretch;
     gap: 0;
     width: 100%;
-    max-width: 799px;
+    max-width: var(--content-width-stacked);
     margin-left: auto;
     margin-right: auto;
     padding-bottom: 10px;
@@ -137,7 +137,7 @@
   }
 
   .title {
-    max-width: 799px;
+    max-width: var(--content-width-stacked);
     margin-bottom: 4px;
     padding-right: 0;
     text-align: left;
@@ -145,7 +145,7 @@
 
   .bio {
     width: 100%;
-    max-width: 799px;
+    max-width: var(--content-width-stacked);
     margin-bottom: 30px;
     margin-left: 0;
     margin-right: 0;
