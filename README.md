@@ -34,3 +34,32 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Payload pilot
+
+The homepage normally reads its project cards from `src/content/projects.ts`.
+With the pilot enabled, the Ambient Co-Presence title comes from the Payload
+global of the same name. An empty title uses the title from the project list.
+The card still loads `public/images/projects/feltspace.gif`.
+
+Use Node 24.22.3 or later in the Node 24 line. For local testing, copy the
+variables from `.env.example` into `.env.local`. Set `PAYLOAD_PILOT=true`, use
+a dedicated PostgreSQL database for `DATABASE_URL`, and generate a unique
+`PAYLOAD_SECRET` (for example, with `openssl rand -hex 32`).
+
+If Vercel writes `[SENSITIVE]` for `DATABASE_URL` when pulling Preview
+variables, use **Connect** in the Neon console to copy the pilot database's
+connection string into `.env.local`. Keep that file outside version control.
+
+Apply the initial migration before starting the pilot:
+
+```sh
+PAYLOAD_CONFIG_PATH=src/payload.config.ts npm exec -- payload --disable-transpile migrate
+npm run dev
+```
+
+Open `/admin` on localhost, create the first admin, and save a title in
+**Ambient Co-Presence**. Refresh the homepage to verify the title and GIF.
+For a Vercel preview, use a protected deployment and set these variables for
+the Preview environment. Protect the deployment before enabling the pilot
+because the first admin setup is available to whoever can reach it.

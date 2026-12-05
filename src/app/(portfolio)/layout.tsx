@@ -6,12 +6,12 @@ import "./globals.css";
 const generalSans = localFont({
   src: [
     {
-      path: "../fonts/GeneralSans-Regular.otf",
+      path: "../../fonts/GeneralSans-Regular.otf",
       weight: "400",
       style: "normal",
     },
     {
-      path: "../fonts/GeneralSans-Medium.otf",
+      path: "../../fonts/GeneralSans-Medium.otf",
       weight: "500",
       style: "normal",
     },

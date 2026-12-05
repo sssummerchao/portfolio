@@ -4,7 +4,7 @@ import styles from "./ProjectGrid.module.css";
 
 const COLUMNS = ["left", "middle", "right"] as const;
 
-export function ProjectGrid() {
+export function ProjectGrid({ ambientTitle }: { ambientTitle?: string }) {
   return (
     <div className={styles.wrapper}>
       <section className={styles.grid}>
@@ -14,7 +14,12 @@ export function ProjectGrid() {
               {projects
                 .filter((project) => project.column === column)
                 .map((project) => (
-                  <ProjectCard key={project.id} project={project} />
+                  <ProjectCard
+                    key={project.id}
+                    project={ambientTitle && project.id === "feltspace"
+                      ? { ...project, title: ambientTitle }
+                      : project}
+                  />
                 ))}
             </div>
           ))}
