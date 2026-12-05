@@ -1,9 +1,11 @@
 import { Hero } from "@/components/Hero";
 import { ProjectGrid } from "@/components/ProjectGrid";
+import { homeIntro } from "@/content/home-intro";
+import { projects, type PortfolioCard } from "@/content/projects";
 import { isPayloadPilotEnabled } from "@/payload-pilot";
 import { connection } from "next/server";
 
-async function getAmbientTitle() {
+async function getHomepage() {
   if (!isPayloadPilotEnabled()) return undefined;
   await connection();
 
@@ -13,23 +15,42 @@ async function getAmbientTitle() {
       import("@/payload.config"),
     ]);
     const payload = await getPayload({ config });
-    const project = await payload.findGlobal({
-      slug: "ambient-co-presence",
-      overrideAccess: true,
-    });
-    return typeof project.title === "string" ? project.title.trim() || undefined : undefined;
+    const homepage = await payload.findGlobal({ slug: "homepage", overrideAccess: true });
+    return homepage.name ? homepage : undefined;
   } catch {
-    console.error("Could not load the Ambient Co-Presence title from Payload.");
+    console.error("Could not load the homepage from Payload.");
     return undefined;
   }
 }
 
 export default async function Home() {
-  const ambientTitle = await getAmbientTitle();
+  const homepage = await getHomepage();
+  const intro = homepage
+    ? {
+        name: homepage.name,
+        bio: homepage.bio,
+        links: (homepage.links ?? []).map(({ external, ...link }) => ({
+          ...link,
+          external: Boolean(external),
+        })),
+      }
+    : homeIntro;
+  const cards = homepage
+    ? (homepage.cards ?? []).map<PortfolioCard>(({ id, href, title, tag, award, image, column, aspect }, index) => ({
+        id: id ?? String(index),
+        title,
+        tag: tag ?? "",
+        award: award ?? undefined,
+        image,
+        column,
+        aspect,
+        link: { kind: /^https?:/i.test(href) ? "external" : "internal", href },
+      }))
+    : projects;
   return (
     <div>
-      <Hero />
-      <ProjectGrid ambientTitle={ambientTitle} />
+      <Hero {...intro} />
+      <ProjectGrid projects={cards} />
     </div>
   );
 }

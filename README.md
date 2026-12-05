@@ -37,10 +37,14 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ## Payload pilot
 
-The homepage normally reads its project cards from `src/content/projects.ts`.
-With the pilot enabled, the Ambient Co-Presence title comes from the Payload
-global of the same name. An empty title uses the title from the project list.
-The card still loads `public/images/projects/feltspace.gif`.
+With the pilot enabled, **Homepage** in Payload controls the intro, contact
+links, and project cards. The homepage migration imports the 17 existing cards
+and carries over the first pilot's saved Ambient Co-Presence title. To reorder
+cards, drag them in the list. A card's column still determines where it appears.
+The thumbnail dropdown uses the original files in `public/images/projects`.
+
+The deployed public site reads the repository content while the pilot is
+limited to local development and protected previews.
 
 Use Node 24.22.3 or later in the Node 24 line. For local testing, copy the
 variables from `.env.example` into `.env.local`. Set `PAYLOAD_PILOT=true`, use
@@ -51,15 +55,16 @@ If Vercel writes `[SENSITIVE]` for `DATABASE_URL` when pulling Preview
 variables, use **Connect** in the Neon console to copy the pilot database's
 connection string into `.env.local`. Keep that file outside version control.
 
-Apply the initial migration before starting the pilot:
+Apply migrations to the dedicated pilot database before starting the local app or deploying an updated preview:
 
 ```sh
 PAYLOAD_CONFIG_PATH=src/payload.config.ts npm exec -- payload --disable-transpile migrate
 npm run dev
 ```
 
-Open `/admin` on localhost, create the first admin, and save a title in
-**Ambient Co-Presence**. Refresh the homepage to verify the title and GIF.
+Open `/admin` and select **Homepage**. Check the imported bio, links, and card
+order. Save a test edit, refresh the homepage, and verify the change and the
+original GIF. An existing pilot admin account works with the same database.
 For a Vercel preview, use a protected deployment and set these variables for
 the Preview environment. Protect the deployment before enabling the pilot
 because the first admin setup is available to whoever can reach it.

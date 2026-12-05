@@ -2,9 +2,12 @@ export type ProjectLink =
   | { kind: "internal"; href: string }
   | { kind: "external"; href: string };
 
-export type ImageAspect = "1" | "3/2" | "4/3" | "16/15" | "16/9" | "auto";
+export const imageAspects = ["1", "3/2", "4/3", "16/15", "16/9", "auto"] as const;
+export const projectColumns = ["left", "middle", "right"] as const;
 
-export type Project = {
+export type ImageAspect = (typeof imageAspects)[number];
+
+export type PortfolioCard = {
   /** Unique id for React keys (some projects appear multiple times with different angles) */
   id: string;
   title: string;
@@ -12,12 +15,15 @@ export type Project = {
   award?: string;
   /** Local path under /public once assets are downloaded */
   image: string;
-  /** Original Webflow CDN URL — used by assets:download mapping */
-  sourceImage: string;
   link: ProjectLink;
-  column: "left" | "middle" | "right";
+  column: (typeof projectColumns)[number];
   /** Grid media aspect — left/middle use 4/3; right uses 16/15 to even column bottoms */
   aspect: ImageAspect;
+};
+
+export type Project = PortfolioCard & {
+  /** Original Webflow CDN URL — used by assets:download mapping */
+  sourceImage: string;
 };
 
 function toLink(href: string): ProjectLink {

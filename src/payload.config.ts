@@ -1,6 +1,7 @@
 import { postgresAdapter } from "@payloadcms/db-postgres";
 import { join } from "node:path";
 import { buildConfig } from "payload";
+import { homepage } from "./payload/homepage.ts";
 
 const databaseUrl = process.env.DATABASE_URL;
 if (
@@ -26,8 +27,10 @@ export default buildConfig({
   graphQL: { disable: true },
   collections: [{ slug: "users", auth: true, fields: [] }],
   globals: [
+    homepage,
     {
       slug: "ambient-co-presence",
+      admin: { hidden: true },
       access: {
         read: ({ req }) => Boolean(req.user),
         update: ({ req }) => Boolean(req.user),

@@ -2,14 +2,14 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
-import type { Project } from "@/content/projects";
+import type { PortfolioCard } from "@/content/projects";
 import styles from "./ProjectCard.module.css";
 
 type Props = {
-  project: Project;
+  project: PortfolioCard;
 };
 
-const aspectClass: Record<Project["aspect"], string> = {
+const aspectClass: Record<PortfolioCard["aspect"], string> = {
   "1": styles.aspect1,
   "3/2": styles.aspect32,
   "4/3": styles.aspect43,
@@ -51,7 +51,7 @@ export function ProjectCard({ project }: Props) {
         />
       </div>
       <h3 className={styles.title}>{project.title}</h3>
-      <h3 className={styles.tag}>{project.tag}</h3>
+      {project.tag ? <h3 className={styles.tag}>{project.tag}</h3> : null}
       {project.award ? (
         <h3 className={styles.award}>{project.award}</h3>
       ) : null}
