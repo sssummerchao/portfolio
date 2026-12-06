@@ -53,7 +53,11 @@ export const homepage: GlobalConfig = {
       name: "cards",
       label: "Project cards",
       type: "array",
-      admin: { initCollapsed: true, description: "Drag to set the card order used by the homepage." },
+      admin: {
+        initCollapsed: true,
+        description: "Drag to set the card order used by the homepage.",
+        components: { RowLabel: "./payload/homepage-card-row-label.tsx#HomepageCardRowLabel" },
+      },
       fields: [
         { name: "title", type: "text", required: true },
         { name: "tag", type: "text" },
