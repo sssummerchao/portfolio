@@ -1,7 +1,17 @@
 import type { CollectionConfig, Field } from "payload";
 
-const label: Field = { name: "label", type: "text", required: true };
-const heading: Field = { name: "heading", type: "text", required: true };
+const label: Field = {
+  name: "label",
+  label: "Section label",
+  type: "text",
+  required: true,
+  admin: { description: "The short line displayed above the section title on the page." },
+};
+const heading: Field = { name: "heading", label: "Section title", type: "text", required: true };
+const cardTitle = { ...heading, label: "Card title" };
+const cardRows = {
+  components: { RowLabel: "./payload/case-study-card-row-label.tsx#CaseStudyCardRowLabel" },
+};
 const body: Field = { name: "body", type: "textarea", required: true };
 const image: Field = {
   name: "image",
@@ -12,7 +22,8 @@ const image: Field = {
 const features: Field = {
   name: "features",
   type: "array",
-  fields: [heading, body, image],
+  admin: cardRows,
+  fields: [cardTitle, body, image],
 };
 
 export const caseStudies: CollectionConfig = {
@@ -31,7 +42,12 @@ export const caseStudies: CollectionConfig = {
     { name: "duration", label: "Duration and year", type: "text", required: true },
     { name: "overview", type: "textarea", required: true },
     { ...image, name: "cover" },
-    { name: "details", type: "array", fields: [label, body] },
+    {
+      name: "details",
+      type: "array",
+      admin: cardRows,
+      fields: [{ name: "label", label: "Card title", type: "text", required: true }, body],
+    },
     {
       name: "problem",
       type: "group",
@@ -40,7 +56,8 @@ export const caseStudies: CollectionConfig = {
         {
           name: "challenges",
           type: "array",
-          fields: [heading, body, image],
+          admin: cardRows,
+          fields: [cardTitle, body, image],
         },
       ],
     },
