@@ -1,6 +1,7 @@
 import * as migration_20261205_192704_initial from './20261205_192704_initial';
 import * as migration_20261205_200052_homepage from './20261205_200052_homepage';
 import * as migration_20261205_204241_card_media from './20261205_204241_card_media';
+import * as migration_20261206_201321_case_studies from './20261206_201321_case_studies';
 
 export const migrations = [
   {
@@ -16,6 +17,11 @@ export const migrations = [
   {
     up: migration_20261205_204241_card_media.up,
     down: migration_20261205_204241_card_media.down,
-    name: '20261205_204241_card_media'
+    name: '20261205_204241_card_media',
+  },
+  {
+    up: migration_20261206_201321_case_studies.up,
+    down: migration_20261206_201321_case_studies.down,
+    name: '20261206_201321_case_studies'
   },
 ];

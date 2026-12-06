@@ -1,0 +1,93 @@
+{
+  "slug": "qlo",
+  "title": "Qlo",
+  "duration": "4 weeks / 2025",
+  "overview": "Qlo provides a more personalized shopping experiences through conversational AI, photorealistic try on, and AR-enabled smart mirrors. I led the design and prototype of the smart mirror.",
+  "cover": "/images/case-studies/qlo/qlo-cover.jpg",
+  "details": [
+    {
+      "label": "Role",
+      "body": "Experience Design\nPrototyping\nVideo Editing"
+    },
+    {
+      "label": "Team",
+      "body": "Deeya Parikh\nEldar Gilmanov\nSanjali Jain"
+    },
+    {
+      "label": "Tools",
+      "body": "Figma\nAfter Effect\nPhotoshop"
+    }
+  ],
+  "problem": {
+    "label": "Problem",
+    "heading": "Shoppers struggle both online and in-store",
+    "body": "Based on field research and customer interviews, we found out that shoppers have 4 key challenges across both online and in-store experiences:",
+    "challenges": [
+      {
+        "image": "/images/case-studies/qlo/6771c2d370bb4454238c3137_Exploding-Head-Emoji.png",
+        "heading": "Overwhelming choices",
+        "body": "When the items don’t align with their style or needs"
+      },
+      {
+        "image": "/images/case-studies/qlo/6771c02ec92ae534e8a75b82_Emoji-Dress.png",
+        "heading": "Inconsistent sizing",
+        "body": "Sizes vary between different and same brands"
+      },
+      {
+        "image": "/images/case-studies/qlo/6771c2d300543d5d2c842a17_Hourglass-Flowing-Sand-Emoji.png",
+        "heading": "Fitting room hold up",
+        "body": "Long lines of wait"
+      },
+      {
+        "image": "/images/case-studies/qlo/6771c2d3bb8eac98d78f350f_Nail-Care-Emoji.png",
+        "heading": "Lack of personalization",
+        "body": "Suggestions not based on personal preference"
+      }
+    ]
+  },
+  "assistant": {
+    "label": "personal shopping assistant",
+    "heading": "Qlo is here for all your shopping needs!",
+    "body": "QLO enhances online and in-store shopping by integrating SpreeAI’s technology to provide personalized outfit recommendations, AI-driven size predictions, virtual try-ons, and contextual guidance.",
+    "image": "/images/case-studies/qlo/677600787844b403614097bf_QLO-Splash-Crop.gif",
+    "features": [
+      {
+        "heading": "1. Context aware recommendations",
+        "body": "Qlo asks for contextual information to better understand user needs in order to provide more personalized recommendations to shoppers.",
+        "image": "/images/case-studies/qlo/677399fc6bb433510874e6c9_CUi1-Crop-GIF.gif"
+      },
+      {
+        "heading": "2. Photorealistic try-on",
+        "body": "Through SpreeAI’s photorealistic try-on, Qlo will predicts how the garment will fit using a heat map which provides a more personalized and confident shopping experience.",
+        "image": "/images/case-studies/qlo/67739b290c3ae5ed953abc04_CUI2-Crop-GIF.gif"
+      }
+    ]
+  },
+  "mirror": {
+    "heading": "Qlo for in-store shopping",
+    "body": "Customers value hands-on interaction with clothes. Conversation AI provides a more accessible service without disrupting the natural shopping experience.",
+    "image": "/images/case-studies/qlo/6775a8d27074f70771e10d98_mirror-break-down.jpg",
+    "features": [
+      {
+        "heading": "1. Onboarding",
+        "body": "Clear instructions on the mirror to guide users to place their item on the RFID sensor.",
+        "image": "/images/case-studies/qlo/67759874a8f9e53f7e8a20ab_Mirror-Demo-GIF-from-ezgif.com.gif"
+      },
+      {
+        "heading": "2. Outfit recommendations",
+        "body": "Different outfit options based on the scanned items. Shoppers can also see product details for each outfit.",
+        "image": "/images/case-studies/qlo/6775dea0a262e00a404a0504_mirror-outfit.gif"
+      },
+      {
+        "heading": "3. SpreeAI log in support",
+        "body": "Provide outfit recommendation to every shoppers, but only for SpreeAI users can log in to their account to activate virtual try on.",
+        "image": "/images/case-studies/qlo/6775e136a262e00a404b5ee4_Mirror-spree-log-in.gif"
+      },
+      {
+        "heading": "4. Virtual try on",
+        "body": "Utilize SpreeAI's size prediction heat map to better explain the fitting.",
+        "image": "/images/case-studies/qlo/6775de9dc90d83a886623713_mirror-heat-map.gif"
+      }
+    ]
+  }
+}

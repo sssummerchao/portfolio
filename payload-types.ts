@@ -69,6 +69,7 @@ export interface Config {
   collections: {
     users: User;
     media: Media;
+    'case-studies': CaseStudy;
     'payload-kv': PayloadKv;
     'payload-locked-documents': PayloadLockedDocument;
     'payload-preferences': PayloadPreference;
@@ -78,6 +79,7 @@ export interface Config {
   collectionsSelect: {
     users: UsersSelect<false> | UsersSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
+    'case-studies': CaseStudiesSelect<false> | CaseStudiesSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
     'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
@@ -171,6 +173,67 @@ export interface Media {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "case-studies".
+ */
+export interface CaseStudy {
+  id: number;
+  slug: string;
+  title: string;
+  duration: string;
+  overview: string;
+  cover: number | Media;
+  details?:
+    | {
+        label: string;
+        body: string;
+        id?: string | null;
+      }[]
+    | null;
+  problem: {
+    label: string;
+    heading: string;
+    body: string;
+    challenges?:
+      | {
+          heading: string;
+          body: string;
+          image: number | Media;
+          id?: string | null;
+        }[]
+      | null;
+  };
+  assistant: {
+    label: string;
+    heading: string;
+    body: string;
+    image: number | Media;
+    features?:
+      | {
+          heading: string;
+          body: string;
+          image: number | Media;
+          id?: string | null;
+        }[]
+      | null;
+  };
+  mirror: {
+    heading: string;
+    body: string;
+    image: number | Media;
+    features?:
+      | {
+          heading: string;
+          body: string;
+          image: number | Media;
+          id?: string | null;
+        }[]
+      | null;
+  };
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "payload-kv".
  */
 export interface PayloadKv {
@@ -200,6 +263,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'media';
         value: number | Media;
+      } | null)
+    | ({
+        relationTo: 'case-studies';
+        value: number | CaseStudy;
       } | null);
   globalSlug?: string | null;
   user: {
@@ -284,6 +351,72 @@ export interface MediaSelect<T extends boolean = true> {
   filesize?: T;
   width?: T;
   height?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "case-studies_select".
+ */
+export interface CaseStudiesSelect<T extends boolean = true> {
+  slug?: T;
+  title?: T;
+  duration?: T;
+  overview?: T;
+  cover?: T;
+  details?:
+    | T
+    | {
+        label?: T;
+        body?: T;
+        id?: T;
+      };
+  problem?:
+    | T
+    | {
+        label?: T;
+        heading?: T;
+        body?: T;
+        challenges?:
+          | T
+          | {
+              heading?: T;
+              body?: T;
+              image?: T;
+              id?: T;
+            };
+      };
+  assistant?:
+    | T
+    | {
+        label?: T;
+        heading?: T;
+        body?: T;
+        image?: T;
+        features?:
+          | T
+          | {
+              heading?: T;
+              body?: T;
+              image?: T;
+              id?: T;
+            };
+      };
+  mirror?:
+    | T
+    | {
+        heading?: T;
+        body?: T;
+        image?: T;
+        features?:
+          | T
+          | {
+              heading?: T;
+              body?: T;
+              image?: T;
+              id?: T;
+            };
+      };
+  updatedAt?: T;
+  createdAt?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema

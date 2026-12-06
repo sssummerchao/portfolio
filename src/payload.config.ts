@@ -2,6 +2,7 @@ import { postgresAdapter } from "@payloadcms/db-postgres";
 import { join } from "node:path";
 import { buildConfig } from "payload";
 import { blobStorage } from "./payload/blob-storage.ts";
+import { caseStudies } from "./payload/case-studies.ts";
 import { homepage } from "./payload/homepage.ts";
 import { media } from "./payload/media.ts";
 
@@ -29,7 +30,7 @@ export default buildConfig({
   }),
   graphQL: { disable: true },
   plugins: [blobStorage],
-  collections: [{ slug: "users", auth: true, fields: [] }, media],
+  collections: [{ slug: "users", auth: true, fields: [] }, media, caseStudies],
   globals: [
     homepage,
     {

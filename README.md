@@ -83,6 +83,14 @@ Return. The command hides the input and does not change `.env.local`.
 Open `/admin` and select **Homepage**. Check the imported bio, links, and card
 order. Save a test edit, refresh the homepage, and verify the change and the
 original GIF. An existing pilot admin account works with the same database.
+
+The case studies migration adds **Case Studies → Qlo** to the admin and
+registers its original images and GIFs in Media. Edit the title, overview,
+project details, problem, shopping assistant, or mirror content there. Save
+and refresh `/qlo` with the pilot enabled to see the edits. To replace an image,
+choose an existing Media item or upload a replacement through the configured
+Blob store. The public build reads Qlo's checked-in content.
+
 For a Vercel preview, use a protected deployment and set these variables for
 the Preview environment. Protect the deployment before enabling the pilot
 because the first admin setup is available to whoever can reach it.

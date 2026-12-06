@@ -38,6 +38,27 @@ export const media: CollectionConfig = {
         if (homepage.cards?.some(({ media }) => media === id)) {
           throw new APIError("Choose another image on every card using this file before deleting it.", 409);
         }
+
+        const { docs } = await req.payload.find({
+          collection: "case-studies",
+          depth: 0,
+          limit: 1,
+          overrideAccess: true,
+          req,
+          where: {
+            or: [
+              { cover: { equals: id } },
+              { "problem.challenges.image": { equals: id } },
+              { "assistant.image": { equals: id } },
+              { "assistant.features.image": { equals: id } },
+              { "mirror.image": { equals: id } },
+              { "mirror.features.image": { equals: id } },
+            ],
+          },
+        });
+        if (docs.length) {
+          throw new APIError("Choose another image in every case study using this file before deleting it.", 409);
+        }
       },
     ],
   },
