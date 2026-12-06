@@ -190,6 +190,9 @@ export interface CaseStudy {
       }[]
     | null;
   problem: {
+    /**
+     * The short line displayed above the section title on the page.
+     */
     label: string;
     heading: string;
     body: string;
@@ -202,33 +205,26 @@ export interface CaseStudy {
         }[]
       | null;
   };
-  assistant: {
-    label: string;
-    heading: string;
-    body: string;
-    image: number | Media;
-    features?:
-      | {
-          heading: string;
-          body: string;
-          image: number | Media;
-          id?: string | null;
-        }[]
-      | null;
-  };
-  mirror: {
-    heading: string;
-    body: string;
-    image: number | Media;
-    features?:
-      | {
-          heading: string;
-          body: string;
-          image: number | Media;
-          id?: string | null;
-        }[]
-      | null;
-  };
+  sections?:
+    | {
+        /**
+         * The short line displayed above the section title on the page.
+         */
+        label?: string | null;
+        heading: string;
+        body: string;
+        image: number | Media;
+        features?:
+          | {
+              heading: string;
+              body: string;
+              image: number | Media;
+              id?: string | null;
+            }[]
+          | null;
+        id?: string | null;
+      }[]
+    | null;
   updatedAt: string;
   createdAt: string;
 }
@@ -384,7 +380,7 @@ export interface CaseStudiesSelect<T extends boolean = true> {
               id?: T;
             };
       };
-  assistant?:
+  sections?:
     | T
     | {
         label?: T;
@@ -399,21 +395,7 @@ export interface CaseStudiesSelect<T extends boolean = true> {
               image?: T;
               id?: T;
             };
-      };
-  mirror?:
-    | T
-    | {
-        heading?: T;
-        body?: T;
-        image?: T;
-        features?:
-          | T
-          | {
-              heading?: T;
-              body?: T;
-              image?: T;
-              id?: T;
-            };
+        id?: T;
       };
   updatedAt?: T;
   createdAt?: T;

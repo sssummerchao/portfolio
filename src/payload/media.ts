@@ -49,10 +49,8 @@ export const media: CollectionConfig = {
             or: [
               { cover: { equals: id } },
               { "problem.challenges.image": { equals: id } },
-              { "assistant.image": { equals: id } },
-              { "assistant.features.image": { equals: id } },
-              { "mirror.image": { equals: id } },
-              { "mirror.features.image": { equals: id } },
+              { "sections.image": { equals: id } },
+              { "sections.features.image": { equals: id } },
             ],
           },
         });

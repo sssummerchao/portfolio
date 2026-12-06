@@ -6,8 +6,17 @@ import qlo from "@/content/case-studies/qlo.json";
 import { isPayloadPilotEnabled } from "@/payload-pilot";
 import styles from "./qlo.module.css";
 
+const mirrorSectionId = `${qlo.slug}-mirror`;
+const fallback = {
+  ...qlo,
+  sections: [
+    { ...qlo.assistant, id: `${qlo.slug}-assistant` },
+    { ...qlo.mirror, id: mirrorSectionId, label: null },
+  ],
+};
+
 const getQlo = cache(async () => {
-  if (!isPayloadPilotEnabled()) return qlo;
+  if (!isPayloadPilotEnabled()) return fallback;
   await connection();
 
   try {
@@ -23,10 +32,10 @@ const getQlo = cache(async () => {
       limit: 1,
       overrideAccess: true,
     });
-    return docs[0] ?? qlo;
+    return docs[0] ?? fallback;
   } catch {
     console.error("Could not load the Qlo case study from Payload.");
-    return qlo;
+    return fallback;
   }
 });
 
@@ -47,22 +56,21 @@ function CaseStudyImage({ image, className }: { image: StudyImage; className: st
 
 function FeatureSection({
   section,
-  label,
   id,
 }: {
   section: {
+    label?: string | null;
     heading: string;
     body: string;
     image: StudyImage;
     features?: { id?: string | null; heading: string; body: string; image: StudyImage }[] | null;
   };
-  label?: string;
   id?: string;
 }) {
   return (
     <section className={styles.section} id={id}>
       <div className={styles.container}>
-        {label && <p className={styles.eyebrow}>{label}</p>}
+        {section.label && <p className={styles.eyebrow}>{section.label}</p>}
         <h2 className={styles.title}>{section.heading}</h2>
         <p className={styles.paragraphWide}>{section.body}</p>
         <CaseStudyImage image={section.image} className={styles.contentImg} />
@@ -134,8 +142,13 @@ export default async function QloPage() {
         </div>
       </section>
 
-      <FeatureSection section={study.assistant} label={study.assistant.label} />
-      <FeatureSection section={study.mirror} id="mirror" />
+      {study.sections?.map((section, index) => (
+        <FeatureSection
+          key={section.id ?? index}
+          section={section}
+          id={section.id === mirrorSectionId ? "mirror" : undefined}
+        />
+      ))}
 
       <section className={styles.footer}>
         <div className={styles.footerIcon}>

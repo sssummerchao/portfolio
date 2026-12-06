@@ -1,7 +1,7 @@
 import { sql, type MigrateDownArgs, type MigrateUpArgs } from "@payloadcms/db-postgres";
 import qlo from "../content/case-studies/qlo.json" with { type: "json" };
 
-export async function up({ db, payload, req }: MigrateUpArgs): Promise<void> {
+export async function up({ db }: MigrateUpArgs): Promise<void> {
   await db.execute(sql`
    CREATE TABLE "case_studies_details" (
   	"_order" integer NOT NULL,
@@ -107,34 +107,49 @@ export async function up({ db, payload, req }: MigrateUpArgs): Promise<void> {
     return rows[0].id;
   }
 
-  async function seedItems(items: { heading: string; body: string; image: string }[]) {
-    const seeded = [];
-    for (const item of items) {
-      seeded.push({ ...item, image: await seedImage(item.image) });
-    }
-    return seeded;
+  // Seed the original schema directly so fresh installs can run this migration
+  // before the current Payload collection's sections table exists.
+  const cover = await seedImage(qlo.cover);
+  const assistantImage = await seedImage(qlo.assistant.image);
+  const mirrorImage = await seedImage(qlo.mirror.image);
+  const { rows: [study] } = await db.execute<{ id: number }>(sql`
+    INSERT INTO "case_studies" (
+      "slug", "title", "duration", "overview", "cover_id",
+      "problem_label", "problem_heading", "problem_body",
+      "assistant_label", "assistant_heading", "assistant_body", "assistant_image_id",
+      "mirror_heading", "mirror_body", "mirror_image_id"
+    ) VALUES (
+      ${qlo.slug}, ${qlo.title}, ${qlo.duration}, ${qlo.overview}, ${cover},
+      ${qlo.problem.label}, ${qlo.problem.heading}, ${qlo.problem.body},
+      ${qlo.assistant.label}, ${qlo.assistant.heading}, ${qlo.assistant.body}, ${assistantImage},
+      ${qlo.mirror.heading}, ${qlo.mirror.body}, ${mirrorImage}
+    )
+    RETURNING "id"
+  `);
+
+  for (const [index, detail] of qlo.details.entries()) {
+    const order = index + 1;
+    await db.execute(sql`
+      INSERT INTO "case_studies_details" ("_order", "_parent_id", "id", "label", "body")
+      VALUES (${order}, ${study.id}, ${`qlo-detail-${order}`}, ${detail.label}, ${detail.body})
+    `);
   }
 
-  await payload.create({
-    collection: "case-studies",
-    req,
-    overrideAccess: true,
-    data: {
-      ...qlo,
-      cover: await seedImage(qlo.cover),
-      problem: { ...qlo.problem, challenges: await seedItems(qlo.problem.challenges) },
-      assistant: {
-        ...qlo.assistant,
-        image: await seedImage(qlo.assistant.image),
-        features: await seedItems(qlo.assistant.features),
-      },
-      mirror: {
-        ...qlo.mirror,
-        image: await seedImage(qlo.mirror.image),
-        features: await seedItems(qlo.mirror.features),
-      },
-    },
-  });
+  const imageRows = [
+    { table: "case_studies_problem_challenges", items: qlo.problem.challenges },
+    { table: "case_studies_assistant_features", items: qlo.assistant.features },
+    { table: "case_studies_mirror_features", items: qlo.mirror.features },
+  ];
+  for (const { table, items } of imageRows) {
+    for (const [index, item] of items.entries()) {
+      const order = index + 1;
+      const image = await seedImage(item.image);
+      await db.execute(sql`
+        INSERT INTO ${sql.identifier(table)} ("_order", "_parent_id", "id", "heading", "body", "image_id")
+        VALUES (${order}, ${study.id}, ${`qlo-${table}-${order}`}, ${item.heading}, ${item.body}, ${image})
+      `);
+    }
+  }
 }
 
 export async function down({ db }: MigrateDownArgs): Promise<void> {

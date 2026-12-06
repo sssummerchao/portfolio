@@ -2,6 +2,7 @@ import * as migration_20261205_192704_initial from './20261205_192704_initial';
 import * as migration_20261205_200052_homepage from './20261205_200052_homepage';
 import * as migration_20261205_204241_card_media from './20261205_204241_card_media';
 import * as migration_20261206_201321_case_studies from './20261206_201321_case_studies';
+import * as migration_20261206_204158_qlo_sections from './20261206_204158_qlo_sections';
 
 export const migrations = [
   {
@@ -22,6 +23,11 @@ export const migrations = [
   {
     up: migration_20261206_201321_case_studies.up,
     down: migration_20261206_201321_case_studies.down,
-    name: '20261206_201321_case_studies'
+    name: '20261206_201321_case_studies',
+  },
+  {
+    up: migration_20261206_204158_qlo_sections.up,
+    down: migration_20261206_204158_qlo_sections.down,
+    name: '20261206_204158_qlo_sections'
   },
 ];

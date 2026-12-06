@@ -22,6 +22,7 @@ const image: Field = {
 const features: Field = {
   name: "features",
   type: "array",
+  labels: { singular: "Feature", plural: "Features" },
   admin: cardRows,
   fields: [cardTitle, body, image],
 };
@@ -61,7 +62,12 @@ export const caseStudies: CollectionConfig = {
         },
       ],
     },
-    { name: "assistant", label: "Shopping assistant", type: "group", fields: [label, heading, body, image, features] },
-    { name: "mirror", label: "In-store mirror", type: "group", fields: [heading, body, image, features] },
+    {
+      name: "sections",
+      type: "array",
+      labels: { singular: "Section", plural: "Sections" },
+      admin: cardRows,
+      fields: [{ ...label, required: false }, heading, body, image, features],
+    },
   ],
 };

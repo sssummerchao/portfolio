@@ -86,8 +86,10 @@ original GIF. An existing pilot admin account works with the same database.
 
 The case studies migration adds **Case Studies → Qlo** to the admin and
 registers its original images and GIFs in Media. Edit the title, overview,
-project details, problem, shopping assistant, or mirror content there. Save
-and refresh `/qlo` with the pilot enabled to see the edits. To replace an image,
+project details, and problem content there. Under **Sections**, add or reorder
+sections such as Shopping assistant and In-store mirror. Each section has its
+own **Features** list for adding and reordering feature cards. Save and
+refresh `/qlo` with the pilot enabled to see the edits. To replace an image,
 choose an existing Media item or upload a replacement through the configured
 Blob store. The public build reads Qlo's checked-in content.
 
