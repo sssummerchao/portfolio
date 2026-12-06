@@ -1,5 +1,5 @@
 .section {
-  padding: var(--page-gutter) var(--page-gutter) 60px;
+  padding: var(--page-gutter) var(--page-gutter) 42px;
 }
 
 .grid {
@@ -35,7 +35,7 @@
 
 @media (max-width: 767px) {
   .section {
-    padding: var(--page-gutter);
+    padding: var(--page-gutter) var(--page-gutter) 14px;
   }
 
   .grid {
