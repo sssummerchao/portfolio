@@ -48,9 +48,9 @@ export const media: CollectionConfig = {
           where: {
             or: [
               { cover: { equals: id } },
-              { "problem.challenges.image": { equals: id } },
               { "sections.image": { equals: id } },
               { "sections.features.image": { equals: id } },
+              { "sections.challenges.image": { equals: id } },
             ],
           },
         });

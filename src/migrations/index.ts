@@ -3,6 +3,7 @@ import * as migration_20261205_200052_homepage from './20261205_200052_homepage'
 import * as migration_20261205_204241_card_media from './20261205_204241_card_media';
 import * as migration_20261206_201321_case_studies from './20261206_201321_case_studies';
 import * as migration_20261206_204158_qlo_sections from './20261206_204158_qlo_sections';
+import * as migration_20261206_205029_qlo_challenges from './20261206_205029_qlo_challenges';
 
 export const migrations = [
   {
@@ -28,6 +29,11 @@ export const migrations = [
   {
     up: migration_20261206_204158_qlo_sections.up,
     down: migration_20261206_204158_qlo_sections.down,
-    name: '20261206_204158_qlo_sections'
+    name: '20261206_204158_qlo_sections',
+  },
+  {
+    up: migration_20261206_205029_qlo_challenges.up,
+    down: migration_20261206_205029_qlo_challenges.down,
+    name: '20261206_205029_qlo_challenges'
   },
 ];

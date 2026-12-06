@@ -189,32 +189,25 @@ export interface CaseStudy {
         id?: string | null;
       }[]
     | null;
-  problem: {
-    /**
-     * The short line displayed above the section title on the page.
-     */
-    label: string;
-    heading: string;
-    body: string;
-    challenges?:
-      | {
-          heading: string;
-          body: string;
-          image: number | Media;
-          id?: string | null;
-        }[]
-      | null;
-  };
   sections?:
     | {
+        layout: 'features' | 'challenges';
         /**
          * The short line displayed above the section title on the page.
          */
         label?: string | null;
         heading: string;
         body: string;
-        image: number | Media;
+        image?: (number | null) | Media;
         features?:
+          | {
+              heading: string;
+              body: string;
+              image: number | Media;
+              id?: string | null;
+            }[]
+          | null;
+        challenges?:
           | {
               heading: string;
               body: string;
@@ -365,13 +358,15 @@ export interface CaseStudiesSelect<T extends boolean = true> {
         body?: T;
         id?: T;
       };
-  problem?:
+  sections?:
     | T
     | {
+        layout?: T;
         label?: T;
         heading?: T;
         body?: T;
-        challenges?:
+        image?: T;
+        features?:
           | T
           | {
               heading?: T;
@@ -379,15 +374,7 @@ export interface CaseStudiesSelect<T extends boolean = true> {
               image?: T;
               id?: T;
             };
-      };
-  sections?:
-    | T
-    | {
-        label?: T;
-        heading?: T;
-        body?: T;
-        image?: T;
-        features?:
+        challenges?:
           | T
           | {
               heading?: T;

@@ -10,8 +10,9 @@ const mirrorSectionId = `${qlo.slug}-mirror`;
 const fallback = {
   ...qlo,
   sections: [
-    { ...qlo.assistant, id: `${qlo.slug}-assistant` },
-    { ...qlo.mirror, id: mirrorSectionId, label: null },
+    { ...qlo.problem, id: `${qlo.slug}-problem`, layout: "challenges" as const },
+    { ...qlo.assistant, id: `${qlo.slug}-assistant`, layout: "features" as const },
+    { ...qlo.mirror, id: mirrorSectionId, label: null, layout: "features" as const },
   ],
 };
 
@@ -43,18 +44,21 @@ export async function generateMetadata() {
   return { title: (await getQlo()).title };
 }
 
-type StudyImage = string | number | Media;
+type StudyImage = string | number | Media | null | undefined;
 
 function CaseStudyImage({ image, className }: { image: StudyImage; className: string }) {
-  const src = typeof image === "string" ? image : typeof image === "object" ? image.url : undefined;
-  const alt = typeof image === "object" ? image.alt ?? "" : "";
+  const media = image && typeof image === "object" ? image : undefined;
+  const src = typeof image === "string" ? image : media?.url;
+  const alt = media?.alt ?? "";
   if (!src) return null;
 
   // eslint-disable-next-line @next/next/no-img-element
   return <img className={className} src={src} alt={alt} />;
 }
 
-function FeatureSection({
+type SectionCard = { id?: string | null; heading: string; body: string; image: StudyImage };
+
+function StudySection({
   section,
   id,
 }: {
@@ -62,8 +66,10 @@ function FeatureSection({
     label?: string | null;
     heading: string;
     body: string;
-    image: StudyImage;
-    features?: { id?: string | null; heading: string; body: string; image: StudyImage }[] | null;
+    layout: "features" | "challenges";
+    image?: StudyImage;
+    features?: SectionCard[] | null;
+    challenges?: SectionCard[] | null;
   };
   id?: string;
 }) {
@@ -74,13 +80,25 @@ function FeatureSection({
         <h2 className={styles.title}>{section.heading}</h2>
         <p className={styles.paragraphWide}>{section.body}</p>
         <CaseStudyImage image={section.image} className={styles.contentImg} />
-        {section.features?.map((feature, index) => (
-          <div className={styles.feature} key={feature.id ?? index}>
-            <h3 className={styles.featureTitle}>{feature.heading}</h3>
-            <p className={styles.paragraphWide}>{feature.body}</p>
-            <CaseStudyImage image={feature.image} className={styles.contentImg} />
+        {section.layout === "challenges" ? (
+          <div className={styles.challengeGrid}>
+            {section.challenges?.map((challenge, index) => (
+              <div key={challenge.id ?? index} className={styles.challengeCard}>
+                <CaseStudyImage image={challenge.image} className={styles.emoji} />
+                <p className={styles.challengeTitle}>{challenge.heading}</p>
+                <p className={styles.challengeText}>{challenge.body}</p>
+              </div>
+            ))}
           </div>
-        ))}
+        ) : (
+          section.features?.map((feature, index) => (
+            <div className={styles.feature} key={feature.id ?? index}>
+              <h3 className={styles.featureTitle}>{feature.heading}</h3>
+              <p className={styles.paragraphWide}>{feature.body}</p>
+              <CaseStudyImage image={feature.image} className={styles.contentImg} />
+            </div>
+          ))
+        )}
       </div>
     </section>
   );
@@ -125,25 +143,8 @@ export default async function QloPage() {
         </div>
       </section>
 
-      <section className={styles.section}>
-        <div className={styles.container}>
-          <p className={styles.eyebrow}>{study.problem.label}</p>
-          <h2 className={styles.title}>{study.problem.heading}</h2>
-          <p className={styles.paragraphWide}>{study.problem.body}</p>
-          <div className={styles.challengeGrid}>
-            {study.problem.challenges?.map((challenge, index) => (
-              <div key={index} className={styles.challengeCard}>
-                <CaseStudyImage image={challenge.image} className={styles.emoji} />
-                <p className={styles.challengeTitle}>{challenge.heading}</p>
-                <p className={styles.challengeText}>{challenge.body}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {study.sections?.map((section, index) => (
-        <FeatureSection
+        <StudySection
           key={section.id ?? index}
           section={section}
           id={section.id === mirrorSectionId ? "mirror" : undefined}

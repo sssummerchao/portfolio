@@ -23,7 +23,20 @@ const features: Field = {
   name: "features",
   type: "array",
   labels: { singular: "Feature", plural: "Features" },
-  admin: cardRows,
+  admin: {
+    ...cardRows,
+    condition: (_, section) => section.layout !== "challenges",
+  },
+  fields: [cardTitle, body, image],
+};
+const challenges: Field = {
+  name: "challenges",
+  type: "array",
+  labels: { singular: "Challenge", plural: "Challenges" },
+  admin: {
+    ...cardRows,
+    condition: (_, section) => section.layout === "challenges",
+  },
   fields: [cardTitle, body, image],
 };
 
@@ -50,24 +63,28 @@ export const caseStudies: CollectionConfig = {
       fields: [{ name: "label", label: "Card title", type: "text", required: true }, body],
     },
     {
-      name: "problem",
-      type: "group",
-      fields: [
-        label, heading, body,
-        {
-          name: "challenges",
-          type: "array",
-          admin: cardRows,
-          fields: [cardTitle, body, image],
-        },
-      ],
-    },
-    {
       name: "sections",
       type: "array",
       labels: { singular: "Section", plural: "Sections" },
       admin: cardRows,
-      fields: [{ ...label, required: false }, heading, body, image, features],
+      fields: [
+        {
+          name: "layout",
+          type: "select",
+          required: true,
+          defaultValue: "features",
+          options: [
+            { label: "Features", value: "features" },
+            { label: "Challenges", value: "challenges" },
+          ],
+        },
+        { ...label, required: false },
+        heading,
+        body,
+        { ...image, required: false },
+        features,
+        challenges,
+      ],
     },
   ],
 };
