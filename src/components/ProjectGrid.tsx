@@ -6,9 +6,15 @@ import type { PortfolioCard } from "@/content/projects";
 import { ProjectCard } from "./ProjectCard";
 import styles from "./ProjectGrid.module.css";
 
-function measureFrame(frame: Element) {
+function measureFrame(content: Element) {
+  if (!(content instanceof HTMLElement)) return;
+  const frame = content.closest(`.${styles.frame}`);
   if (!(frame instanceof HTMLElement)) return;
-  const { width, height } = frame.getBoundingClientRect();
+
+  // Measure the card's natural content height. The frame height is quantized
+  // by the masonry grid's row spans, so measuring it feeds rounding back into
+  // the next layout pass and can make similarly sized cards swap repeatedly.
+  const { width, height } = content.getBoundingClientRect();
   if (!width || !height) return;
 
   // The masonry library reads an inline aspect ratio for each complete card.
@@ -29,8 +35,10 @@ export function ProjectGrid({ projects }: { projects: readonly PortfolioCard[] }
     });
 
     frames.forEach((frame) => {
-      measureFrame(frame);
-      observer.observe(frame);
+      const content = frame.querySelector(`.${styles.item}`);
+      if (!content) return;
+      measureFrame(content);
+      observer.observe(content);
     });
     return () => observer.disconnect();
   }, [projects]);

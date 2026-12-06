@@ -15,6 +15,7 @@
 }
 
 .item {
+  align-self: flex-start;
   opacity: 1;
   padding: 0;
   width: 100%;
