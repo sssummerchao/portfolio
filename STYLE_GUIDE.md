@@ -47,7 +47,7 @@ Use sentence case for titles and captions. Use the uppercase treatment for short
 
 Keep similar elements aligned. Start new spacing choices from an existing value with the same purpose. Use the 20 px page gutter, 10 px media-to-caption gap, and 4 px radius as defaults for matching portfolio components. Keep the breakpoint rules with the layout that owns them. [Grid styles](src/components/ProjectGrid.module.css) · [Hero styles](src/components/Hero.module.css) · [Qlo styles](src/app/%28portfolio%29/qlo/qlo.module.css)
 
-The balanced masonry grid uses the CMS card list as the starting order and measures the whole card, including its caption. On desktop, the layout can rearrange cards within a row. Keyboard focus follows the saved list order, so check that it still reads clearly with the rendered layout. The single-column view follows the list directly. [Balanced Masonry Grid behavior](https://masonry-grid.js.org/guides/how-it-works/#balancedmasonrygrid)
+The masonry grid follows the CMS card list order and measures the whole card, including its caption. On desktop, cards keep their column assignment as the viewport resizes within the three-column layout. The single-column view and keyboard focus follow the list order.
 
 ## Cards and media
 

@@ -1,6 +1,6 @@
 "use client";
 
-import { BalancedMasonryGrid, Frame } from "@masonry-grid/react";
+import { Frame, RegularMasonryGrid } from "@masonry-grid/react";
 import { useLayoutEffect, useRef } from "react";
 import type { PortfolioCard } from "@/content/projects";
 import { ProjectCard } from "./ProjectCard";
@@ -11,9 +11,8 @@ function measureFrame(content: Element) {
   const frame = content.closest(`.${styles.frame}`);
   if (!(frame instanceof HTMLElement)) return;
 
-  // Measure the card's natural content height. The frame height is quantized
-  // by the masonry grid's row spans, so measuring it feeds rounding back into
-  // the next layout pass and can make similarly sized cards swap repeatedly.
+  // Measure the card link's natural height, including any wrapped caption.
+  // Masonry uses this measurement to position cards and size the grid.
   const { width, height } = content.getBoundingClientRect();
   if (!width || !height) return;
 
@@ -35,17 +34,17 @@ export function ProjectGrid({ projects }: { projects: readonly PortfolioCard[] }
     });
 
     frames.forEach((frame) => {
-      const content = frame.querySelector(`.${styles.item}`);
-      if (!content) return;
-      measureFrame(content);
-      observer.observe(content);
+      const card = frame.firstElementChild;
+      if (!card) return;
+      measureFrame(card);
+      observer.observe(card);
     });
     return () => observer.disconnect();
   }, [projects]);
 
   return (
     <section className={styles.section} ref={sectionRef} aria-label="Projects">
-      <BalancedMasonryGrid className={styles.grid} style={{ overflow: "clip" }}>
+      <RegularMasonryGrid className={styles.grid} style={{ overflow: "clip" }}>
         {projects.map((project) => (
           <Frame
             key={project.id}
@@ -57,7 +56,7 @@ export function ProjectGrid({ projects }: { projects: readonly PortfolioCard[] }
             <ProjectCard project={project} />
           </Frame>
         ))}
-      </BalancedMasonryGrid>
+      </RegularMasonryGrid>
     </section>
   );
 }

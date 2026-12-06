@@ -44,9 +44,8 @@ See the [portfolio style guide](STYLE_GUIDE.md) for the current palette, typogra
 With the pilot enabled, **Homepage** in Payload controls the intro, contact
 links, and project cards. The homepage migration imports the 17 existing cards
 and carries over the first pilot's saved Ambient Co-Presence title. To reorder
-cards, drag them in the list. The balanced grid starts with that order and can
-swap cards within a row to fit their heights. The Column field retains the
-original placement.
+cards, drag them in the list. The masonry grid uses the saved list order at
+every viewport width. The Column field retains the original placement.
 Open a card and use **Card image** to upload a GIF, JPEG, PNG, or WebP, or choose
 a file from **Media**. The field shows the attached image. The media migration
 registers the original thumbnails from `public/images/projects` and attaches
