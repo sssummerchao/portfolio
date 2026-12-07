@@ -93,6 +93,24 @@ refresh `/qlo` with the pilot enabled to see the edits. To replace an image,
 choose an existing Media item or upload a replacement through the configured
 Blob store. The public build reads Qlo's checked-in content.
 
+The editorial migrations add the eight portfolio case studies imported from
+Webflow. Edit the intro, cover, and project details at the top of each record.
+Under **Sections**, use the **Editorial** layout to add or reorder sections and
+content groups. Groups can contain text, images, galleries, HTTPS links, and
+YouTube videos. The pilot renders the saved edits at each case study's existing
+URL. The public build serves the checked-in Webflow pages.
+
+To create a new page in the pilot, go to **Case Studies → Add Case Study**.
+Enter a title, a unique URL slug, a duration, an overview, and a cover image.
+Add **Editorial** sections and save. The page is available at `/<slug>` in
+the pilot, and the editor's Preview button opens it. To list it on the homepage,
+add a project card with `/<slug>` as its destination.
+
+The seven imports after FeltSpace use indexed positions in the original HTML to
+retain their page-specific layouts. If you change those source snapshots, run
+`python3 scripts/import-editorial-case-studies.py` to regenerate their import data
+and verify that existing section and item IDs still refer to the expected content.
+
 For a Vercel preview, use a protected deployment and set these variables for
 the Preview environment. Protect the deployment before enabling the pilot
 because the first admin setup is available to whoever can reach it.

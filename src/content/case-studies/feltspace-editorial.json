@@ -1,0 +1,367 @@
+{
+  "slug": "feltspace",
+  "title": "FeltSpace",
+  "duration": "Thesis / 2026",
+  "overview": "A personalized ambient system that enables remote partners to share emotions across distance. Each person can express an emotion from their own space, while both environments respond simultaneously to create a sense of shared presence and emotional connection.",
+  "cover": "/images/case-studies/feltspace/6a0a457436e3334e89970916_Final-Demo-2-.gif",
+  "details": [
+    {
+      "label": "Role",
+      "body": "Research\nInteraction Design\n3D Fabrication\nHardware Prototyping\nUser Testing"
+    },
+    {
+      "label": "Advisor",
+      "body": "Haeyoung Kim"
+    },
+    {
+      "label": "tools",
+      "body": "Photon 2\nSensors\nFusion 360\n3D Printer\nJavaScript\nFigma"
+    }
+  ],
+  "sections": [
+    {
+      "id": "feltspace-section-1",
+      "label": null,
+      "heading": null,
+      "body": "To see the complete documentation, use the following links:",
+      "content": [
+        {
+          "id": "feltspace-section-1-group-1",
+          "heading": null,
+          "body": null,
+          "items": [
+            {
+              "kind": "link",
+              "label": "Presentation",
+              "url": "https://www.figma.com/proto/OSdMYGRLxow0vuQEvimqLq/Thesis?node-id=1-8314&t=A7vANrH7Z5GpY2Yj-1",
+              "id": "feltspace-section-1-group-1-item-1"
+            },
+            {
+              "kind": "link",
+              "label": "Full Thesis",
+              "url": "https://drive.google.com/file/d/1fd0P_8_9Lemq3WuPZfWRLTP1awIv0N1Z/view?usp=sharing",
+              "id": "feltspace-section-1-group-1-item-2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feltspace-section-2",
+      "label": "concept",
+      "heading": "Sending and receiving shared emotional signals",
+      "body": "A press-and-hold gesture lets users browse through a set of personalized emotion colors before releasing to send one. When an emotion is shared, both spaces respond with coordinated light and sound, turning an individual feeling into a shared ambient moment.",
+      "content": [
+        {
+          "id": "feltspace-section-2-group-1",
+          "heading": null,
+          "body": null,
+          "items": [
+            {
+              "kind": "image",
+              "image": "/images/case-studies/feltspace/6a0a4bd8979a85fbad0d8d46_no-text3.gif",
+              "imageClass": "img-w-o-margin",
+              "margin": true,
+              "id": "feltspace-section-2-group-1-item-1"
+            },
+            {
+              "kind": "youtube",
+              "videoId": "m8di-fQh0Sg",
+              "id": "feltspace-section-2-group-1-item-2"
+            }
+          ]
+        },
+        {
+          "id": "feltspace-section-2-group-2",
+          "heading": "Personalized device and emotion setup",
+          "body": "Each device can be freely placed within the space and personalized through a simple QR-based setup. Users assign their own light and sound combinations to different emotions, shaping the system around their own emotional language.",
+          "items": [
+            {
+              "kind": "image",
+              "image": "/images/case-studies/feltspace/6a0a4a7b0c27c681cf3013e1_no-text2.gif",
+              "imageClass": "img-w-o-margin",
+              "id": "feltspace-section-2-group-2-item-1"
+            }
+          ]
+        },
+        {
+          "id": "feltspace-section-2-group-3",
+          "heading": "Detecting shared co-presence across spaces",
+          "body": "The main control quietly monitors whether both users are present in their spaces. Once co-presence is detected, a small indicator light appears, signaling that emotional exchange can begin.",
+          "items": [
+            {
+              "kind": "image",
+              "image": "/images/case-studies/feltspace/6a0a4a7bdeccffe46740ddc9_no-text.gif",
+              "imageClass": "img-w-o-margin",
+              "id": "feltspace-section-2-group-3-item-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feltspace-section-3",
+      "label": "How FeltSpace Works",
+      "heading": "Multi-device system for shared ambient communication",
+      "body": "Each person uses a set of three devices: one main controller for sending positive and negative emotions, and two passive responder devices for ambient output. When an emotion is sent, both users’ spaces activate simultaneously through coordinated light and sound, creating a shared emotional experience across distance.",
+      "content": [
+        {
+          "id": "feltspace-section-3-group-1",
+          "heading": null,
+          "body": null,
+          "items": [
+            {
+              "kind": "image",
+              "image": "/images/case-studies/feltspace/6a0a48197e282d68ae911d4b_629c1b5a40ac90e0c5838b40c14399ef_45.png",
+              "imageClass": "img-w-o-margin",
+              "id": "feltspace-section-3-group-1-item-1"
+            }
+          ]
+        },
+        {
+          "id": "feltspace-section-3-group-2",
+          "heading": "Emotion personalization interface",
+          "body": "A companion web interface allows users to personalize emotional mappings enabling devices to react instantly during setup. The interface also explains the purpose and behavior of the system, helping users understand how FeltSpace works. In addition, it provides device status feedback, including offline and connection states, so users can quickly identify when a device is not functioning properly.",
+          "items": [
+            {
+              "kind": "image",
+              "image": "/images/case-studies/feltspace/6a0a52d7ec4156fb48ca543f_a79abf277f18e5a580fb5cf57b57bd17_1222.png",
+              "imageClass": "img-in-card-w-o-margin",
+              "id": "feltspace-section-3-group-2-item-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feltspace-section-4",
+      "label": "prototyping process",
+      "heading": "3D-printed device enclosure and hardware assembly",
+      "body": null,
+      "content": [
+        {
+          "id": "feltspace-section-4-group-1",
+          "heading": null,
+          "body": null,
+          "items": [
+            {
+              "kind": "gallery",
+              "gallery": [
+                {
+                  "image": "/images/case-studies/feltspace/6a0a605de5ddbda2f75d3693_IMG_2479.JPG",
+                  "imageClass": "image-32",
+                  "gridId": null
+                },
+                {
+                  "image": "/images/case-studies/feltspace/6a0a607988359cf5dab4a9ad_IMG_2470.JPG",
+                  "imageClass": "image-35",
+                  "gridId": "w-node-bf23579e-6861-3bbe-a6a9-5a6dd62e9685-fb768292"
+                },
+                {
+                  "image": "/images/case-studies/feltspace/6a0a6096d11e7ee35949a818_IMG_2472-2.JPG",
+                  "imageClass": "image-35",
+                  "gridId": "w-node-_34788f4c-f2e6-72c9-8885-51d663a33195-fb768292"
+                },
+                {
+                  "image": "/images/case-studies/feltspace/6a0a609be48927ad403f7a03_IMG_2546-2.JPG",
+                  "imageClass": "image-35",
+                  "gridId": "w-node-_6f71e7da-477c-b2f7-11a2-e6a12cd23676-fb768292"
+                },
+                {
+                  "image": "/images/case-studies/feltspace/6a0a6062a37b890b571bf81c_IMG_2482.JPG",
+                  "imageClass": "image-36",
+                  "gridId": null
+                },
+                {
+                  "image": "/images/case-studies/feltspace/6a0a6a50ed6e058ad7ccace6_IMG_2574.JPG",
+                  "imageClass": "image-36",
+                  "gridId": null
+                },
+                {
+                  "image": "/images/case-studies/feltspace/6a0a6a2ea9a3646fb7bbaef9_IMG_3111.JPG",
+                  "imageClass": "image-36",
+                  "gridId": null
+                },
+                {
+                  "image": "/images/case-studies/feltspace/6a0a638822e43100ffc21076_Reduce-JPEG-File-Size.jpg",
+                  "imageClass": "image-33",
+                  "gridId": "w-node-bf23579e-6861-3bbe-a6a9-5a6dd62e9687-fb768292"
+                }
+              ],
+              "id": "feltspace-section-4-group-1-item-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feltspace-section-5",
+      "label": "User testing",
+      "heading": "Lab testing and home deployment",
+      "body": "The devices were evaluated in both controlled laboratory settings and private homes. The lab study focused on testing device stability, perceptibility, and system behavior under controlled conditions, while the in-home deployment examined how the devices influenced everyday behavior, emotional awareness, and communication over time.",
+      "content": [
+        {
+          "id": "feltspace-section-5-group-1",
+          "heading": null,
+          "body": null,
+          "items": [
+            {
+              "kind": "gallery",
+              "gallery": [
+                {
+                  "image": "/images/case-studies/feltspace/6a0a6759504d69fa3f2bcdf4_IMG_2735.JPG",
+                  "imageClass": "image-32",
+                  "gridId": null
+                },
+                {
+                  "image": "/images/case-studies/feltspace/6a0a676db3ca3c40279ea684_IMG_2912-2.JPG",
+                  "imageClass": "image-35",
+                  "gridId": "w-node-_83529a9c-8c0a-7baf-7861-9aa8ab0c5302-fb768292"
+                },
+                {
+                  "image": "/images/case-studies/feltspace/6a0a6776b84dedfa592d0521_IMG_2937.JPG",
+                  "imageClass": "image-35",
+                  "gridId": "w-node-_83529a9c-8c0a-7baf-7861-9aa8ab0c5303-fb768292"
+                },
+                {
+                  "image": "/images/case-studies/feltspace/6a0a67aa053a77d71ce4a159_IMG_3026.JPG",
+                  "imageClass": "image-35",
+                  "gridId": "w-node-_83b31085-7925-50cd-6d5c-32aa6dd6e9a0-fb768292"
+                },
+                {
+                  "image": "/images/case-studies/feltspace/6a0a67ba510f4dbf1ce822e4_IMG_2970.JPG",
+                  "imageClass": "image-35",
+                  "gridId": "w-node-efe39b95-8139-5a8e-d462-852fc5f41384-fb768292"
+                },
+                {
+                  "image": "/images/case-studies/feltspace/6a0a68d125a70d467130503a_IMG_3577.JPG",
+                  "imageClass": "image-35",
+                  "gridId": "w-node-_83529a9c-8c0a-7baf-7861-9aa8ab0c5304-fb768292"
+                },
+                {
+                  "image": "/images/case-studies/feltspace/6a0a68d42ef3882afc90d6bd_IMG_3579.JPG",
+                  "imageClass": "image-35",
+                  "gridId": "w-node-b21a208e-1ae9-dcd3-e2fe-83a00d4a70aa-fb768292"
+                },
+                {
+                  "image": "/images/case-studies/feltspace/6a0a68efa39ac455168a0432_IMG_3445.JPG",
+                  "imageClass": "image-35",
+                  "gridId": "w-node-_389b09f9-adc7-9a5f-54c6-f885b0c2ec9c-fb768292"
+                },
+                {
+                  "image": "/images/case-studies/feltspace/6a0a68ca4dab722551bcd4c0_IMG_3429.JPG",
+                  "imageClass": "image-35",
+                  "gridId": "w-node-_1a5a900f-0a47-fc83-efce-5f4696eb26ac-fb768292"
+                },
+                {
+                  "image": "/images/case-studies/feltspace/6a0a68f8d00ecc41e81d2930_IMG_3398.jpg",
+                  "imageClass": "image-35",
+                  "gridId": "w-node-a857bd7f-9237-555b-72c0-4e9757b3622b-fb768292"
+                },
+                {
+                  "image": "/images/case-studies/feltspace/6a0a68fea324d8799c75cbc4_IMG_3442.JPG",
+                  "imageClass": "image-35",
+                  "gridId": "w-node-e1141068-ac07-9c7c-2ca9-4bbe312b274f-fb768292"
+                },
+                {
+                  "image": "/images/case-studies/feltspace/6a0a697f23d9a93d2c92c34e_IMG_3575.JPG",
+                  "imageClass": "image-35",
+                  "gridId": "w-node-e3b2e4b5-ef98-79e9-1111-c9f52ad2669a-fb768292"
+                },
+                {
+                  "image": "/images/case-studies/feltspace/6a0a6982647c822a5bf9864c_IMG_3582.JPG",
+                  "imageClass": "image-35",
+                  "gridId": "w-node-_39bd2233-220c-0e37-e830-0fe8863d4de9-fb768292"
+                },
+                {
+                  "image": "/images/case-studies/feltspace/6a0a673b47e33ae235e51157_IMG_2674.JPG",
+                  "imageClass": "image-33",
+                  "gridId": "w-node-_83529a9c-8c0a-7baf-7861-9aa8ab0c5306-fb768292"
+                }
+              ],
+              "id": "feltspace-section-5-group-1-item-1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "images": {
+    "/images/case-studies/feltspace/6a0a457436e3334e89970916_Final-Demo-2-.gif": {},
+    "/images/case-studies/feltspace/6a0a4bd8979a85fbad0d8d46_no-text3.gif": {},
+    "/images/case-studies/feltspace/6a0a4a7b0c27c681cf3013e1_no-text2.gif": {},
+    "/images/case-studies/feltspace/6a0a4a7bdeccffe46740ddc9_no-text.gif": {},
+    "/images/case-studies/feltspace/6a0a48197e282d68ae911d4b_629c1b5a40ac90e0c5838b40c14399ef_45.png": {
+      "srcset": "/images/case-studies/feltspace/6a0a48197e282d68ae911d4b_629c1b5a40ac90e0c5838b40c14399ef_45-p-500.png 500w, /images/case-studies/feltspace/6a0a48197e282d68ae911d4b_629c1b5a40ac90e0c5838b40c14399ef_45-p-800.png 800w, /images/case-studies/feltspace/6a0a48197e282d68ae911d4b_629c1b5a40ac90e0c5838b40c14399ef_45-p-1080.png 1080w, /images/case-studies/feltspace/6a0a48197e282d68ae911d4b_629c1b5a40ac90e0c5838b40c14399ef_45-p-1600.png 1600w, /images/case-studies/feltspace/6a0a48197e282d68ae911d4b_629c1b5a40ac90e0c5838b40c14399ef_45-p-2000.png 2000w, /images/case-studies/feltspace/6a0a48197e282d68ae911d4b_629c1b5a40ac90e0c5838b40c14399ef_45-p-2600.png 2600w, /images/case-studies/feltspace/6a0a48197e282d68ae911d4b_629c1b5a40ac90e0c5838b40c14399ef_45.png 2880w"
+    },
+    "/images/case-studies/feltspace/6a0a52d7ec4156fb48ca543f_a79abf277f18e5a580fb5cf57b57bd17_1222.png": {
+      "srcset": "/images/case-studies/feltspace/6a0a52d7ec4156fb48ca543f_a79abf277f18e5a580fb5cf57b57bd17_1222-p-500.png 500w, /images/case-studies/feltspace/6a0a52d7ec4156fb48ca543f_a79abf277f18e5a580fb5cf57b57bd17_1222-p-800.png 800w, /images/case-studies/feltspace/6a0a52d7ec4156fb48ca543f_a79abf277f18e5a580fb5cf57b57bd17_1222-p-1080.png 1080w, /images/case-studies/feltspace/6a0a52d7ec4156fb48ca543f_a79abf277f18e5a580fb5cf57b57bd17_1222.png 1496w"
+    },
+    "/images/case-studies/feltspace/6a0a605de5ddbda2f75d3693_IMG_2479.JPG": {
+      "srcset": "/images/case-studies/feltspace/6a0a605de5ddbda2f75d3693_IMG_2479-p-500.jpg 500w, /images/case-studies/feltspace/6a0a605de5ddbda2f75d3693_IMG_2479-p-800.jpg 800w, /images/case-studies/feltspace/6a0a605de5ddbda2f75d3693_IMG_2479-p-1080.jpg 1080w, /images/case-studies/feltspace/6a0a605de5ddbda2f75d3693_IMG_2479-p-1600.jpg 1600w, /images/case-studies/feltspace/6a0a605de5ddbda2f75d3693_IMG_2479-p-2000.jpg 2000w, /images/case-studies/feltspace/6a0a605de5ddbda2f75d3693_IMG_2479-p-2600.jpg 2600w, /images/case-studies/feltspace/6a0a605de5ddbda2f75d3693_IMG_2479-p-3200.jpg 3200w, /images/case-studies/feltspace/6a0a605de5ddbda2f75d3693_IMG_2479.JPG 4032w"
+    },
+    "/images/case-studies/feltspace/6a0a607988359cf5dab4a9ad_IMG_2470.JPG": {
+      "srcset": "/images/case-studies/feltspace/6a0a607988359cf5dab4a9ad_IMG_2470-p-500.jpg 500w, /images/case-studies/feltspace/6a0a607988359cf5dab4a9ad_IMG_2470-p-800.jpg 800w, /images/case-studies/feltspace/6a0a607988359cf5dab4a9ad_IMG_2470-p-1080.jpg 1080w, /images/case-studies/feltspace/6a0a607988359cf5dab4a9ad_IMG_2470-p-1600.jpg 1600w, /images/case-studies/feltspace/6a0a607988359cf5dab4a9ad_IMG_2470-p-2000.jpg 2000w, /images/case-studies/feltspace/6a0a607988359cf5dab4a9ad_IMG_2470-p-2600.jpg 2600w, /images/case-studies/feltspace/6a0a607988359cf5dab4a9ad_IMG_2470.JPG 3024w"
+    },
+    "/images/case-studies/feltspace/6a0a6096d11e7ee35949a818_IMG_2472-2.JPG": {
+      "srcset": "/images/case-studies/feltspace/6a0a6096d11e7ee35949a818_IMG_2472-2-p-500.jpg 500w, /images/case-studies/feltspace/6a0a6096d11e7ee35949a818_IMG_2472-2-p-800.jpg 800w, /images/case-studies/feltspace/6a0a6096d11e7ee35949a818_IMG_2472-2-p-1080.jpg 1080w, /images/case-studies/feltspace/6a0a6096d11e7ee35949a818_IMG_2472-2-p-1600.jpg 1600w, /images/case-studies/feltspace/6a0a6096d11e7ee35949a818_IMG_2472-2-p-2000.jpg 2000w, /images/case-studies/feltspace/6a0a6096d11e7ee35949a818_IMG_2472-2-p-2600.jpg 2600w, /images/case-studies/feltspace/6a0a6096d11e7ee35949a818_IMG_2472-2.JPG 3024w"
+    },
+    "/images/case-studies/feltspace/6a0a609be48927ad403f7a03_IMG_2546-2.JPG": {
+      "srcset": "/images/case-studies/feltspace/6a0a609be48927ad403f7a03_IMG_2546-2-p-500.jpg 500w, /images/case-studies/feltspace/6a0a609be48927ad403f7a03_IMG_2546-2-p-800.jpg 800w, /images/case-studies/feltspace/6a0a609be48927ad403f7a03_IMG_2546-2-p-1080.jpg 1080w, /images/case-studies/feltspace/6a0a609be48927ad403f7a03_IMG_2546-2-p-1600.jpg 1600w, /images/case-studies/feltspace/6a0a609be48927ad403f7a03_IMG_2546-2-p-2000.jpg 2000w, /images/case-studies/feltspace/6a0a609be48927ad403f7a03_IMG_2546-2-p-2600.jpg 2600w, /images/case-studies/feltspace/6a0a609be48927ad403f7a03_IMG_2546-2.JPG 3024w"
+    },
+    "/images/case-studies/feltspace/6a0a6062a37b890b571bf81c_IMG_2482.JPG": {
+      "srcset": "/images/case-studies/feltspace/6a0a6062a37b890b571bf81c_IMG_2482-p-500.jpg 500w, /images/case-studies/feltspace/6a0a6062a37b890b571bf81c_IMG_2482-p-800.jpg 800w, /images/case-studies/feltspace/6a0a6062a37b890b571bf81c_IMG_2482-p-1080.jpg 1080w, /images/case-studies/feltspace/6a0a6062a37b890b571bf81c_IMG_2482-p-1600.jpg 1600w, /images/case-studies/feltspace/6a0a6062a37b890b571bf81c_IMG_2482-p-2000.jpg 2000w, /images/case-studies/feltspace/6a0a6062a37b890b571bf81c_IMG_2482-p-2600.jpg 2600w, /images/case-studies/feltspace/6a0a6062a37b890b571bf81c_IMG_2482.JPG 3024w"
+    },
+    "/images/case-studies/feltspace/6a0a6a50ed6e058ad7ccace6_IMG_2574.JPG": {
+      "srcset": "/images/case-studies/feltspace/6a0a6a50ed6e058ad7ccace6_IMG_2574-p-500.jpg 500w, /images/case-studies/feltspace/6a0a6a50ed6e058ad7ccace6_IMG_2574-p-800.jpg 800w, /images/case-studies/feltspace/6a0a6a50ed6e058ad7ccace6_IMG_2574-p-1080.jpg 1080w, /images/case-studies/feltspace/6a0a6a50ed6e058ad7ccace6_IMG_2574-p-1600.jpg 1600w, /images/case-studies/feltspace/6a0a6a50ed6e058ad7ccace6_IMG_2574-p-2000.jpg 2000w, /images/case-studies/feltspace/6a0a6a50ed6e058ad7ccace6_IMG_2574-p-2600.jpg 2600w, /images/case-studies/feltspace/6a0a6a50ed6e058ad7ccace6_IMG_2574-p-3200.jpg 3200w, /images/case-studies/feltspace/6a0a6a50ed6e058ad7ccace6_IMG_2574.JPG 4032w"
+    },
+    "/images/case-studies/feltspace/6a0a6a2ea9a3646fb7bbaef9_IMG_3111.JPG": {
+      "srcset": "/images/case-studies/feltspace/6a0a6a2ea9a3646fb7bbaef9_IMG_3111-p-500.jpg 500w, /images/case-studies/feltspace/6a0a6a2ea9a3646fb7bbaef9_IMG_3111-p-800.jpg 800w, /images/case-studies/feltspace/6a0a6a2ea9a3646fb7bbaef9_IMG_3111-p-1080.jpg 1080w, /images/case-studies/feltspace/6a0a6a2ea9a3646fb7bbaef9_IMG_3111-p-1600.jpg 1600w, /images/case-studies/feltspace/6a0a6a2ea9a3646fb7bbaef9_IMG_3111-p-2000.jpg 2000w, /images/case-studies/feltspace/6a0a6a2ea9a3646fb7bbaef9_IMG_3111-p-2600.jpg 2600w, /images/case-studies/feltspace/6a0a6a2ea9a3646fb7bbaef9_IMG_3111-p-3200.jpg 3200w, /images/case-studies/feltspace/6a0a6a2ea9a3646fb7bbaef9_IMG_3111.JPG 4032w"
+    },
+    "/images/case-studies/feltspace/6a0a638822e43100ffc21076_Reduce-JPEG-File-Size.jpg": {
+      "srcset": "/images/case-studies/feltspace/6a0a638822e43100ffc21076_Reduce-JPEG-File-Size-p-500.jpg 500w, /images/case-studies/feltspace/6a0a638822e43100ffc21076_Reduce-JPEG-File-Size-p-800.jpg 800w, /images/case-studies/feltspace/6a0a638822e43100ffc21076_Reduce-JPEG-File-Size-p-1080.jpg 1080w, /images/case-studies/feltspace/6a0a638822e43100ffc21076_Reduce-JPEG-File-Size-p-1600.jpg 1600w, /images/case-studies/feltspace/6a0a638822e43100ffc21076_Reduce-JPEG-File-Size-p-2000.jpg 2000w, /images/case-studies/feltspace/6a0a638822e43100ffc21076_Reduce-JPEG-File-Size-p-2600.jpg 2600w, /images/case-studies/feltspace/6a0a638822e43100ffc21076_Reduce-JPEG-File-Size-p-3200.jpg 3200w, /images/case-studies/feltspace/6a0a638822e43100ffc21076_Reduce-JPEG-File-Size.jpg 4032w"
+    },
+    "/images/case-studies/feltspace/6a0a6759504d69fa3f2bcdf4_IMG_2735.JPG": {
+      "srcset": "/images/case-studies/feltspace/6a0a6759504d69fa3f2bcdf4_IMG_2735-p-500.jpg 500w, /images/case-studies/feltspace/6a0a6759504d69fa3f2bcdf4_IMG_2735-p-800.jpg 800w, /images/case-studies/feltspace/6a0a6759504d69fa3f2bcdf4_IMG_2735-p-1080.jpg 1080w, /images/case-studies/feltspace/6a0a6759504d69fa3f2bcdf4_IMG_2735-p-1600.jpg 1600w, /images/case-studies/feltspace/6a0a6759504d69fa3f2bcdf4_IMG_2735-p-2000.jpg 2000w, /images/case-studies/feltspace/6a0a6759504d69fa3f2bcdf4_IMG_2735-p-2600.jpg 2600w, /images/case-studies/feltspace/6a0a6759504d69fa3f2bcdf4_IMG_2735.JPG 3024w"
+    },
+    "/images/case-studies/feltspace/6a0a676db3ca3c40279ea684_IMG_2912-2.JPG": {
+      "srcset": "/images/case-studies/feltspace/6a0a676db3ca3c40279ea684_IMG_2912-2-p-500.jpg 500w, /images/case-studies/feltspace/6a0a676db3ca3c40279ea684_IMG_2912-2-p-800.jpg 800w, /images/case-studies/feltspace/6a0a676db3ca3c40279ea684_IMG_2912-2-p-1080.jpg 1080w, /images/case-studies/feltspace/6a0a676db3ca3c40279ea684_IMG_2912-2-p-1600.jpg 1600w, /images/case-studies/feltspace/6a0a676db3ca3c40279ea684_IMG_2912-2-p-2000.jpg 2000w, /images/case-studies/feltspace/6a0a676db3ca3c40279ea684_IMG_2912-2-p-2600.jpg 2600w, /images/case-studies/feltspace/6a0a676db3ca3c40279ea684_IMG_2912-2-p-3200.jpg 3200w, /images/case-studies/feltspace/6a0a676db3ca3c40279ea684_IMG_2912-2.JPG 4032w"
+    },
+    "/images/case-studies/feltspace/6a0a6776b84dedfa592d0521_IMG_2937.JPG": {
+      "srcset": "/images/case-studies/feltspace/6a0a6776b84dedfa592d0521_IMG_2937-p-500.jpg 500w, /images/case-studies/feltspace/6a0a6776b84dedfa592d0521_IMG_2937-p-800.jpg 800w, /images/case-studies/feltspace/6a0a6776b84dedfa592d0521_IMG_2937-p-1080.jpg 1080w, /images/case-studies/feltspace/6a0a6776b84dedfa592d0521_IMG_2937-p-1600.jpg 1600w, /images/case-studies/feltspace/6a0a6776b84dedfa592d0521_IMG_2937-p-2000.jpg 2000w, /images/case-studies/feltspace/6a0a6776b84dedfa592d0521_IMG_2937-p-2600.jpg 2600w, /images/case-studies/feltspace/6a0a6776b84dedfa592d0521_IMG_2937-p-3200.jpg 3200w, /images/case-studies/feltspace/6a0a6776b84dedfa592d0521_IMG_2937.JPG 4032w"
+    },
+    "/images/case-studies/feltspace/6a0a67aa053a77d71ce4a159_IMG_3026.JPG": {
+      "srcset": "/images/case-studies/feltspace/6a0a67aa053a77d71ce4a159_IMG_3026-p-500.jpg 500w, /images/case-studies/feltspace/6a0a67aa053a77d71ce4a159_IMG_3026-p-800.jpg 800w, /images/case-studies/feltspace/6a0a67aa053a77d71ce4a159_IMG_3026-p-1080.jpg 1080w, /images/case-studies/feltspace/6a0a67aa053a77d71ce4a159_IMG_3026-p-1600.jpg 1600w, /images/case-studies/feltspace/6a0a67aa053a77d71ce4a159_IMG_3026-p-2000.jpg 2000w, /images/case-studies/feltspace/6a0a67aa053a77d71ce4a159_IMG_3026-p-2600.jpg 2600w, /images/case-studies/feltspace/6a0a67aa053a77d71ce4a159_IMG_3026-p-3200.jpg 3200w, /images/case-studies/feltspace/6a0a67aa053a77d71ce4a159_IMG_3026.JPG 4032w"
+    },
+    "/images/case-studies/feltspace/6a0a67ba510f4dbf1ce822e4_IMG_2970.JPG": {
+      "srcset": "/images/case-studies/feltspace/6a0a67ba510f4dbf1ce822e4_IMG_2970-p-500.jpg 500w, /images/case-studies/feltspace/6a0a67ba510f4dbf1ce822e4_IMG_2970-p-800.jpg 800w, /images/case-studies/feltspace/6a0a67ba510f4dbf1ce822e4_IMG_2970-p-1080.jpg 1080w, /images/case-studies/feltspace/6a0a67ba510f4dbf1ce822e4_IMG_2970-p-1600.jpg 1600w, /images/case-studies/feltspace/6a0a67ba510f4dbf1ce822e4_IMG_2970-p-2000.jpg 2000w, /images/case-studies/feltspace/6a0a67ba510f4dbf1ce822e4_IMG_2970-p-2600.jpg 2600w, /images/case-studies/feltspace/6a0a67ba510f4dbf1ce822e4_IMG_2970-p-3200.jpg 3200w, /images/case-studies/feltspace/6a0a67ba510f4dbf1ce822e4_IMG_2970.JPG 4032w"
+    },
+    "/images/case-studies/feltspace/6a0a68d125a70d467130503a_IMG_3577.JPG": {
+      "srcset": "/images/case-studies/feltspace/6a0a68d125a70d467130503a_IMG_3577-p-500.jpg 500w, /images/case-studies/feltspace/6a0a68d125a70d467130503a_IMG_3577-p-800.jpg 800w, /images/case-studies/feltspace/6a0a68d125a70d467130503a_IMG_3577-p-1080.jpg 1080w, /images/case-studies/feltspace/6a0a68d125a70d467130503a_IMG_3577-p-1600.jpg 1600w, /images/case-studies/feltspace/6a0a68d125a70d467130503a_IMG_3577-p-2000.jpg 2000w, /images/case-studies/feltspace/6a0a68d125a70d467130503a_IMG_3577-p-2600.jpg 2600w, /images/case-studies/feltspace/6a0a68d125a70d467130503a_IMG_3577-p-3200.jpg 3200w, /images/case-studies/feltspace/6a0a68d125a70d467130503a_IMG_3577.JPG 4032w"
+    },
+    "/images/case-studies/feltspace/6a0a68d42ef3882afc90d6bd_IMG_3579.JPG": {
+      "srcset": "/images/case-studies/feltspace/6a0a68d42ef3882afc90d6bd_IMG_3579-p-500.jpg 500w, /images/case-studies/feltspace/6a0a68d42ef3882afc90d6bd_IMG_3579-p-800.jpg 800w, /images/case-studies/feltspace/6a0a68d42ef3882afc90d6bd_IMG_3579-p-1080.jpg 1080w, /images/case-studies/feltspace/6a0a68d42ef3882afc90d6bd_IMG_3579-p-1600.jpg 1600w, /images/case-studies/feltspace/6a0a68d42ef3882afc90d6bd_IMG_3579-p-2000.jpg 2000w, /images/case-studies/feltspace/6a0a68d42ef3882afc90d6bd_IMG_3579-p-2600.jpg 2600w, /images/case-studies/feltspace/6a0a68d42ef3882afc90d6bd_IMG_3579-p-3200.jpg 3200w, /images/case-studies/feltspace/6a0a68d42ef3882afc90d6bd_IMG_3579.JPG 4032w"
+    },
+    "/images/case-studies/feltspace/6a0a68efa39ac455168a0432_IMG_3445.JPG": {
+      "srcset": "/images/case-studies/feltspace/6a0a68efa39ac455168a0432_IMG_3445-p-500.jpg 500w, /images/case-studies/feltspace/6a0a68efa39ac455168a0432_IMG_3445-p-800.jpg 800w, /images/case-studies/feltspace/6a0a68efa39ac455168a0432_IMG_3445-p-1080.jpg 1080w, /images/case-studies/feltspace/6a0a68efa39ac455168a0432_IMG_3445-p-1600.jpg 1600w, /images/case-studies/feltspace/6a0a68efa39ac455168a0432_IMG_3445-p-2000.jpg 2000w, /images/case-studies/feltspace/6a0a68efa39ac455168a0432_IMG_3445-p-2600.jpg 2600w, /images/case-studies/feltspace/6a0a68efa39ac455168a0432_IMG_3445.JPG 3024w"
+    },
+    "/images/case-studies/feltspace/6a0a68ca4dab722551bcd4c0_IMG_3429.JPG": {
+      "srcset": "/images/case-studies/feltspace/6a0a68ca4dab722551bcd4c0_IMG_3429-p-500.jpg 500w, /images/case-studies/feltspace/6a0a68ca4dab722551bcd4c0_IMG_3429-p-800.jpg 800w, /images/case-studies/feltspace/6a0a68ca4dab722551bcd4c0_IMG_3429-p-1080.jpg 1080w, /images/case-studies/feltspace/6a0a68ca4dab722551bcd4c0_IMG_3429-p-1600.jpg 1600w, /images/case-studies/feltspace/6a0a68ca4dab722551bcd4c0_IMG_3429-p-2000.jpg 2000w, /images/case-studies/feltspace/6a0a68ca4dab722551bcd4c0_IMG_3429-p-2600.jpg 2600w, /images/case-studies/feltspace/6a0a68ca4dab722551bcd4c0_IMG_3429.JPG 3024w"
+    },
+    "/images/case-studies/feltspace/6a0a68f8d00ecc41e81d2930_IMG_3398.jpg": {
+      "srcset": "/images/case-studies/feltspace/6a0a68f8d00ecc41e81d2930_IMG_3398-p-500.jpg 500w, /images/case-studies/feltspace/6a0a68f8d00ecc41e81d2930_IMG_3398-p-800.jpg 800w, /images/case-studies/feltspace/6a0a68f8d00ecc41e81d2930_IMG_3398-p-1080.jpg 1080w, /images/case-studies/feltspace/6a0a68f8d00ecc41e81d2930_IMG_3398-p-1600.jpg 1600w, /images/case-studies/feltspace/6a0a68f8d00ecc41e81d2930_IMG_3398-p-2000.jpg 2000w, /images/case-studies/feltspace/6a0a68f8d00ecc41e81d2930_IMG_3398-p-2600.jpg 2600w, /images/case-studies/feltspace/6a0a68f8d00ecc41e81d2930_IMG_3398-p-3200.jpg 3200w, /images/case-studies/feltspace/6a0a68f8d00ecc41e81d2930_IMG_3398.jpg 4031w"
+    },
+    "/images/case-studies/feltspace/6a0a68fea324d8799c75cbc4_IMG_3442.JPG": {
+      "srcset": "/images/case-studies/feltspace/6a0a68fea324d8799c75cbc4_IMG_3442-p-500.jpg 500w, /images/case-studies/feltspace/6a0a68fea324d8799c75cbc4_IMG_3442-p-800.jpg 800w, /images/case-studies/feltspace/6a0a68fea324d8799c75cbc4_IMG_3442-p-1080.jpg 1080w, /images/case-studies/feltspace/6a0a68fea324d8799c75cbc4_IMG_3442-p-1600.jpg 1600w, /images/case-studies/feltspace/6a0a68fea324d8799c75cbc4_IMG_3442-p-2000.jpg 2000w, /images/case-studies/feltspace/6a0a68fea324d8799c75cbc4_IMG_3442-p-2600.jpg 2600w, /images/case-studies/feltspace/6a0a68fea324d8799c75cbc4_IMG_3442-p-3200.jpg 3200w, /images/case-studies/feltspace/6a0a68fea324d8799c75cbc4_IMG_3442.JPG 4032w"
+    },
+    "/images/case-studies/feltspace/6a0a697f23d9a93d2c92c34e_IMG_3575.JPG": {
+      "srcset": "/images/case-studies/feltspace/6a0a697f23d9a93d2c92c34e_IMG_3575-p-500.jpg 500w, /images/case-studies/feltspace/6a0a697f23d9a93d2c92c34e_IMG_3575-p-800.jpg 800w, /images/case-studies/feltspace/6a0a697f23d9a93d2c92c34e_IMG_3575-p-1080.jpg 1080w, /images/case-studies/feltspace/6a0a697f23d9a93d2c92c34e_IMG_3575-p-1600.jpg 1600w, /images/case-studies/feltspace/6a0a697f23d9a93d2c92c34e_IMG_3575-p-2000.jpg 2000w, /images/case-studies/feltspace/6a0a697f23d9a93d2c92c34e_IMG_3575-p-2600.jpg 2600w, /images/case-studies/feltspace/6a0a697f23d9a93d2c92c34e_IMG_3575-p-3200.jpg 3200w, /images/case-studies/feltspace/6a0a697f23d9a93d2c92c34e_IMG_3575.JPG 4032w"
+    },
+    "/images/case-studies/feltspace/6a0a6982647c822a5bf9864c_IMG_3582.JPG": {
+      "srcset": "/images/case-studies/feltspace/6a0a6982647c822a5bf9864c_IMG_3582-p-500.jpg 500w, /images/case-studies/feltspace/6a0a6982647c822a5bf9864c_IMG_3582-p-800.jpg 800w, /images/case-studies/feltspace/6a0a6982647c822a5bf9864c_IMG_3582-p-1080.jpg 1080w, /images/case-studies/feltspace/6a0a6982647c822a5bf9864c_IMG_3582-p-1600.jpg 1600w, /images/case-studies/feltspace/6a0a6982647c822a5bf9864c_IMG_3582-p-2000.jpg 2000w, /images/case-studies/feltspace/6a0a6982647c822a5bf9864c_IMG_3582-p-2600.jpg 2600w, /images/case-studies/feltspace/6a0a6982647c822a5bf9864c_IMG_3582-p-3200.jpg 3200w, /images/case-studies/feltspace/6a0a6982647c822a5bf9864c_IMG_3582.JPG 4032w"
+    },
+    "/images/case-studies/feltspace/6a0a673b47e33ae235e51157_IMG_2674.JPG": {
+      "srcset": "/images/case-studies/feltspace/6a0a673b47e33ae235e51157_IMG_2674-p-500.jpg 500w, /images/case-studies/feltspace/6a0a673b47e33ae235e51157_IMG_2674-p-800.jpg 800w, /images/case-studies/feltspace/6a0a673b47e33ae235e51157_IMG_2674-p-1080.jpg 1080w, /images/case-studies/feltspace/6a0a673b47e33ae235e51157_IMG_2674-p-1600.jpg 1600w, /images/case-studies/feltspace/6a0a673b47e33ae235e51157_IMG_2674-p-2000.jpg 2000w, /images/case-studies/feltspace/6a0a673b47e33ae235e51157_IMG_2674-p-2600.jpg 2600w, /images/case-studies/feltspace/6a0a673b47e33ae235e51157_IMG_2674.JPG 3024w"
+    }
+  }
+}

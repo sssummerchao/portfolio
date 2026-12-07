@@ -1,0 +1,5051 @@
+{
+  "bone-hunters": {
+    "slug": "bone-hunters",
+    "title": "The Bone Hunters",
+    "duration": "5 Weeks / 2024",
+    "overview": "Museums offer rich resources for children to play and learn, but play often lacks meaningful learning. Bone Hunters bridges this gap through play-based, tangible interactions that connect children to museum exhibits.",
+    "cover": "/images/case-studies/bone-hunters/6778b840323c341c6bee1d69_Bone-cover.png",
+    "details": [
+      {
+        "label": "Role",
+        "body": "Experience Design\nPrototyping\nVisual Design\nAnimation"
+      },
+      {
+        "label": "team",
+        "body": "Sam Ho\nMia Jeong\nNikita Valluri"
+      },
+      {
+        "label": "tools",
+        "body": "Figma\nAfter Effect\nUnity"
+      }
+    ],
+    "sections": [
+      {
+        "id": "bone-hunters-section-1",
+        "span": [
+          1854,
+          1887,
+          3049,
+          3059
+        ],
+        "fields": {
+          "label": {
+            "value": "challenge",
+            "span": [
+              2114,
+              2132,
+              2141,
+              2145
+            ]
+          },
+          "heading": {
+            "value": "Bridging exploration and science for young visitors",
+            "span": [
+              2145,
+              2173,
+              2224,
+              2229
+            ]
+          },
+          "body": {
+            "value": "The Carnegie Museum of Natural History houses millions of specimens, yet current exhibits often fail to convey the ongoing scientific work behind the scenes. For young children, the lack of immersive and interactive elements at the Bone Hunters Quarry limits their ability to engage deeply.",
+            "span": [
+              2229,
+              2263,
+              2553,
+              2557
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/677894fb1f3da7e78d16fc0b_museum.jpg",
+            "span": [
+              2563,
+              3031,
+              3031,
+              3031
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-1-item-1"
+          }
+        ]
+      },
+      {
+        "id": "bone-hunters-section-2",
+        "span": [
+          3059,
+          3092,
+          6506,
+          6516
+        ],
+        "fields": {
+          "label": {
+            "value": "bone hunters",
+            "span": [
+              3332,
+              3350,
+              3362,
+              3366
+            ]
+          },
+          "heading": {
+            "value": "Immersive, hands-on fossil learning experience",
+            "span": [
+              3366,
+              3394,
+              3440,
+              3445
+            ]
+          },
+          "body": {
+            "value": "The journey begins with an narrative - a short story that orients visitors on what is going on, and what they need to do.",
+            "span": [
+              3658,
+              3692,
+              3813,
+              3817
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/6778a62e1ac6cc156ade0784_Bone1.gif",
+            "span": [
+              3451,
+              3578,
+              3578,
+              3578
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-2-item-1"
+          },
+          {
+            "kind": "text",
+            "span": [
+              3609,
+              3641,
+              3654,
+              3658
+            ],
+            "text": "1. Onboarding",
+            "id": "bone-hunters-section-2-item-2"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/6778a63bf6ef7ca3e1facb81_Bone2.gif",
+            "span": [
+              3823,
+              3950,
+              3950,
+              3950
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-2-item-3"
+          },
+          {
+            "kind": "text",
+            "span": [
+              3981,
+              4013,
+              4028,
+              4032
+            ],
+            "text": "2. Bone hunting",
+            "id": "bone-hunters-section-2-item-4"
+          },
+          {
+            "kind": "text",
+            "span": [
+              4032,
+              4066,
+              4130,
+              4134
+            ],
+            "text": "Visitors will be guided to the dig site to find dinosaur bones.",
+            "id": "bone-hunters-section-2-item-5"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/6778a6488f023e7f8282de10_Bone3.gif",
+            "span": [
+              4140,
+              4267,
+              4267,
+              4267
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-2-item-6"
+          },
+          {
+            "kind": "text",
+            "span": [
+              4298,
+              4330,
+              4352,
+              4356
+            ],
+            "text": "3. Bone identification",
+            "id": "bone-hunters-section-2-item-7"
+          },
+          {
+            "kind": "text",
+            "span": [
+              4356,
+              4390,
+              4581,
+              4585
+            ],
+            "text": "After finding bones, visitors can explore them at the interactive table, where they can examine fossils with skin layers, learn about the animal's diet, and study its skeletal structure.",
+            "id": "bone-hunters-section-2-item-8"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/6778a6513f581fa54c8ad7c8_Bone4.gif",
+            "span": [
+              4616,
+              4742,
+              4742,
+              4742
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-2-item-9"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/6778ad9b1f3da7e78d21925f_Bone-4.5.gif",
+            "span": [
+              4748,
+              4878,
+              4878,
+              4878
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-2-item-10"
+          },
+          {
+            "kind": "text",
+            "span": [
+              4909,
+              4941,
+              4960,
+              4964
+            ],
+            "text": "4. Bone preparation",
+            "id": "bone-hunters-section-2-item-11"
+          },
+          {
+            "kind": "text",
+            "span": [
+              4964,
+              4998,
+              5140,
+              5144
+            ],
+            "text": "After learning about their fossils, we will guide them to the other part of the table to learn how paleontologist prepare bones for research.",
+            "id": "bone-hunters-section-2-item-12"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/6778a659ed0c7c25925771b4_Bone5.gif",
+            "span": [
+              5175,
+              5301,
+              5301,
+              5301
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-2-item-13"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/6778a662878bfd727a62e3e4_Bone6.gif",
+            "span": [
+              5332,
+              5458,
+              5458,
+              5458
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-2-item-14"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/6778a7fbb567d06d35106302_Bone7.gif",
+            "span": [
+              5464,
+              5591,
+              5591,
+              5591
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-2-item-15"
+          },
+          {
+            "kind": "text",
+            "span": [
+              5622,
+              5654,
+              5670,
+              5674
+            ],
+            "text": "5. Bone matching",
+            "id": "bone-hunters-section-2-item-16"
+          },
+          {
+            "kind": "text",
+            "span": [
+              5674,
+              5708,
+              5889,
+              5893
+            ],
+            "text": "At the end, kids receive a dinosaur puzzle missing a piece, prompting them to visit the real fossil exhibit. Finding and matching the piece triggers a dinosaur sound and a fun fact.",
+            "id": "bone-hunters-section-2-item-17"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/6778a8016eedf50292c3becc_Bone8.gif",
+            "span": [
+              5924,
+              6050,
+              6050,
+              6050
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-2-item-18"
+          },
+          {
+            "kind": "youtube",
+            "span": [
+              6143,
+              6431,
+              6431,
+              6440
+            ],
+            "videoId": "sR0zYUWeSVw",
+            "id": "bone-hunters-section-2-item-19"
+          }
+        ]
+      },
+      {
+        "id": "bone-hunters-section-3",
+        "span": [
+          6516,
+          6549,
+          10535,
+          10545
+        ],
+        "fields": {
+          "label": {
+            "value": "Research",
+            "span": [
+              6789,
+              6807,
+              6815,
+              6819
+            ]
+          },
+          "heading": {
+            "value": "Bone Hunter’s Quarry: a family favorite",
+            "span": [
+              6819,
+              6847,
+              6886,
+              6891
+            ]
+          },
+          "body": {
+            "value": "The museum’s 2024 survey shows most visitors come with family to have fun and learn. Observing family behavior, we found tactile exhibits were most engaging, leading us to focus on the popular Bone Hunter’s Quarry, where children dig for fossils and learn about paleontology.",
+            "span": [
+              6891,
+              6925,
+              7200,
+              7204
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/6777c20536828f3a643568cf_bq.jpg",
+            "span": [
+              7210,
+              7731,
+              7731,
+              7731
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-3-item-1"
+          },
+          {
+            "kind": "text",
+            "span": [
+              7840,
+              7868,
+              7921,
+              7926
+            ],
+            "text": "Children aren't learning at Bone Hunter’s Quarry",
+            "id": "bone-hunters-section-3-item-2"
+          },
+          {
+            "kind": "text",
+            "span": [
+              7926,
+              7960,
+              8143,
+              8147
+            ],
+            "text": "It’s hard for kids to focus on learning at the museum since they’re surrounded by so many stimulants. It’s a good opportunity for us to rethink and reimagine ”learning” at the museum.",
+            "id": "bone-hunters-section-3-item-3"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/6777d57467b8a1062e6b8633_Key-Findings.jpg",
+            "span": [
+              8221,
+              8981,
+              8981,
+              8981
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-3-item-4"
+          },
+          {
+            "kind": "text",
+            "span": [
+              9096,
+              9124,
+              9165,
+              9170
+            ],
+            "text": "Key curatorial and educational challenges",
+            "id": "bone-hunters-section-3-item-5"
+          },
+          {
+            "kind": "text",
+            "span": [
+              9170,
+              9204,
+              9335,
+              9339
+            ],
+            "text": "In our in-depth talk with Dr. Matt Lamanna, the Curator of Invertebrate Paleontology, we found out about the following pain points:",
+            "id": "bone-hunters-section-3-item-6"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/6777c8973dc656251759b3ac_Emoji-Image.png",
+            "span": [
+              9462,
+              9596,
+              9596,
+              9596
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-3-item-7"
+          },
+          {
+            "kind": "text",
+            "span": [
+              9596,
+              9620,
+              9644,
+              9648
+            ],
+            "text": "Risk of damaging fossils",
+            "id": "bone-hunters-section-3-item-8"
+          },
+          {
+            "kind": "text",
+            "span": [
+              9648,
+              9678,
+              9720,
+              9724
+            ],
+            "text": "Play area is too close to the real fossils",
+            "id": "bone-hunters-section-3-item-9"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/6777c892fe6f42673517208d_Classical-Building-Emoji.png",
+            "span": [
+              9817,
+              9964,
+              9964,
+              9964
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-3-item-10"
+          },
+          {
+            "kind": "text",
+            "span": [
+              9964,
+              9988,
+              10018,
+              10022
+            ],
+            "text": "Inaccuracies in spatial design",
+            "id": "bone-hunters-section-3-item-11"
+          },
+          {
+            "kind": "text",
+            "span": [
+              10022,
+              10052,
+              10106,
+              10110
+            ],
+            "text": "Animals from different time period are placed together",
+            "id": "bone-hunters-section-3-item-12"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/6777c89236828f3a643bf8fe_Emoji-Image-1-.png",
+            "span": [
+              10203,
+              10340,
+              10340,
+              10340
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-3-item-13"
+          },
+          {
+            "kind": "text",
+            "span": [
+              10340,
+              10364,
+              10412,
+              10416
+            ],
+            "text": "Limited focus on the complete excavation process",
+            "id": "bone-hunters-section-3-item-14"
+          },
+          {
+            "kind": "text",
+            "span": [
+              10416,
+              10446,
+              10501,
+              10505
+            ],
+            "text": "There's a lot more than excavation in paleontology",
+            "id": "bone-hunters-section-3-item-15"
+          }
+        ]
+      },
+      {
+        "id": "bone-hunters-section-4",
+        "span": [
+          10545,
+          10611,
+          11625,
+          11635
+        ],
+        "fields": {},
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/67787537633bd6ebc9294872_Research-Question.jpg",
+            "span": [
+              10807,
+              11607,
+              11607,
+              11607
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-4-item-1"
+          }
+        ]
+      },
+      {
+        "id": "bone-hunters-section-5",
+        "span": [
+          11635,
+          11690,
+          15152,
+          15162
+        ],
+        "fields": {
+          "label": {
+            "value": "Synthesis",
+            "span": [
+              11930,
+              11948,
+              11957,
+              11961
+            ]
+          },
+          "heading": {
+            "value": "Opportunities for play based learning",
+            "span": [
+              11961,
+              11989,
+              12026,
+              12031
+            ]
+          },
+          "body": {
+            "value": "By reimagining the space with scenario-based storytelling, we create an immersive, play-based paleontology experience, identifying tangible interaction as the most child-friendly approach.",
+            "span": [
+              12031,
+              12065,
+              12253,
+              12257
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/6777d5363407faac22364c5e_opp.jpg",
+            "span": [
+              12356,
+              13052,
+              13052,
+              13052
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-5-item-1"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/6777dedd81eb251e6089b940_tech.jpg",
+            "span": [
+              13175,
+              13797,
+              13797,
+              13797
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-5-item-2"
+          },
+          {
+            "kind": "text",
+            "span": [
+              13955,
+              13983,
+              14001,
+              14006
+            ],
+            "text": "Design principles",
+            "id": "bone-hunters-section-5-item-3"
+          },
+          {
+            "kind": "text",
+            "span": [
+              14006,
+              14040,
+              14172,
+              14176
+            ],
+            "text": "By identifying opportunity areas and analyzing potential technology implementation, we are able to come up with 3 design principles:",
+            "id": "bone-hunters-section-5-item-4"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/6777df5a5809025b5f7419c2_Design-principles.jpg",
+            "span": [
+              14250,
+              15058,
+              15058,
+              15058
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-5-item-5"
+          }
+        ]
+      },
+      {
+        "id": "bone-hunters-section-6",
+        "span": [
+          15162,
+          15217,
+          19424,
+          19434
+        ],
+        "fields": {
+          "label": {
+            "value": "Design",
+            "span": [
+              15457,
+              15475,
+              15481,
+              15485
+            ]
+          },
+          "heading": {
+            "value": "User journey & key interactions",
+            "span": [
+              15485,
+              15513,
+              15548,
+              15553
+            ]
+          },
+          "body": {
+            "value": "Throughout their journey, 3 of these are our core interaction touch points, bone hunting, identification, and matching.",
+            "span": [
+              15590,
+              15624,
+              15743,
+              15747
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/6777e39ddb51b620fa57f453_Storyboard.jpg",
+            "span": [
+              15846,
+              16598,
+              16598,
+              16598
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-6-item-1"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/6777e4ad086492995a45eafb_Key-Interaction.jpg",
+            "span": [
+              16721,
+              17513,
+              17513,
+              17513
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-6-item-2"
+          },
+          {
+            "kind": "text",
+            "span": [
+              17671,
+              17699,
+              17718,
+              17723
+            ],
+            "text": "Floor plan overview",
+            "id": "bone-hunters-section-6-item-3"
+          },
+          {
+            "kind": "text",
+            "span": [
+              17723,
+              17757,
+              17858,
+              17862
+            ],
+            "text": "We reimagine the new site on the current Paleo lab. opportunity for active engagement with the space.",
+            "id": "bone-hunters-section-6-item-4"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/6777e67d3dc656251775baa0_Reimagining-the-Space.jpg",
+            "span": [
+              17893,
+              18725,
+              18725,
+              18725
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-6-item-5"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/6777e661e362039fd37920fd_Reimagining-the-Space2.jpg",
+            "span": [
+              18731,
+              19379,
+              19379,
+              19379
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-6-item-6"
+          }
+        ]
+      },
+      {
+        "id": "bone-hunters-section-7",
+        "span": [
+          19434,
+          19490,
+          23631,
+          23641
+        ],
+        "fields": {
+          "label": {
+            "value": "demo",
+            "span": [
+              19730,
+              19748,
+              19752,
+              19756
+            ]
+          },
+          "heading": {
+            "value": "Prototype the interactive table",
+            "span": [
+              19756,
+              19784,
+              19815,
+              19820
+            ]
+          },
+          "body": {
+            "value": "I used OptiTrack and Unity to build out the prototype for the table. We also used a pico projector to simulate how our immersive sand pit will look like.",
+            "span": [
+              19820,
+              19854,
+              20007,
+              20011
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "gallery",
+            "span": [
+              20017,
+              20049,
+              22886,
+              22892
+            ],
+            "gallery": [
+              {
+                "image": "/images/case-studies/bone-hunters/677880efb16cdffbe1c59146_demo2.jpg",
+                "span": [
+                  20049,
+                  20498,
+                  20498,
+                  20498
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/bone-hunters/677883b2f6ef7ca3e1e945b0_demo5.jpg",
+                "span": [
+                  20498,
+                  20947,
+                  20947,
+                  20947
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/bone-hunters/6778b206d7223849001c1499_dino-piece.jpg",
+                "span": [
+                  20947,
+                  21480,
+                  21480,
+                  21480
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/bone-hunters/677880ef245ba077c7aedcb7_demo4.jpg",
+                "span": [
+                  21480,
+                  21929,
+                  21929,
+                  21929
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/bone-hunters/677883b2a0052ec9ec9b671c_demo6.jpg",
+                "span": [
+                  21929,
+                  22378,
+                  22378,
+                  22378
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/bone-hunters/677880ef486b6e96b7a59a5a_demo1.jpg",
+                "span": [
+                  22378,
+                  22886,
+                  22886,
+                  22886
+                ],
+                "alt": ""
+              }
+            ],
+            "id": "bone-hunters-section-7-item-1"
+          },
+          {
+            "kind": "text",
+            "span": [
+              23001,
+              23029,
+              23043,
+              23048
+            ],
+            "text": "User reactions",
+            "id": "bone-hunters-section-7-item-2"
+          },
+          {
+            "kind": "text",
+            "span": [
+              23048,
+              23082,
+              23290,
+              23294
+            ],
+            "text": "Most participants find our table to be intuitive and fun. They can interact with the table without too much guidance. It might be helpful to have proper audio description to explain what each animation means.",
+            "id": "bone-hunters-section-7-item-3"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/677884edd4294a5100f01651_Table-Test1.gif",
+            "span": [
+              23325,
+              23465,
+              23465,
+              23465
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-7-item-4"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/bone-hunters/6778879c9727a85f071b979c_Sand-Test-GIF.gif",
+            "span": [
+              23471,
+              23613,
+              23613,
+              23613
+            ],
+            "alt": "",
+            "id": "bone-hunters-section-7-item-5"
+          }
+        ]
+      }
+    ],
+    "media": {
+      "/images/case-studies/bone-hunters/6778b840323c341c6bee1d69_Bone-cover.png": "",
+      "/images/case-studies/bone-hunters/677894fb1f3da7e78d16fc0b_museum.jpg": "",
+      "/images/case-studies/bone-hunters/6778a62e1ac6cc156ade0784_Bone1.gif": "",
+      "/images/case-studies/bone-hunters/6778a63bf6ef7ca3e1facb81_Bone2.gif": "",
+      "/images/case-studies/bone-hunters/6778a6488f023e7f8282de10_Bone3.gif": "",
+      "/images/case-studies/bone-hunters/6778a6513f581fa54c8ad7c8_Bone4.gif": "",
+      "/images/case-studies/bone-hunters/6778ad9b1f3da7e78d21925f_Bone-4.5.gif": "",
+      "/images/case-studies/bone-hunters/6778a659ed0c7c25925771b4_Bone5.gif": "",
+      "/images/case-studies/bone-hunters/6778a662878bfd727a62e3e4_Bone6.gif": "",
+      "/images/case-studies/bone-hunters/6778a7fbb567d06d35106302_Bone7.gif": "",
+      "/images/case-studies/bone-hunters/6778a8016eedf50292c3becc_Bone8.gif": "",
+      "/images/case-studies/bone-hunters/6777c20536828f3a643568cf_bq.jpg": "",
+      "/images/case-studies/bone-hunters/6777d57467b8a1062e6b8633_Key-Findings.jpg": "",
+      "/images/case-studies/bone-hunters/6777c8973dc656251759b3ac_Emoji-Image.png": "",
+      "/images/case-studies/bone-hunters/6777c892fe6f42673517208d_Classical-Building-Emoji.png": "",
+      "/images/case-studies/bone-hunters/6777c89236828f3a643bf8fe_Emoji-Image-1-.png": "",
+      "/images/case-studies/bone-hunters/67787537633bd6ebc9294872_Research-Question.jpg": "",
+      "/images/case-studies/bone-hunters/6777d5363407faac22364c5e_opp.jpg": "",
+      "/images/case-studies/bone-hunters/6777dedd81eb251e6089b940_tech.jpg": "",
+      "/images/case-studies/bone-hunters/6777df5a5809025b5f7419c2_Design-principles.jpg": "",
+      "/images/case-studies/bone-hunters/6777e39ddb51b620fa57f453_Storyboard.jpg": "",
+      "/images/case-studies/bone-hunters/6777e4ad086492995a45eafb_Key-Interaction.jpg": "",
+      "/images/case-studies/bone-hunters/6777e67d3dc656251775baa0_Reimagining-the-Space.jpg": "",
+      "/images/case-studies/bone-hunters/6777e661e362039fd37920fd_Reimagining-the-Space2.jpg": "",
+      "/images/case-studies/bone-hunters/677880efb16cdffbe1c59146_demo2.jpg": "",
+      "/images/case-studies/bone-hunters/677883b2f6ef7ca3e1e945b0_demo5.jpg": "",
+      "/images/case-studies/bone-hunters/6778b206d7223849001c1499_dino-piece.jpg": "",
+      "/images/case-studies/bone-hunters/677880ef245ba077c7aedcb7_demo4.jpg": "",
+      "/images/case-studies/bone-hunters/677883b2a0052ec9ec9b671c_demo6.jpg": "",
+      "/images/case-studies/bone-hunters/677880ef486b6e96b7a59a5a_demo1.jpg": "",
+      "/images/case-studies/bone-hunters/677884edd4294a5100f01651_Table-Test1.gif": "",
+      "/images/case-studies/bone-hunters/6778879c9727a85f071b979c_Sand-Test-GIF.gif": ""
+    },
+    "sourceHash": "60fbaa761790bb7004aaa463b59c09f79c5106122f1e964b47e3fee9ecf84555",
+    "intro": {
+      "span": [
+        0,
+        33,
+        1844,
+        1854
+      ],
+      "title": [
+        370,
+        454,
+        470,
+        475
+      ],
+      "duration": [
+        302,
+        320,
+        334,
+        338
+      ],
+      "overview": [
+        475,
+        505,
+        721,
+        725
+      ],
+      "cover": {
+        "image": "/images/case-studies/bone-hunters/6778b840323c341c6bee1d69_Bone-cover.png",
+        "span": [
+          737,
+          1387,
+          1387,
+          1387
+        ],
+        "alt": ""
+      },
+      "details": [
+        1387,
+        1408,
+        1793,
+        1799
+      ]
+    },
+    "footer": [
+      23641,
+      23665,
+      23819,
+      23829
+    ]
+  },
+  "community-threads": {
+    "slug": "community-threads",
+    "title": "Community Threads",
+    "duration": "16 Weeks / 2025",
+    "overview": "The Laurel Hill Settlement holds rich histories, but these stories remain unfamiliar to the public. We designed a hands-on quilt-based experience that helps visitors learn these stories through the context of the Underground Railroad.",
+    "cover": "/images/case-studies/community-threads/693fbf953f02f4400313f664_Dec-15-2025-Screenshot-from-Online-Image-Compressor-1-.png",
+    "details": [
+      {
+        "label": "Role",
+        "body": "Experience Design\nPrototyping\nVisual Design\nAnimation"
+      },
+      {
+        "label": "Team",
+        "body": "Ivy Huang\nAlexis Morrell"
+      },
+      {
+        "label": "tools",
+        "body": "Figma\nTeachable Machine\nv0\nAfter Effect"
+      }
+    ],
+    "sections": [
+      {
+        "id": "community-threads-section-1",
+        "span": [
+          2363,
+          2396,
+          4166,
+          4176
+        ],
+        "fields": {
+          "label": {
+            "value": "challenge",
+            "span": [
+              2623,
+              2641,
+              2650,
+              2654
+            ]
+          },
+          "heading": {
+            "value": "Translating fragile histories into public experience",
+            "span": [
+              2654,
+              2682,
+              2734,
+              2739
+            ]
+          },
+          "body": {
+            "value": "The Western Pennsylvania Conservancy (WPC) stewards the Laurel Hill Settlement, a site known mainly through fragile oral histories. The challenge was to translate these partial, sensitive stories into an accessible experience that honors community memory while engaging broader audiences.",
+            "span": [
+              2739,
+              2773,
+              3061,
+              3065
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/694475bf887204cb436cd30c_6b807a7cd2ac6d5179501e062d3b1be0_Caledonia-Iron-Furnace-Monument.jpg",
+            "span": [
+              3071,
+              4148,
+              4148,
+              4148
+            ],
+            "alt": "",
+            "id": "community-threads-section-1-item-1"
+          }
+        ]
+      },
+      {
+        "id": "community-threads-section-2",
+        "span": [
+          4176,
+          4209,
+          8506,
+          8516
+        ],
+        "fields": {
+          "label": {
+            "value": "community threads",
+            "span": [
+              4449,
+              4467,
+              4484,
+              4488
+            ]
+          },
+          "heading": {
+            "value": "A participatory quilt storytelling experience",
+            "span": [
+              4488,
+              4516,
+              4561,
+              4566
+            ]
+          },
+          "body": {
+            "value": "Visitors are guided by subtle signage toward a large quilt wall. As visitors move closer, community voices and narratives emerge, inviting exploration through embodied interaction.",
+            "span": [
+              4818,
+              4852,
+              5032,
+              5036
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/69446adc78f2d050c0d4c1a7_quilt-cover.gif",
+            "span": [
+              4572,
+              4710,
+              4710,
+              4710
+            ],
+            "alt": "",
+            "id": "community-threads-section-2-item-1"
+          },
+          {
+            "kind": "text",
+            "span": [
+              4741,
+              4773,
+              4814,
+              4818
+            ],
+            "text": "1. Gesture-activated community quilt wall",
+            "id": "community-threads-section-2-item-2"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/69446c4dc9859f33856cc850_floor.gif",
+            "span": [
+              5067,
+              5198,
+              5198,
+              5198
+            ],
+            "alt": "",
+            "id": "community-threads-section-2-item-3"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/69446f1a93d4158e5080b9c8_wall-3.gif",
+            "span": [
+              5229,
+              5361,
+              5361,
+              5361
+            ],
+            "alt": "",
+            "id": "community-threads-section-2-item-4"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/69446ea2135941b6bb90a772_wall2.gif",
+            "span": [
+              5367,
+              5499,
+              5499,
+              5499
+            ],
+            "alt": "",
+            "id": "community-threads-section-2-item-5"
+          },
+          {
+            "kind": "text",
+            "span": [
+              5530,
+              5562,
+              5592,
+              5596
+            ],
+            "text": "2. Discover your quilt pattern",
+            "id": "community-threads-section-2-item-6"
+          },
+          {
+            "kind": "text",
+            "span": [
+              5596,
+              5630,
+              5815,
+              5819
+            ],
+            "text": "At interactive tables, visitors take a short quiz to discover a quilt pattern that reflects them, creating a personal connection to the symbolic language of Underground Railroad quilts.",
+            "id": "community-threads-section-2-item-7"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/694470960f25b39523f76093_4d8167303f9bf4c84bda378a8957679d_quiz.gif",
+            "span": [
+              5825,
+              5989,
+              5989,
+              5989
+            ],
+            "alt": "",
+            "id": "community-threads-section-2-item-8"
+          },
+          {
+            "kind": "text",
+            "span": [
+              6020,
+              6052,
+              6082,
+              6086
+            ],
+            "text": "3. Quilt pattern customization",
+            "id": "community-threads-section-2-item-9"
+          },
+          {
+            "kind": "text",
+            "span": [
+              6086,
+              6120,
+              6311,
+              6315
+            ],
+            "text": "They then customize their quilt digitally by selecting fabrics and adding stitches, supported by tactile tools like a fabric swatch book and smart pen that bridge physical and digital making.",
+            "id": "community-threads-section-2-item-10"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/694476ae3fbb1d0d559ad539_fabric1.gif",
+            "span": [
+              6346,
+              6479,
+              6479,
+              6479
+            ],
+            "alt": "",
+            "id": "community-threads-section-2-item-11"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/694477af78a14da169213418_fabric2.gif",
+            "span": [
+              6485,
+              6619,
+              6619,
+              6619
+            ],
+            "alt": "",
+            "id": "community-threads-section-2-item-12"
+          },
+          {
+            "kind": "text",
+            "span": [
+              6650,
+              6682,
+              6699,
+              6703
+            ],
+            "text": "4. Pause to learn",
+            "id": "community-threads-section-2-item-13"
+          },
+          {
+            "kind": "text",
+            "span": [
+              6703,
+              6737,
+              6897,
+              6901
+            ],
+            "text": "As the quilt comes together, short vignettes reveal the pattern’s meaning and its connection to the Underground Railroad and life at the Laurel Hill Settlement.",
+            "id": "community-threads-section-2-item-14"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/694472578fc3895623df2bbe_bit-size-learning.gif",
+            "span": [
+              6907,
+              7051,
+              7051,
+              7051
+            ],
+            "alt": "",
+            "id": "community-threads-section-2-item-15"
+          },
+          {
+            "kind": "text",
+            "span": [
+              7082,
+              7114,
+              7140,
+              7144
+            ],
+            "text": "5. Community story sharing",
+            "id": "community-threads-section-2-item-16"
+          },
+          {
+            "kind": "text",
+            "span": [
+              7144,
+              7178,
+              7317,
+              7321
+            ],
+            "text": "Visitors respond to reflection prompts and share an oral story, contributing their quilt block and voice to a growing community quilt wall.",
+            "id": "community-threads-section-2-item-17"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/69447935bd55f29a532fb2e9_reflect.gif",
+            "span": [
+              7352,
+              7485,
+              7485,
+              7485
+            ],
+            "alt": "",
+            "id": "community-threads-section-2-item-18"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/69447aee947f9eeebb604751_send-wall.gif",
+            "span": [
+              7491,
+              7627,
+              7627,
+              7627
+            ],
+            "alt": "",
+            "id": "community-threads-section-2-item-19"
+          },
+          {
+            "kind": "text",
+            "span": [
+              7658,
+              7690,
+              7714,
+              7718
+            ],
+            "text": "6. Take a piece with you",
+            "id": "community-threads-section-2-item-20"
+          },
+          {
+            "kind": "text",
+            "span": [
+              7718,
+              7752,
+              7881,
+              7885
+            ],
+            "text": "Before leaving, they receive a printed postcard of their quilt, serving as a lasting, personal reminder of Laurel Hill’s stories.",
+            "id": "community-threads-section-2-item-21"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/69447baa6eedf93b0c93f9bd_postcard.gif",
+            "span": [
+              7916,
+              8050,
+              8050,
+              8050
+            ],
+            "alt": "",
+            "id": "community-threads-section-2-item-22"
+          },
+          {
+            "kind": "youtube",
+            "span": [
+              8143,
+              8431,
+              8431,
+              8440
+            ],
+            "videoId": "jWy0CBqD0DQ",
+            "id": "community-threads-section-2-item-23"
+          }
+        ]
+      },
+      {
+        "id": "community-threads-section-3",
+        "span": [
+          8516,
+          8549,
+          12652,
+          12662
+        ],
+        "fields": {
+          "label": {
+            "value": "Research",
+            "span": [
+              8789,
+              8807,
+              8815,
+              8819
+            ]
+          },
+          "heading": {
+            "value": "Unearthing Laurel Hill’s untold stories",
+            "span": [
+              8819,
+              8847,
+              8886,
+              8891
+            ]
+          },
+          "body": {
+            "value": "Through research, we identified key narratives that position Laurel Hill as an active part of broader networks of resistance, care, and community:",
+            "span": [
+              8928,
+              8962,
+              9108,
+              9112
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/694705719ddf4426682f9aab_Heart-Hands-Emoji.png",
+            "span": [
+              9235,
+              9380,
+              9380,
+              9380
+            ],
+            "alt": "",
+            "id": "community-threads-section-3-item-1"
+          },
+          {
+            "kind": "text",
+            "span": [
+              9380,
+              9404,
+              9432,
+              9436
+            ],
+            "text": "Resistance through community",
+            "id": "community-threads-section-3-item-2"
+          },
+          {
+            "kind": "text",
+            "span": [
+              9436,
+              9466,
+              9531,
+              9535
+            ],
+            "text": "Laurel Hill residents formed networks of care and mutual support.",
+            "id": "community-threads-section-3-item-3"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/694705711b4f90e055f79d13_Woman-Emoji.png",
+            "span": [
+              9628,
+              9767,
+              9767,
+              9767
+            ],
+            "alt": "",
+            "id": "community-threads-section-3-item-4"
+          },
+          {
+            "kind": "text",
+            "span": [
+              9767,
+              9791,
+              9814,
+              9818
+            ],
+            "text": "Women’s invisible labor",
+            "id": "community-threads-section-3-item-5"
+          },
+          {
+            "kind": "text",
+            "span": [
+              9818,
+              9848,
+              9917,
+              9921
+            ],
+            "text": "Women sustained the settlement through caregiving and domestic labor.",
+            "id": "community-threads-section-3-item-6"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/694705714385336f4691ace0_National-Park-Emoji.png",
+            "span": [
+              10014,
+              10161,
+              10161,
+              10161
+            ],
+            "alt": "",
+            "id": "community-threads-section-3-item-7"
+          },
+          {
+            "kind": "text",
+            "span": [
+              10161,
+              10185,
+              10215,
+              10219
+            ],
+            "text": "Landscape as a freedom network",
+            "id": "community-threads-section-3-item-8"
+          },
+          {
+            "kind": "text",
+            "span": [
+              10219,
+              10249,
+              10373,
+              10377
+            ],
+            "text": "Laurel Hill’s position between Johnstown, Pittsburgh, and Ohio is within a broader landscape of Underground Railroad routes.",
+            "id": "community-threads-section-3-item-9"
+          },
+          {
+            "kind": "text",
+            "span": [
+              10498,
+              10526,
+              10567,
+              10572
+            ],
+            "text": "Communities and visitors as target groups",
+            "id": "community-threads-section-3-item-10"
+          },
+          {
+            "kind": "text",
+            "span": [
+              10572,
+              10606,
+              10746,
+              10750
+            ],
+            "text": "Through a territory map, we identified main constituent groups and areas of interest that will frame our research and keep our team aligned.",
+            "id": "community-threads-section-3-item-11"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/6945b47dfeef1e448acf5ab9_Slide-16_9---76.png",
+            "span": [
+              10849,
+              11681,
+              11681,
+              11681
+            ],
+            "alt": "",
+            "id": "community-threads-section-3-item-12"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/6945b47d3f7c794b7162ea04_Slide-16_9---75.png",
+            "span": [
+              11804,
+              12628,
+              12628,
+              12628
+            ],
+            "alt": "",
+            "id": "community-threads-section-3-item-13"
+          }
+        ]
+      },
+      {
+        "id": "community-threads-section-4",
+        "span": [
+          12662,
+          12727,
+          13571,
+          13581
+        ],
+        "fields": {},
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/6945b5685f170194a2ece646_Screenshot-2025-12-19-at-3.27.44-PM.png",
+            "span": [
+              12923,
+              13553,
+              13553,
+              13553
+            ],
+            "alt": "",
+            "id": "community-threads-section-4-item-1"
+          }
+        ]
+      },
+      {
+        "id": "community-threads-section-5",
+        "span": [
+          13581,
+          13636,
+          16360,
+          16370
+        ],
+        "fields": {
+          "label": {
+            "value": "synthesis",
+            "span": [
+              13876,
+              13894,
+              13903,
+              13907
+            ]
+          },
+          "heading": {
+            "value": "Abolitionist quilts as narrative anchors",
+            "span": [
+              13907,
+              13935,
+              13975,
+              13980
+            ]
+          },
+          "body": {
+            "value": "We use quilt patterns as a culturally grounded storytelling tool to interpret the Underground Railroad and Laurel Hill, turning coded symbols and oral histories into participatory learning experiences.",
+            "span": [
+              13980,
+              14014,
+              14215,
+              14219
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/6945c9f88b56723377962ec4_eb00c86f0fdcf3c45f04eecd9a9aa259_12.png",
+            "span": [
+              14293,
+              15285,
+              15285,
+              15285
+            ],
+            "alt": "",
+            "id": "community-threads-section-5-item-1"
+          },
+          {
+            "kind": "text",
+            "span": [
+              15443,
+              15471,
+              15511,
+              15516
+            ],
+            "text": "Ground our solution in design principles",
+            "id": "community-threads-section-5-item-2"
+          },
+          {
+            "kind": "text",
+            "span": [
+              15516,
+              15550,
+              15662,
+              15666
+            ],
+            "text": "We established four design principles to guide our brainstorming and shape the direction of our design solution.",
+            "id": "community-threads-section-5-item-3"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/6945c9f8a6e9941be87e4d46_14.png",
+            "span": [
+              15672,
+              16315,
+              16315,
+              16315
+            ],
+            "alt": "",
+            "id": "community-threads-section-5-item-4"
+          }
+        ]
+      },
+      {
+        "id": "community-threads-section-6",
+        "span": [
+          16370,
+          16425,
+          19732,
+          19742
+        ],
+        "fields": {
+          "label": {
+            "value": "Design",
+            "span": [
+              16665,
+              16683,
+              16689,
+              16693
+            ]
+          },
+          "heading": {
+            "value": "User journey & key interactions",
+            "span": [
+              16693,
+              16721,
+              16756,
+              16761
+            ]
+          },
+          "body": {
+            "value": "The experience unfolds in three phases: learning about Laurel Hill, customizing a quilt, and sharing personal reflections through a gesture-activated wall and interactive table.",
+            "span": [
+              16798,
+              16832,
+              17009,
+              17013
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/6945ced07626599abcdd0e33_22.png",
+            "span": [
+              17112,
+              17840,
+              17840,
+              17840
+            ],
+            "alt": "",
+            "id": "community-threads-section-6-item-1"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/6945ced0976d5a78a251832c_24.png",
+            "span": [
+              17895,
+              18623,
+              18623,
+              18623
+            ],
+            "alt": "",
+            "id": "community-threads-section-6-item-2"
+          },
+          {
+            "kind": "text",
+            "span": [
+              18732,
+              18760,
+              18785,
+              18790
+            ],
+            "text": "Johnstown Heritage Center",
+            "id": "community-threads-section-6-item-3"
+          },
+          {
+            "kind": "text",
+            "span": [
+              18790,
+              18824,
+              18959,
+              18963
+            ],
+            "text": "We located the experience at the Johnstown Heritage Center to leverage its accessibility and role as a community hub for local history.",
+            "id": "community-threads-section-6-item-4"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/6945cf212803448edd70433c_0d5bc8dfc7ca27f49db67279564e9ef2_Slide-16_9---186-3.png",
+            "span": [
+              18969,
+              19687,
+              19687,
+              19687
+            ],
+            "alt": "",
+            "id": "community-threads-section-6-item-5"
+          }
+        ]
+      },
+      {
+        "id": "community-threads-section-7",
+        "span": [
+          19742,
+          19797,
+          29506,
+          29516
+        ],
+        "fields": {
+          "label": {
+            "value": "Prototyping",
+            "span": [
+              20059,
+              20077,
+              20088,
+              20092
+            ]
+          },
+          "heading": {
+            "value": "Building a fabric-responsive quilt interface",
+            "span": [
+              20092,
+              20120,
+              20164,
+              20169
+            ]
+          },
+          "body": {
+            "value": "We created a fabric book and stitch samples, trained a fabric-recognition model with Teachable Machine, and integrated it to customize quilt sections digitally.",
+            "span": [
+              20169,
+              20203,
+              20363,
+              20367
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/6945d89291bc53eec29f6396_5ca8b08768d9ee48fb870e78d70665fb_Fabric-Book-Photo.jpg",
+            "span": [
+              20398,
+              21510,
+              21510,
+              21510
+            ],
+            "alt": "",
+            "id": "community-threads-section-7-item-1"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/6946f348ef63bafa6e869e88_star.gif",
+            "span": [
+              21609,
+              21747,
+              21747,
+              21747
+            ],
+            "alt": "",
+            "id": "community-threads-section-7-item-2"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/6946f34689ed6de2b048dab5_crossroad.gif",
+            "span": [
+              21895,
+              22038,
+              22038,
+              22038
+            ],
+            "alt": "",
+            "id": "community-threads-section-7-item-3"
+          },
+          {
+            "kind": "text",
+            "span": [
+              22202,
+              22230,
+              22267,
+              22272
+            ],
+            "text": "Adaptive quilt customization features",
+            "id": "community-threads-section-7-item-4"
+          },
+          {
+            "kind": "text",
+            "span": [
+              22272,
+              22306,
+              22460,
+              22464
+            ],
+            "text": "We included a quick quiz to help visitors find a meaningful quilt pattern, with options to auto-fill colors or draw stitches inspired by physical samples.",
+            "id": "community-threads-section-7-item-5"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/6946fa536b890b3cd04e1708_quiz.gif",
+            "span": [
+              22563,
+              22701,
+              22701,
+              22701
+            ],
+            "alt": "",
+            "id": "community-threads-section-7-item-6"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/6946f34620294429b5381e0e_random.gif",
+            "span": [
+              22849,
+              22989,
+              22989,
+              22989
+            ],
+            "alt": "",
+            "id": "community-threads-section-7-item-7"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/6946f345492c95a6eb990173_draw.gif",
+            "span": [
+              23137,
+              23275,
+              23275,
+              23275
+            ],
+            "alt": "",
+            "id": "community-threads-section-7-item-8"
+          },
+          {
+            "kind": "text",
+            "span": [
+              23439,
+              23467,
+              23485,
+              23490
+            ],
+            "text": "Prototype showcase",
+            "id": "community-threads-section-7-item-9"
+          },
+          {
+            "kind": "text",
+            "span": [
+              23490,
+              23524,
+              23684,
+              23688
+            ],
+            "text": "Participants used the fabric book and stitch samples to customize their quilt patterns, then received a printed postcard of their design as a personal souvenir.",
+            "id": "community-threads-section-7-item-10"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/6946ff331f2c77796424c4fc_demo-fabric.gif",
+            "span": [
+              23719,
+              23864,
+              23864,
+              23864
+            ],
+            "alt": "",
+            "id": "community-threads-section-7-item-11"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/6946ff333c14d8164a7b27f5_demo.gif",
+            "span": [
+              23895,
+              24033,
+              24033,
+              24033
+            ],
+            "alt": "",
+            "id": "community-threads-section-7-item-12"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/community-threads/6945dacf6868ba1464ac9977_Quilt-Animation.gif",
+            "span": [
+              24064,
+              24213,
+              24213,
+              24213
+            ],
+            "alt": "",
+            "id": "community-threads-section-7-item-13"
+          },
+          {
+            "kind": "gallery",
+            "span": [
+              24219,
+              24251,
+              29478,
+              29484
+            ],
+            "gallery": [
+              {
+                "image": "/images/case-studies/community-threads/6945d6eafb76c7408e47769e_IMG_8610.JPG",
+                "span": [
+                  24251,
+                  25013,
+                  25013,
+                  25013
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/community-threads/6945d771577b7e6a3cf446bb_7ede6c4979e6c95c4b12dfa629b8d897_IMG-8915.jpg",
+                "span": [
+                  25013,
+                  26039,
+                  26039,
+                  26039
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/community-threads/6945d7719702b17f502a087d_IMG-8929.jpg",
+                "span": [
+                  26039,
+                  26951,
+                  26951,
+                  26951
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/community-threads/6945d71c3a93c8d537a799f8_IMG_8608.JPG",
+                "span": [
+                  26951,
+                  27804,
+                  27804,
+                  27804
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/community-threads/6945d771f49aefe46b2d5369_IMG-8939.jpg",
+                "span": [
+                  27804,
+                  28657,
+                  28657,
+                  28657
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/community-threads/6946f394178fbb8c64d8eff7_IMG_8612.JPG",
+                "span": [
+                  28657,
+                  29478,
+                  29478,
+                  29478
+                ],
+                "alt": ""
+              }
+            ],
+            "id": "community-threads-section-7-item-14"
+          }
+        ]
+      }
+    ],
+    "media": {
+      "/images/case-studies/community-threads/693fbf953f02f4400313f664_Dec-15-2025-Screenshot-from-Online-Image-Compressor-1-.png": "",
+      "/images/case-studies/community-threads/694475bf887204cb436cd30c_6b807a7cd2ac6d5179501e062d3b1be0_Caledonia-Iron-Furnace-Monument.jpg": "",
+      "/images/case-studies/community-threads/69446adc78f2d050c0d4c1a7_quilt-cover.gif": "",
+      "/images/case-studies/community-threads/69446c4dc9859f33856cc850_floor.gif": "",
+      "/images/case-studies/community-threads/69446f1a93d4158e5080b9c8_wall-3.gif": "",
+      "/images/case-studies/community-threads/69446ea2135941b6bb90a772_wall2.gif": "",
+      "/images/case-studies/community-threads/694470960f25b39523f76093_4d8167303f9bf4c84bda378a8957679d_quiz.gif": "",
+      "/images/case-studies/community-threads/694476ae3fbb1d0d559ad539_fabric1.gif": "",
+      "/images/case-studies/community-threads/694477af78a14da169213418_fabric2.gif": "",
+      "/images/case-studies/community-threads/694472578fc3895623df2bbe_bit-size-learning.gif": "",
+      "/images/case-studies/community-threads/69447935bd55f29a532fb2e9_reflect.gif": "",
+      "/images/case-studies/community-threads/69447aee947f9eeebb604751_send-wall.gif": "",
+      "/images/case-studies/community-threads/69447baa6eedf93b0c93f9bd_postcard.gif": "",
+      "/images/case-studies/community-threads/694705719ddf4426682f9aab_Heart-Hands-Emoji.png": "",
+      "/images/case-studies/community-threads/694705711b4f90e055f79d13_Woman-Emoji.png": "",
+      "/images/case-studies/community-threads/694705714385336f4691ace0_National-Park-Emoji.png": "",
+      "/images/case-studies/community-threads/6945b47dfeef1e448acf5ab9_Slide-16_9---76.png": "",
+      "/images/case-studies/community-threads/6945b47d3f7c794b7162ea04_Slide-16_9---75.png": "",
+      "/images/case-studies/community-threads/6945b5685f170194a2ece646_Screenshot-2025-12-19-at-3.27.44-PM.png": "",
+      "/images/case-studies/community-threads/6945c9f88b56723377962ec4_eb00c86f0fdcf3c45f04eecd9a9aa259_12.png": "",
+      "/images/case-studies/community-threads/6945c9f8a6e9941be87e4d46_14.png": "",
+      "/images/case-studies/community-threads/6945ced07626599abcdd0e33_22.png": "",
+      "/images/case-studies/community-threads/6945ced0976d5a78a251832c_24.png": "",
+      "/images/case-studies/community-threads/6945cf212803448edd70433c_0d5bc8dfc7ca27f49db67279564e9ef2_Slide-16_9---186-3.png": "",
+      "/images/case-studies/community-threads/6945d89291bc53eec29f6396_5ca8b08768d9ee48fb870e78d70665fb_Fabric-Book-Photo.jpg": "",
+      "/images/case-studies/community-threads/6946f348ef63bafa6e869e88_star.gif": "",
+      "/images/case-studies/community-threads/6946f34689ed6de2b048dab5_crossroad.gif": "",
+      "/images/case-studies/community-threads/6946fa536b890b3cd04e1708_quiz.gif": "",
+      "/images/case-studies/community-threads/6946f34620294429b5381e0e_random.gif": "",
+      "/images/case-studies/community-threads/6946f345492c95a6eb990173_draw.gif": "",
+      "/images/case-studies/community-threads/6946ff331f2c77796424c4fc_demo-fabric.gif": "",
+      "/images/case-studies/community-threads/6946ff333c14d8164a7b27f5_demo.gif": "",
+      "/images/case-studies/community-threads/6945dacf6868ba1464ac9977_Quilt-Animation.gif": "",
+      "/images/case-studies/community-threads/6945d6eafb76c7408e47769e_IMG_8610.JPG": "",
+      "/images/case-studies/community-threads/6945d771577b7e6a3cf446bb_7ede6c4979e6c95c4b12dfa629b8d897_IMG-8915.jpg": "",
+      "/images/case-studies/community-threads/6945d7719702b17f502a087d_IMG-8929.jpg": "",
+      "/images/case-studies/community-threads/6945d71c3a93c8d537a799f8_IMG_8608.JPG": "",
+      "/images/case-studies/community-threads/6945d771f49aefe46b2d5369_IMG-8939.jpg": "",
+      "/images/case-studies/community-threads/6946f394178fbb8c64d8eff7_IMG_8612.JPG": ""
+    },
+    "sourceHash": "43d7756bacabaf7ecc1f64004e984147af477c475ede5b02c3b8c8ace96e0372",
+    "intro": {
+      "span": [
+        0,
+        33,
+        2353,
+        2363
+      ],
+      "title": [
+        371,
+        456,
+        473,
+        478
+      ],
+      "duration": [
+        302,
+        320,
+        335,
+        339
+      ],
+      "overview": [
+        478,
+        508,
+        742,
+        746
+      ],
+      "cover": {
+        "image": "/images/case-studies/community-threads/693fbf953f02f4400313f664_Dec-15-2025-Screenshot-from-Online-Image-Compressor-1-.png",
+        "span": [
+          758,
+          1888,
+          1888,
+          1888
+        ],
+        "alt": ""
+      },
+      "details": [
+        1888,
+        1909,
+        2302,
+        2308
+      ]
+    },
+    "footer": [
+      29516,
+      29540,
+      29694,
+      29704
+    ]
+  },
+  "lavender-haze": {
+    "slug": "lavender-haze",
+    "title": "Lavender Haze",
+    "duration": "2 weeks / 2025",
+    "overview": "Remote couples often rely on convenient technologies like video calls to stay connected, but these tools fall short in conveying intimacy. Lavender Haze bridges this gap by creating a shared ambient experience through touch, light, and scent.",
+    "cover": "/images/case-studies/lavender-haze/693fb27be8549a49dc9d6109_Dec-14-Screenshot-from-Online-Image-Compressor.png",
+    "details": [
+      {
+        "label": "Role",
+        "body": "Interaction Design\n3D Fabrication\nHardware Prototyping\nVisual Design"
+      },
+      {
+        "label": "team",
+        "body": "Serena Sun"
+      },
+      {
+        "label": "tools",
+        "body": "Photon 2\nSensors\n3D Printer\nAfter Effect"
+      }
+    ],
+    "sections": [
+      {
+        "id": "lavender-haze-section-1",
+        "span": [
+          2268,
+          2301,
+          3397,
+          3407
+        ],
+        "fields": {
+          "label": {
+            "value": "inspiration",
+            "span": [
+              2541,
+              2559,
+              2570,
+              2574
+            ]
+          },
+          "heading": {
+            "value": "All-encompassing love",
+            "span": [
+              2574,
+              2602,
+              2623,
+              2628
+            ]
+          },
+          "body": {
+            "value": "Lavender Haze describes the dreamy, all-encompassing feeling of being in love. This project brings that sensation to long-distance relationships, creating intimacy across distance.",
+            "span": [
+              2628,
+              2662,
+              2842,
+              2846
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/lavender-haze/6947a98d65aed63699c82a57_Lavender-Haze.jpg",
+            "span": [
+              2852,
+              3352,
+              3352,
+              3352
+            ],
+            "alt": "",
+            "id": "lavender-haze-section-1-item-1"
+          }
+        ]
+      },
+      {
+        "id": "lavender-haze-section-2",
+        "span": [
+          3407,
+          3440,
+          6440,
+          6450
+        ],
+        "fields": {
+          "label": {
+            "value": "concept",
+            "span": [
+              3680,
+              3698,
+              3705,
+              3709
+            ]
+          },
+          "heading": {
+            "value": "Ambient technology for long distance intimacy",
+            "span": [
+              3709,
+              3737,
+              3787,
+              3792
+            ]
+          },
+          "body": {
+            "value": "A soft, squeeze-sensitive home device designed to help remote couples feel close through gentle, shared touch rather than explicit communication.",
+            "span": [
+              3792,
+              3826,
+              3971,
+              3975
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/lavender-haze/6948330a7f5690871a616714_lav3.gif",
+            "span": [
+              4006,
+              4132,
+              4132,
+              4132
+            ],
+            "alt": "",
+            "id": "lavender-haze-section-2-item-1"
+          },
+          {
+            "kind": "youtube",
+            "span": [
+              4225,
+              4513,
+              4513,
+              4522
+            ],
+            "videoId": "22XB1GTKcPM",
+            "id": "lavender-haze-section-2-item-2"
+          },
+          {
+            "kind": "text",
+            "span": [
+              4652,
+              4680,
+              4699,
+              4704
+            ],
+            "text": "Touch as invitation",
+            "id": "lavender-haze-section-2-item-3"
+          },
+          {
+            "kind": "text",
+            "span": [
+              4704,
+              4738,
+              4863,
+              4867
+            ],
+            "text": "When one partner holds the device, it emits a soft purple glow, signaling presence and inviting connection on the other side.",
+            "id": "lavender-haze-section-2-item-4"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/lavender-haze/6948330a36982ec065699da5_lav2.gif",
+            "span": [
+              4898,
+              5024,
+              5024,
+              5024
+            ],
+            "alt": "",
+            "id": "lavender-haze-section-2-item-5"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/lavender-haze/694838244954450257b50928_8c0e5db4143756a320ebaa4c57656271_lav4.gif",
+            "span": [
+              5030,
+              5189,
+              5189,
+              5189
+            ],
+            "alt": "",
+            "id": "lavender-haze-section-2-item-6"
+          },
+          {
+            "kind": "text",
+            "span": [
+              5298,
+              5326,
+              5358,
+              5363
+            ],
+            "text": "Shared touch, shared atomosphere",
+            "id": "lavender-haze-section-2-item-7"
+          },
+          {
+            "kind": "text",
+            "span": [
+              5363,
+              5397,
+              5543,
+              5547
+            ],
+            "text": "When both partners touch their devices at the same time, the light grows brighter and transitions in color, marking a moment of mutual engagement.",
+            "id": "lavender-haze-section-2-item-8"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/lavender-haze/69483b0dfe2ecaf8d02d2ff0_lav5.gif",
+            "span": [
+              5578,
+              5712,
+              5712,
+              5712
+            ],
+            "alt": "",
+            "id": "lavender-haze-section-2-item-9"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/lavender-haze/6948330be6e5e80d3551c332_lav1.gif",
+            "span": [
+              5718,
+              5844,
+              5844,
+              5844
+            ],
+            "alt": "",
+            "id": "lavender-haze-section-2-item-10"
+          },
+          {
+            "kind": "text",
+            "span": [
+              5953,
+              5981,
+              6013,
+              6018
+            ],
+            "text": "Warmth and scent across distance",
+            "id": "lavender-haze-section-2-item-11"
+          },
+          {
+            "kind": "text",
+            "span": [
+              6018,
+              6052,
+              6220,
+              6224
+            ],
+            "text": "This shared action warms a hidden lavender wax core, leaving a soft scent on the hand and in the space, creating a quiet moment of warmth and closeness across distance.",
+            "id": "lavender-haze-section-2-item-12"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/lavender-haze/69483bc47f289c52edb5cbd9_lav6.gif",
+            "span": [
+              6255,
+              6389,
+              6389,
+              6389
+            ],
+            "alt": "",
+            "id": "lavender-haze-section-2-item-13"
+          }
+        ]
+      },
+      {
+        "id": "lavender-haze-section-3",
+        "span": [
+          6450,
+          6483,
+          8817,
+          8827
+        ],
+        "fields": {
+          "label": {
+            "value": "How it works",
+            "span": [
+              6723,
+              6741,
+              6753,
+              6757
+            ]
+          },
+          "heading": {
+            "value": "Emphasizing synchronous interaction",
+            "span": [
+              6757,
+              6785,
+              6820,
+              6825
+            ]
+          },
+          "body": {
+            "value": "Synchronous actions hold greater meaning for remote couples, as shared gestures create a stronger sense of presence. We support both single- and dual-sided interactions.",
+            "span": [
+              6825,
+              6859,
+              7028,
+              7032
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/lavender-haze/69483f5d006089ebe845c92b_Workflow-chart.png",
+            "span": [
+              7038,
+              7730,
+              7730,
+              7730
+            ],
+            "alt": "",
+            "id": "lavender-haze-section-3-item-1"
+          },
+          {
+            "kind": "text",
+            "span": [
+              7839,
+              7867,
+              7902,
+              7907
+            ],
+            "text": "Warm, tangible touch with soft glow",
+            "id": "lavender-haze-section-3-item-2"
+          },
+          {
+            "kind": "text",
+            "span": [
+              7907,
+              7941,
+              8156,
+              8160
+            ],
+            "text": "To simulate a real, comforting touch, the interface combines a heating pad with a soft wool cover. The light is enclosed in a translucent white shell, softly diffusing the glow to create a gentle, inviting ambiance.",
+            "id": "lavender-haze-section-3-item-3"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/lavender-haze/69483f5b00e62653602a71c0_System-diagram.png",
+            "span": [
+              8166,
+              8772,
+              8772,
+              8772
+            ],
+            "alt": "",
+            "id": "lavender-haze-section-3-item-4"
+          }
+        ]
+      },
+      {
+        "id": "lavender-haze-section-4",
+        "span": [
+          8827,
+          8860,
+          13230,
+          13240
+        ],
+        "fields": {
+          "label": {
+            "value": "prototyping process",
+            "span": [
+              9100,
+              9118,
+              9137,
+              9141
+            ]
+          },
+          "heading": {
+            "value": "Material and interaction exploration",
+            "span": [
+              9141,
+              9169,
+              9205,
+              9210
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "gallery",
+            "span": [
+              9216,
+              9254,
+              9854,
+              9860
+            ],
+            "gallery": [
+              {
+                "image": "/images/case-studies/lavender-haze/694844df1c362cb44eccb91d_test2.gif",
+                "span": [
+                  9254,
+                  9375,
+                  9375,
+                  9375
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/lavender-haze/6948477bba6b6caf929f5977_test3.gif",
+                "span": [
+                  9375,
+                  9554,
+                  9554,
+                  9554
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/lavender-haze/694847819586a49dcd9ed431_test4.gif",
+                "span": [
+                  9554,
+                  9675,
+                  9675,
+                  9675
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/lavender-haze/6948445da4dc3c571fe96695_test1.gif",
+                "span": [
+                  9675,
+                  9854,
+                  9854,
+                  9854
+                ],
+                "alt": ""
+              }
+            ],
+            "id": "lavender-haze-section-4-item-1"
+          },
+          {
+            "kind": "text",
+            "span": [
+              9969,
+              9997,
+              10023,
+              10028
+            ],
+            "text": "Assemble the final product",
+            "id": "lavender-haze-section-4-item-2"
+          },
+          {
+            "kind": "gallery",
+            "span": [
+              10034,
+              10072,
+              13206,
+              13212
+            ],
+            "gallery": [
+              {
+                "image": "/images/case-studies/lavender-haze/6948434a73b78faada754224_IMG_2205.JPG.jpg",
+                "span": [
+                  10072,
+                  10834,
+                  10834,
+                  10834
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/lavender-haze/6948434affddb8d1a2b42366_IMG_2211.JPG.jpg",
+                "span": [
+                  10834,
+                  11655,
+                  11655,
+                  11655
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/lavender-haze/6948434a56c54d716e7a29c8_IMG_2214.JPG.jpg",
+                "span": [
+                  11655,
+                  12417,
+                  12417,
+                  12417
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/lavender-haze/694845911e9c234098c455af_IMG_2199.JPG",
+                "span": [
+                  12417,
+                  13206,
+                  13206,
+                  13206
+                ],
+                "alt": ""
+              }
+            ],
+            "id": "lavender-haze-section-4-item-3"
+          }
+        ]
+      }
+    ],
+    "media": {
+      "/images/case-studies/lavender-haze/693fb27be8549a49dc9d6109_Dec-14-Screenshot-from-Online-Image-Compressor.png": "",
+      "/images/case-studies/lavender-haze/6947a98d65aed63699c82a57_Lavender-Haze.jpg": "",
+      "/images/case-studies/lavender-haze/6948330a7f5690871a616714_lav3.gif": "",
+      "/images/case-studies/lavender-haze/6948330a36982ec065699da5_lav2.gif": "",
+      "/images/case-studies/lavender-haze/694838244954450257b50928_8c0e5db4143756a320ebaa4c57656271_lav4.gif": "",
+      "/images/case-studies/lavender-haze/69483b0dfe2ecaf8d02d2ff0_lav5.gif": "",
+      "/images/case-studies/lavender-haze/6948330be6e5e80d3551c332_lav1.gif": "",
+      "/images/case-studies/lavender-haze/69483bc47f289c52edb5cbd9_lav6.gif": "",
+      "/images/case-studies/lavender-haze/69483f5d006089ebe845c92b_Workflow-chart.png": "",
+      "/images/case-studies/lavender-haze/69483f5b00e62653602a71c0_System-diagram.png": "",
+      "/images/case-studies/lavender-haze/694844df1c362cb44eccb91d_test2.gif": "",
+      "/images/case-studies/lavender-haze/6948477bba6b6caf929f5977_test3.gif": "",
+      "/images/case-studies/lavender-haze/694847819586a49dcd9ed431_test4.gif": "",
+      "/images/case-studies/lavender-haze/6948445da4dc3c571fe96695_test1.gif": "",
+      "/images/case-studies/lavender-haze/6948434a73b78faada754224_IMG_2205.JPG.jpg": "",
+      "/images/case-studies/lavender-haze/6948434affddb8d1a2b42366_IMG_2211.JPG.jpg": "",
+      "/images/case-studies/lavender-haze/6948434a56c54d716e7a29c8_IMG_2214.JPG.jpg": "",
+      "/images/case-studies/lavender-haze/694845911e9c234098c455af_IMG_2199.JPG": ""
+    },
+    "sourceHash": "1b66930784539207b54a9e8132cd48aedacd65814d5b192d71a3da221e342052",
+    "intro": {
+      "span": [
+        0,
+        33,
+        2258,
+        2268
+      ],
+      "title": [
+        370,
+        455,
+        468,
+        473
+      ],
+      "duration": [
+        302,
+        320,
+        334,
+        338
+      ],
+      "overview": [
+        473,
+        503,
+        745,
+        749
+      ],
+      "cover": {
+        "image": "/images/case-studies/lavender-haze/693fb27be8549a49dc9d6109_Dec-14-Screenshot-from-Online-Image-Compressor.png",
+        "span": [
+          761,
+          1795,
+          1795,
+          1795
+        ],
+        "alt": ""
+      },
+      "details": [
+        1795,
+        1816,
+        2207,
+        2213
+      ]
+    },
+    "footer": [
+      13240,
+      13264,
+      13418,
+      13428
+    ]
+  },
+  "spatial": {
+    "slug": "spatial",
+    "title": "Spatial++",
+    "duration": "Design Research / 2026",
+    "overview": "Through interactive prototypes, participants co-create evolving pastel dreamscapes using clay, instruments, and gestures. The research explores how embodied interaction with generative AI enables exploratory co-creation, shaping sense-making, agency, and real-time world-building.",
+    "cover": "/images/case-studies/spatial/6a0ea3b61ed67693be5ca5c7_Convert-to-MP4-May-21-2026.gif",
+    "details": [
+      {
+        "label": "Role",
+        "body": "Research\nInteraction Design\nHardware Prototyping\nUser Testing"
+      },
+      {
+        "label": "Advisor",
+        "body": "Dina El-Zanfaly"
+      },
+      {
+        "label": "tools",
+        "body": "TouchDesigner\nDayDream\nCursor"
+      }
+    ],
+    "sections": [
+      {
+        "id": "spatial-section-1",
+        "span": [
+          1398,
+          1431,
+          5476,
+          5486
+        ],
+        "fields": {
+          "label": {
+            "value": "concept",
+            "span": [
+              1671,
+              1689,
+              1696,
+              1700
+            ]
+          },
+          "heading": {
+            "value": "Designing embodied interfaces for real-time GenAI",
+            "span": [
+              1700,
+              1728,
+              1782,
+              1787
+            ]
+          },
+          "body": {
+            "value": "Using a Research through Design approach, this project investigates how people make sense of real-time generative AI across different embodied modalities. Key questions include:\n\n- How do users interpret the relationship between their actions and AI responses?\n- Is the AI experienced as a tool, collaborator, or unpredictable partner?\n- How do participants develop strategies through play, exploration, or control?\n- How do different modalities shape expressiveness, predictability, and engagement?",
+            "span": [
+              1787,
+              1821,
+              2378,
+              2382
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/spatial/6a0b46b7f325890574c2c6d1_Clay4-optimized-1-.gif",
+            "span": [
+              2413,
+              2547,
+              2547,
+              2547
+            ],
+            "alt": "",
+            "id": "spatial-section-1-item-1"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/spatial/6a79e895ead819a33848cad6_Frame-26.png",
+            "span": [
+              2553,
+              3241,
+              3241,
+              3241
+            ],
+            "alt": "",
+            "id": "spatial-section-1-item-2"
+          },
+          {
+            "kind": "text",
+            "span": [
+              3350,
+              3378,
+              3422,
+              3427
+            ],
+            "text": "Tangible: terrain building with colored clay",
+            "id": "spatial-section-1-item-3"
+          },
+          {
+            "kind": "text",
+            "span": [
+              3427,
+              3461,
+              3672,
+              3676
+            ],
+            "text": "Participants sculpt with colored clay on a tabletop, where the system analyzes color, shape, height, and spatial arrangement to generate evolving AI landscapes such as mountains, vegetation, and bodies of water.",
+            "id": "spatial-section-1-item-4"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/spatial/6a0a823bb8bf694922cc0509_Clay-GIF-Optimizer.gif",
+            "span": [
+              3707,
+              3841,
+              3841,
+              3841
+            ],
+            "alt": "",
+            "id": "spatial-section-1-item-5"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/spatial/6a0a8229c6bb3502143cecbc_clay.gif",
+            "span": [
+              3847,
+              3967,
+              3967,
+              3967
+            ],
+            "alt": "",
+            "id": "spatial-section-1-item-6"
+          },
+          {
+            "kind": "text",
+            "span": [
+              4076,
+              4104,
+              4154,
+              4159
+            ],
+            "text": "Sound: abstract element with different instruments",
+            "id": "spatial-section-1-item-7"
+          },
+          {
+            "kind": "text",
+            "span": [
+              4159,
+              4193,
+              4406,
+              4410
+            ],
+            "text": "Participants use musical instruments and sound to influence the AI-generated environment, where variations in pitch, rhythm, and tempo transform elemental qualities such as earth, water, and fire within the scene.",
+            "id": "spatial-section-1-item-8"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/spatial/6a0a823b02588a0cb0221289_Sound2-GIF-from-ezgif.gif",
+            "span": [
+              4441,
+              4578,
+              4578,
+              4578
+            ],
+            "alt": "",
+            "id": "spatial-section-1-item-9"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/spatial/6a0a82298a33c4a197f8e5d2_sound.gif",
+            "span": [
+              4584,
+              4705,
+              4705,
+              4705
+            ],
+            "alt": "",
+            "id": "spatial-section-1-item-10"
+          },
+          {
+            "kind": "text",
+            "span": [
+              4814,
+              4842,
+              4890,
+              4895
+            ],
+            "text": "Hand: mythical creatures with different movement",
+            "id": "spatial-section-1-item-11"
+          },
+          {
+            "kind": "text",
+            "span": [
+              4895,
+              4929,
+              5114,
+              5118
+            ],
+            "text": "A webcam tracks hand gestures to generate mythical creatures in different ways based on participants’ movements. Different finger represents a different creature type or characteristic.",
+            "id": "spatial-section-1-item-12"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/spatial/6a0a823b581f9768ba98b6ef_Hand2-GIF-from-ezgif.gif",
+            "span": [
+              5149,
+              5285,
+              5285,
+              5285
+            ],
+            "alt": "",
+            "id": "spatial-section-1-item-13"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/spatial/6a0e820aa45bf9cca08cd35b_MOV-to-MP4-GIF-optimizer.gif",
+            "span": [
+              5291,
+              5431,
+              5431,
+              5431
+            ],
+            "alt": "",
+            "id": "spatial-section-1-item-14"
+          }
+        ]
+      },
+      {
+        "id": "spatial-section-2",
+        "span": [
+          5486,
+          5519,
+          11141,
+          11151
+        ],
+        "fields": {
+          "label": {
+            "value": "Prototyping process",
+            "span": [
+              5759,
+              5777,
+              5796,
+              5800
+            ]
+          },
+          "heading": {
+            "value": "Evolving tangible interfaces for AI co-creation",
+            "span": [
+              5800,
+              5828,
+              5875,
+              5880
+            ]
+          },
+          "body": {
+            "value": "I explored different tangible approaches for co-creating with AI, starting with simple building blocks that the system identified by shape. To make the interaction more intentional and expressive, I later introduced color-coded materials representing different terrain elements and environmental features.",
+            "span": [
+              5880,
+              5914,
+              6219,
+              6223
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "gallery",
+            "span": [
+              6229,
+              6267,
+              9240,
+              9246
+            ],
+            "gallery": [
+              {
+                "image": "/images/case-studies/spatial/6a0b3e9648e7640c6777cfe0_block-process.gif",
+                "span": [
+                  6267,
+                  6390,
+                  6390,
+                  6390
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/spatial/6a0b3eb97ce80cb6ba5aac61_IMG_1994.JPG",
+                "span": [
+                  6390,
+                  7130,
+                  7130,
+                  7130
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/spatial/6a0b3eb9fa57a4d04948ba18_IMG_1993.JPG",
+                "span": [
+                  7130,
+                  7870,
+                  7870,
+                  7870
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/spatial/6a0b3ebff3bddc6238ddcb67_6f0efe3cb08225882edcb11aca8d56ac_Screenshot-2026-05-18-at-11.46.06-AM.png",
+                "span": [
+                  7870,
+                  9240,
+                  9240,
+                  9240
+                ],
+                "alt": ""
+              }
+            ],
+            "id": "spatial-section-2-item-1"
+          },
+          {
+            "kind": "text",
+            "span": [
+              9355,
+              9383,
+              9428,
+              9433
+            ],
+            "text": "Embedding prompting into embodied interaction",
+            "id": "spatial-section-2-item-2"
+          },
+          {
+            "kind": "text",
+            "span": [
+              9433,
+              9467,
+              9781,
+              9785
+            ],
+            "text": "Beyond generating visuals from what appeared on screen, I wanted participants to shape the AI prompt directly through interaction itself. For example, in the gesture prototype, different finger combinations act as prompt modifiers, where each bent finger represents a different mythical creature or characteristic.",
+            "id": "spatial-section-2-item-3"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/spatial/6a0b3e96433a073035fb8d61_hand-process1.gif",
+            "span": [
+              9816,
+              9945,
+              9945,
+              9945
+            ],
+            "alt": "",
+            "id": "spatial-section-2-item-4"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/spatial/6a0b3e963fc70887bc91b6f6_hand-process2.gif",
+            "span": [
+              9976,
+              10105,
+              10105,
+              10105
+            ],
+            "alt": "",
+            "id": "spatial-section-2-item-5"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/spatial/6a79e9362b373107fd51e0c6_Screenshot-2026-07-22-at-2.11.04-AM.png",
+            "span": [
+              10111,
+              11123,
+              11123,
+              11123
+            ],
+            "alt": "",
+            "id": "spatial-section-2-item-6"
+          }
+        ]
+      }
+    ],
+    "media": {
+      "/images/case-studies/spatial/6a0ea3b61ed67693be5ca5c7_Convert-to-MP4-May-21-2026.gif": "",
+      "/images/case-studies/spatial/6a0b46b7f325890574c2c6d1_Clay4-optimized-1-.gif": "",
+      "/images/case-studies/spatial/6a79e895ead819a33848cad6_Frame-26.png": "",
+      "/images/case-studies/spatial/6a0a823bb8bf694922cc0509_Clay-GIF-Optimizer.gif": "",
+      "/images/case-studies/spatial/6a0a8229c6bb3502143cecbc_clay.gif": "",
+      "/images/case-studies/spatial/6a0a823b02588a0cb0221289_Sound2-GIF-from-ezgif.gif": "",
+      "/images/case-studies/spatial/6a0a82298a33c4a197f8e5d2_sound.gif": "",
+      "/images/case-studies/spatial/6a0a823b581f9768ba98b6ef_Hand2-GIF-from-ezgif.gif": "",
+      "/images/case-studies/spatial/6a0e820aa45bf9cca08cd35b_MOV-to-MP4-GIF-optimizer.gif": "",
+      "/images/case-studies/spatial/6a0b3e9648e7640c6777cfe0_block-process.gif": "",
+      "/images/case-studies/spatial/6a0b3eb97ce80cb6ba5aac61_IMG_1994.JPG": "",
+      "/images/case-studies/spatial/6a0b3eb9fa57a4d04948ba18_IMG_1993.JPG": "",
+      "/images/case-studies/spatial/6a0b3ebff3bddc6238ddcb67_6f0efe3cb08225882edcb11aca8d56ac_Screenshot-2026-05-18-at-11.46.06-AM.png": "",
+      "/images/case-studies/spatial/6a0b3e96433a073035fb8d61_hand-process1.gif": "",
+      "/images/case-studies/spatial/6a0b3e963fc70887bc91b6f6_hand-process2.gif": "",
+      "/images/case-studies/spatial/6a79e9362b373107fd51e0c6_Screenshot-2026-07-22-at-2.11.04-AM.png": ""
+    },
+    "sourceHash": "c8b23a7fd0c7ed7b8bb45f999a203ec08928c607fc7a1cdd67c9be93878df72c",
+    "intro": {
+      "span": [
+        0,
+        33,
+        1388,
+        1398
+      ],
+      "title": [
+        378,
+        463,
+        472,
+        477
+      ],
+      "duration": [
+        302,
+        320,
+        342,
+        346
+      ],
+      "overview": [
+        477,
+        507,
+        787,
+        791
+      ],
+      "cover": {
+        "image": "/images/case-studies/spatial/6a0ea3b61ed67693be5ca5c7_Convert-to-MP4-May-21-2026.gif",
+        "span": [
+          803,
+          939,
+          939,
+          939
+        ],
+        "alt": ""
+      },
+      "details": [
+        939,
+        960,
+        1337,
+        1343
+      ]
+    },
+    "footer": [
+      11151,
+      11175,
+      11329,
+      11339
+    ]
+  },
+  "levelten-energy": {
+    "slug": "levelten-energy",
+    "title": "LevelTen Energy",
+    "duration": "2022 - 2024",
+    "overview": "Designed 0–1 and scaled core products for enterprise SaaS in renewable energy transactions. Delivered small feature updates, refined complex workflows, enhanced data visualization, and established a scalable design system, while ensuring internal team alignment.",
+    "cover": "/images/case-studies/levelten-energy/695b55b4ccd3c809c8a07c78_lte.png",
+    "details": [
+      {
+        "label": "Role",
+        "body": "Product Design\nDesign System"
+      },
+      {
+        "label": "team",
+        "body": "12 Engs\n3 PMs\n3 Designers"
+      },
+      {
+        "label": "tools",
+        "body": "Figma\nConfluence\nStorybook"
+      }
+    ],
+    "sections": [
+      {
+        "id": "levelten-energy-section-1",
+        "span": [
+          1915,
+          1948,
+          5452,
+          5462
+        ],
+        "fields": {
+          "label": {
+            "value": "new filters and data visualization",
+            "span": [
+              2269,
+              2287,
+              2321,
+              2325
+            ]
+          },
+          "heading": {
+            "value": "Analyze the market and visualize trends better",
+            "span": [
+              2344,
+              2372,
+              2418,
+              2423
+            ]
+          },
+          "body": {
+            "value": "As user demand for more detailed market analysis grew, the existing filter system and charts could no longer support nuanced exploration of trends. I redesigned MarketPulse’s filtering experience to provide more granular, flexible controls while ensuring scalability.",
+            "span": [
+              2429,
+              2463,
+              2730,
+              2734
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/levelten-energy/695b55febc209c41ec993448_Frame-1792346683.png",
+            "span": [
+              2765,
+              3484,
+              3484,
+              3484
+            ],
+            "alt": "",
+            "id": "levelten-energy-section-1-item-1"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/levelten-energy/695b55fed1ba7c4728ce184e_Frame-1792346685.png",
+            "span": [
+              3490,
+              4210,
+              4210,
+              4210
+            ],
+            "alt": "",
+            "id": "levelten-energy-section-1-item-2"
+          },
+          {
+            "kind": "text",
+            "span": [
+              4319,
+              4347,
+              4393,
+              4398
+            ],
+            "text": "Interactive charts for clearer market insights",
+            "id": "levelten-energy-section-1-item-3"
+          },
+          {
+            "kind": "text",
+            "span": [
+              4398,
+              4432,
+              4604,
+              4608
+            ],
+            "text": "Enhanced the data visualization by redesigning the charts with hover-based tooltips and an improved color system, making trends easier to interpret and compare at a glance.",
+            "id": "levelten-energy-section-1-item-4"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/levelten-energy/695b55fe8ef1a46764111009_Frame-1792346684.png",
+            "span": [
+              4682,
+              5401,
+              5401,
+              5401
+            ],
+            "alt": "",
+            "id": "levelten-energy-section-1-item-5"
+          }
+        ]
+      },
+      {
+        "id": "levelten-energy-section-2",
+        "span": [
+          5462,
+          5495,
+          10289,
+          10299
+        ],
+        "fields": {
+          "label": {
+            "value": "0-1 product",
+            "span": [
+              5816,
+              5834,
+              5845,
+              5849
+            ]
+          },
+          "heading": {
+            "value": "Building an energy marketplace for hourly trading",
+            "span": [
+              5849,
+              5877,
+              5926,
+              5931
+            ]
+          },
+          "body": {
+            "value": "GC Marketplace addressed the lack of infrastructure for hourly renewable energy trading. I designed a platform and components that improve transparency through action-oriented service design and timeline-driven status tracking,",
+            "span": [
+              5931,
+              5965,
+              6192,
+              6196
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/levelten-energy/695b586f49c018a2749bdf2b_Frame-1792346686.png",
+            "span": [
+              6227,
+              6946,
+              6946,
+              6946
+            ],
+            "alt": "",
+            "id": "levelten-energy-section-2-item-1"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/levelten-energy/695b586f86029780dd0db52f_Frame-1792346688.png",
+            "span": [
+              6952,
+              7672,
+              7672,
+              7672
+            ],
+            "alt": "",
+            "id": "levelten-energy-section-2-item-2"
+          },
+          {
+            "kind": "text",
+            "span": [
+              7781,
+              7809,
+              7840,
+              7845
+            ],
+            "text": "Setting a new industry standard",
+            "id": "levelten-energy-section-2-item-3"
+          },
+          {
+            "kind": "text",
+            "span": [
+              7845,
+              7879,
+              8103,
+              8107
+            ],
+            "text": "Ensure the workflow is consistent to guide buyers, sellers, and admins through each step, including handling of edge cases. The MVP established a scalable foundation for hourly energy trading and set a new industry standard.",
+            "id": "levelten-energy-section-2-item-4"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/levelten-energy/695b586f543a290c587c05da_Frame-1792346687.png",
+            "span": [
+              8138,
+              8857,
+              8857,
+              8857
+            ],
+            "alt": "",
+            "id": "levelten-energy-section-2-item-5"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/levelten-energy/695b5aeafa2216acb651ef54_64e6885f65bd94110b3a1cc2a5c5361c_Screenshot-2026-01-05-at-1.31.58-AM.png",
+            "span": [
+              8863,
+              10244,
+              10244,
+              10244
+            ],
+            "alt": "",
+            "id": "levelten-energy-section-2-item-6"
+          }
+        ]
+      },
+      {
+        "id": "levelten-energy-section-3",
+        "span": [
+          10299,
+          10351,
+          15709,
+          15719
+        ],
+        "fields": {
+          "label": {
+            "value": "design system",
+            "span": [
+              10676,
+              10694,
+              10707,
+              10711
+            ]
+          },
+          "heading": {
+            "value": "Bridging design and engineering through Storybook",
+            "span": [
+              10711,
+              10739,
+              10788,
+              10793
+            ]
+          },
+          "body": {
+            "value": "LevelTen's design system existed only in Figma and lacked clear documentation, making it difficult for engineers to implement consistently and for designers to scale. I created a true single source of truth by building a coded component library in Storybook.",
+            "span": [
+              10793,
+              10827,
+              11090,
+              11094
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/levelten-energy/6513cb64f37770691399897e_Screenshot-2023-09-25-at-10.47.53-PM.png",
+            "span": [
+              11193,
+              12286,
+              12286,
+              12286
+            ],
+            "alt": "",
+            "id": "levelten-energy-section-3-item-1"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/levelten-energy/6513cb5daf140d429dad3d6a_Group-1685-1-.png",
+            "span": [
+              12409,
+              13295,
+              13295,
+              13295
+            ],
+            "alt": "",
+            "id": "levelten-energy-section-3-item-2"
+          },
+          {
+            "kind": "text",
+            "span": [
+              13414,
+              13442,
+              13493,
+              13498
+            ],
+            "text": "Scaling through accessibility and systemized design",
+            "id": "levelten-energy-section-3-item-3"
+          },
+          {
+            "kind": "text",
+            "span": [
+              13498,
+              13532,
+              13647,
+              13651
+            ],
+            "text": "I also upgraded accessibility to WCAG standards, and documented responsive behaviors, edge cases, and interactions.",
+            "id": "levelten-energy-section-3-item-4"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/levelten-energy/6514ea6ed4118b930a87aaa0_Screenshot-2023-09-27-at-9.50.29-PM.png",
+            "span": [
+              13750,
+              14602,
+              14602,
+              14602
+            ],
+            "alt": "",
+            "id": "levelten-energy-section-3-item-5"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/levelten-energy/6513cb63e79ed9e9ea18433e_Screenshot-2023-07-26-at-12.33.14-AM.png",
+            "span": [
+              14682,
+              15658,
+              15658,
+              15658
+            ],
+            "alt": "",
+            "id": "levelten-energy-section-3-item-6"
+          }
+        ]
+      },
+      {
+        "id": "levelten-energy-section-4",
+        "span": [
+          15719,
+          15752,
+          19024,
+          19034
+        ],
+        "fields": {
+          "label": {
+            "value": "workflow redesign",
+            "span": [
+              16073,
+              16091,
+              16108,
+              16112
+            ]
+          },
+          "heading": {
+            "value": "Streamlining the asset auction workflow",
+            "span": [
+              16112,
+              16140,
+              16179,
+              16184
+            ]
+          },
+          "body": {
+            "value": "The existing asset auction process was manual, opaque, and heavily dependent on LevelTen admins to coordinate communication and data entry. I redesigned it to digitize and automate workflows, centralizing data in tables to improve transparency.",
+            "span": [
+              16184,
+              16218,
+              16462,
+              16466
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/levelten-energy/695b5dad6e49e2173a4f9ac7_Frame-1792346680.png",
+            "span": [
+              16497,
+              17216,
+              17216,
+              17216
+            ],
+            "alt": "",
+            "id": "levelten-energy-section-4-item-1"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/levelten-energy/695b5dad34ef9ccaee2aaa30_Frame-1792346681.png",
+            "span": [
+              17222,
+              17941,
+              17941,
+              17941
+            ],
+            "alt": "",
+            "id": "levelten-energy-section-4-item-2"
+          },
+          {
+            "kind": "text",
+            "span": [
+              18050,
+              18078,
+              18112,
+              18117
+            ],
+            "text": "Enabling participant collaboration",
+            "id": "levelten-energy-section-4-item-3"
+          },
+          {
+            "kind": "text",
+            "span": [
+              18117,
+              18151,
+              18277,
+              18281
+            ],
+            "text": "I also enable direct communication between participants which reduce admin workload and friction across the auction lifecycle.",
+            "id": "levelten-energy-section-4-item-4"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/levelten-energy/695b5dad35ac3103831bb9ac_Frame-1792346682.png",
+            "span": [
+              18287,
+              19006,
+              19006,
+              19006
+            ],
+            "alt": "",
+            "id": "levelten-energy-section-4-item-5"
+          }
+        ]
+      }
+    ],
+    "media": {
+      "/images/case-studies/levelten-energy/695b55b4ccd3c809c8a07c78_lte.png": "",
+      "/images/case-studies/levelten-energy/695b55febc209c41ec993448_Frame-1792346683.png": "",
+      "/images/case-studies/levelten-energy/695b55fed1ba7c4728ce184e_Frame-1792346685.png": "",
+      "/images/case-studies/levelten-energy/695b55fe8ef1a46764111009_Frame-1792346684.png": "",
+      "/images/case-studies/levelten-energy/695b586f49c018a2749bdf2b_Frame-1792346686.png": "",
+      "/images/case-studies/levelten-energy/695b586f86029780dd0db52f_Frame-1792346688.png": "",
+      "/images/case-studies/levelten-energy/695b586f543a290c587c05da_Frame-1792346687.png": "",
+      "/images/case-studies/levelten-energy/695b5aeafa2216acb651ef54_64e6885f65bd94110b3a1cc2a5c5361c_Screenshot-2026-01-05-at-1.31.58-AM.png": "",
+      "/images/case-studies/levelten-energy/6513cb64f37770691399897e_Screenshot-2023-09-25-at-10.47.53-PM.png": "",
+      "/images/case-studies/levelten-energy/6513cb5daf140d429dad3d6a_Group-1685-1-.png": "",
+      "/images/case-studies/levelten-energy/6514ea6ed4118b930a87aaa0_Screenshot-2023-09-27-at-9.50.29-PM.png": "",
+      "/images/case-studies/levelten-energy/6513cb63e79ed9e9ea18433e_Screenshot-2023-07-26-at-12.33.14-AM.png": "",
+      "/images/case-studies/levelten-energy/695b5dad6e49e2173a4f9ac7_Frame-1792346680.png": "",
+      "/images/case-studies/levelten-energy/695b5dad34ef9ccaee2aaa30_Frame-1792346681.png": "",
+      "/images/case-studies/levelten-energy/695b5dad35ac3103831bb9ac_Frame-1792346682.png": ""
+    },
+    "sourceHash": "ba1445575a153955cb490aa29a757297022d65e7342eb6d96fb1c376069556af",
+    "intro": {
+      "span": [
+        0,
+        33,
+        1905,
+        1915
+      ],
+      "title": [
+        367,
+        451,
+        466,
+        471
+      ],
+      "duration": [
+        302,
+        320,
+        331,
+        335
+      ],
+      "overview": [
+        471,
+        501,
+        763,
+        767
+      ],
+      "cover": {
+        "image": "/images/case-studies/levelten-energy/695b55b4ccd3c809c8a07c78_lte.png",
+        "span": [
+          779,
+          1485,
+          1485,
+          1485
+        ],
+        "alt": ""
+      },
+      "details": [
+        1485,
+        1506,
+        1854,
+        1860
+      ]
+    },
+    "footer": [
+      19034,
+      19058,
+      19212,
+      19222
+    ]
+  },
+  "sentimental-cloud": {
+    "slug": "sentimental-cloud",
+    "title": "Sentimental Cloud",
+    "duration": "Soft Robotics / 2026",
+    "overview": "A soft robotic installation that explores how physiological signals can be translated into an ambient and emotional experience through movement, material, and light.",
+    "cover": "/images/case-studies/sentimental-cloud/6a0b8e4e063bd726389d6360_storm2.gif",
+    "details": [
+      {
+        "label": "Role",
+        "body": "Research\nInteraction Design\n3D Fabrication\nHardware Prototyping"
+      },
+      {
+        "label": "Team",
+        "body": "Sukie Wang"
+      },
+      {
+        "label": "tools",
+        "body": "Arduino Micro\nAir Pumps\nFusion 360\n3D Printer\nJavaScript\nSilicone"
+      }
+    ],
+    "sections": [
+      {
+        "id": "sentimental-cloud-section-1",
+        "span": [
+          1326,
+          1359,
+          6623,
+          6633
+        ],
+        "fields": {
+          "label": {
+            "value": "concept",
+            "span": [
+              1599,
+              1617,
+              1624,
+              1628
+            ]
+          },
+          "heading": {
+            "value": "A cloud that feels and reflect your pulse",
+            "span": [
+              1628,
+              1656,
+              1702,
+              1707
+            ]
+          },
+          "body": {
+            "value": "Inspired by prior research showing that soft robotics can influence breathing patterns, emotional states, and a sense of bodily connection through synchronized movement and tactile interaction, Sentimental Cloud explores how physiological signals can be translated into an ambient and emotional experience.",
+            "span": [
+              1707,
+              1741,
+              2053,
+              2057
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "youtube",
+            "span": [
+              2131,
+              2419,
+              2419,
+              2428
+            ],
+            "videoId": "SerEAmFdvAE",
+            "id": "sentimental-cloud-section-1-item-1"
+          },
+          {
+            "kind": "text",
+            "span": [
+              2552,
+              2586,
+              2992,
+              2996
+            ],
+            "text": "Using a pulse sensor, the system maps a participant’s heart rate to different breathing rhythms and weather-inspired lighting conditions, allowing the cloud to visibly “breathe” in response to the body. Through movement, color, and soft material interaction, the project investigates how soft robotics can externalize invisible physiological signals into a tangible and calming atmospheric experience.",
+            "id": "sentimental-cloud-section-1-item-2"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/sentimental-cloud/6a0b959aaa74983206fac0c6_May-18-2026-Screenshot-from-PNG-to-JPG.jpg",
+            "span": [
+              3002,
+              4131,
+              4131,
+              4131
+            ],
+            "alt": "",
+            "id": "sentimental-cloud-section-1-item-3"
+          },
+          {
+            "kind": "text",
+            "span": [
+              4240,
+              4268,
+              4299,
+              4304
+            ],
+            "text": "Clear skies: idle ambient state",
+            "id": "sentimental-cloud-section-1-item-4"
+          },
+          {
+            "kind": "text",
+            "span": [
+              4304,
+              4338,
+              4558,
+              4562
+            ],
+            "text": "Acts as the cloud’s default condition when no pulse is detected. The cloud breathes with a gentle rhythm and slowly transitions between cyan and sky blue light, creating a calm and open atmosphere similar to a clear sky.",
+            "id": "sentimental-cloud-section-1-item-5"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/sentimental-cloud/6a0b8e4efab596bc01e5ca84_default.gif",
+            "span": [
+              4568,
+              4701,
+              4701,
+              4701
+            ],
+            "alt": "",
+            "id": "sentimental-cloud-section-1-item-6"
+          },
+          {
+            "kind": "text",
+            "span": [
+              4810,
+              4838,
+              4879,
+              4884
+            ],
+            "text": "Quiet overcast: slow and reflective state",
+            "id": "sentimental-cloud-section-1-item-7"
+          },
+          {
+            "kind": "text",
+            "span": [
+              4884,
+              4918,
+              5163,
+              5167
+            ],
+            "text": "When the user’s BPM drops below 60, the cloud enters overcast state. The breathing becomes slower and more steady, while soft lilac and white lighting creates a muted and quiet mood. This state is intended to feel still, reflective, and subdued.",
+            "id": "sentimental-cloud-section-1-item-8"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/sentimental-cloud/6a0b8e4e32351aa4aaf21ccc_overcast.gif",
+            "span": [
+              5173,
+              5307,
+              5307,
+              5307
+            ],
+            "alt": "",
+            "id": "sentimental-cloud-section-1-item-9"
+          },
+          {
+            "kind": "text",
+            "span": [
+              5416,
+              5444,
+              5484,
+              5489
+            ],
+            "text": "Warm sunshine: balanced and active state",
+            "id": "sentimental-cloud-section-1-item-10"
+          },
+          {
+            "kind": "text",
+            "span": [
+              5489,
+              5523,
+              5800,
+              5804
+            ],
+            "text": "When the user’s BPM falls within a normal resting range (60–100 BPM), the cloud shifts into sunny state. Warm yellow and orange lighting combined with smooth breathing patterns create a brighter and more energetic atmosphere, representing a balanced and active emotional state.",
+            "id": "sentimental-cloud-section-1-item-11"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/sentimental-cloud/6a0b8e4e77fb8cdbbdfc1986_sunny.gif",
+            "span": [
+              5810,
+              5941,
+              5941,
+              5941
+            ],
+            "alt": "",
+            "id": "sentimental-cloud-section-1-item-12"
+          },
+          {
+            "kind": "text",
+            "span": [
+              6050,
+              6078,
+              6118,
+              6123
+            ],
+            "text": "Electric storm: heightened arousal state",
+            "id": "sentimental-cloud-section-1-item-13"
+          },
+          {
+            "kind": "text",
+            "span": [
+              6123,
+              6157,
+              6437,
+              6441
+            ],
+            "text": "When the user’s BPM rises above 100, the cloud enters storm state. The breathing pattern becomes heavier and more dramatic, while flashing white light simulates lightning. This condition represents heightened arousal, stress, or excitement through a more intense ambient response.",
+            "id": "sentimental-cloud-section-1-item-14"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/sentimental-cloud/6a0b8e4e460b7639f9210bf5_storm.gif",
+            "span": [
+              6447,
+              6578,
+              6578,
+              6578
+            ],
+            "alt": "",
+            "id": "sentimental-cloud-section-1-item-15"
+          }
+        ]
+      },
+      {
+        "id": "sentimental-cloud-section-2",
+        "span": [
+          6633,
+          6666,
+          24836,
+          24846
+        ],
+        "fields": {
+          "label": {
+            "value": "Prototyping process",
+            "span": [
+              6906,
+              6924,
+              6943,
+              6947
+            ]
+          },
+          "heading": {
+            "value": "Exploring mold structures for organic cloud forms",
+            "span": [
+              6947,
+              6975,
+              7024,
+              7029
+            ]
+          },
+          "body": {
+            "value": "We began by experimenting with different mold designs to explore how to recreate the soft and organic form of a cloud. Our initial goal was to make the cloud appear more three-dimensional when inflated, so we started with a two-part mold design where one side contained the patterned air chambers while the other side remained as a flat base.",
+            "span": [
+              7029,
+              7063,
+              7410,
+              7414
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "gallery",
+            "span": [
+              7420,
+              7458,
+              15160,
+              15166
+            ],
+            "gallery": [
+              {
+                "image": "/images/case-studies/sentimental-cloud/6a0be94e71e5d63deb93078e_81e5de14173db93ae115f80f04800a5b_Screenshot-2026-05-19-at-12.38.27-AM.png",
+                "span": [
+                  7458,
+                  8615,
+                  8615,
+                  8615
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/sentimental-cloud/6a0be4faa87c65a6a9c630bf_IMG_2592.JPG",
+                "span": [
+                  8615,
+                  9527,
+                  9527,
+                  9527
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/sentimental-cloud/6a0beb66d7cc744835888455_2c1925f212f30f340ce74ee0f5d167ca_Screenshot-2026-05-19-at-12.47.28-AM.png",
+                "span": [
+                  9527,
+                  10836,
+                  10836,
+                  10836
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/sentimental-cloud/6a0be4fbec74c5b3e6a964bb_IMG_2627.JPG",
+                "span": [
+                  10836,
+                  11689,
+                  11689,
+                  11689
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/sentimental-cloud/6a0be4fa8c060419dcb15f97_IMG_2581.JPG",
+                "span": [
+                  11689,
+                  12542,
+                  12542,
+                  12542
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/sentimental-cloud/6a0be4fbfc32f4709ae299bd_IMG_2901.JPG",
+                "span": [
+                  12542,
+                  13454,
+                  13454,
+                  13454
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/sentimental-cloud/6a0be4fa452e32192b649c56_IMG_3085.JPG",
+                "span": [
+                  13454,
+                  14307,
+                  14307,
+                  14307
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/sentimental-cloud/6a0be4fad9b42b07f197a71a_IMG_3077.JPG",
+                "span": [
+                  14307,
+                  15160,
+                  15160,
+                  15160
+                ],
+                "alt": ""
+              }
+            ],
+            "id": "sentimental-cloud-section-2-item-1"
+          },
+          {
+            "kind": "text",
+            "span": [
+              15275,
+              15303,
+              15348,
+              15353
+            ],
+            "text": "Iterating air chamber shapes and distribution",
+            "id": "sentimental-cloud-section-2-item-2"
+          },
+          {
+            "kind": "text",
+            "span": [
+              15353,
+              15387,
+              15741,
+              15745
+            ],
+            "text": "Through testing, we found that the air chambers could not be too large, as bigger chambers inflated unevenly and lost the cloud-like appearance. Repeatedly arranging peanut-shaped forms in a zigzag pattern created more organic and irregular inflation similar to clouds, while aligned rows caused the chambers to merge together and resemble a human brain.",
+            "id": "sentimental-cloud-section-2-item-3"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/sentimental-cloud/6a0be35d90d5fc81d82b2d9b_IMG2694-ezgif.com-optimize.gif",
+            "span": [
+              15776,
+              15928,
+              15928,
+              15928
+            ],
+            "alt": "",
+            "id": "sentimental-cloud-section-2-item-4"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/sentimental-cloud/6a0be34741635361b2f7f107_MP4-Project-May-18-2026.gif",
+            "span": [
+              15959,
+              16108,
+              16108,
+              16108
+            ],
+            "alt": "",
+            "id": "sentimental-cloud-section-2-item-5"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/sentimental-cloud/6a0be347db27deaba9ce362e_Video-Optimize.gif",
+            "span": [
+              16139,
+              16279,
+              16279,
+              16279
+            ],
+            "alt": "",
+            "id": "sentimental-cloud-section-2-item-6"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/sentimental-cloud/6a0be368aac2eef7745ce3a9_Video-from-Adobe-Express.gif",
+            "span": [
+              16285,
+              16435,
+              16435,
+              16435
+            ],
+            "alt": "",
+            "id": "sentimental-cloud-section-2-item-7"
+          },
+          {
+            "kind": "text",
+            "span": [
+              16544,
+              16572,
+              16620,
+              16625
+            ],
+            "text": "Refining air chamber density and material choice",
+            "id": "sentimental-cloud-section-2-item-8"
+          },
+          {
+            "kind": "text",
+            "span": [
+              16625,
+              16659,
+              17049,
+              17053
+            ],
+            "text": "The spacing and placement of the peanut shapes were important in creating organic air chambers. The pattern could not be too dense while still maintaining enough variation to create a cloud-like inflation form. We also found that the air chamber layer needed a soft, stretchable silicone for better inflation, while the base layer benefited from a harder silicone to prevent overstretching.",
+            "id": "sentimental-cloud-section-2-item-9"
+          },
+          {
+            "kind": "gallery",
+            "span": [
+              17059,
+              17097,
+              21536,
+              21542
+            ],
+            "gallery": [
+              {
+                "image": "/images/case-studies/sentimental-cloud/6a0be4fb2275f491f99f0077_IMG_3618.JPG",
+                "span": [
+                  17097,
+                  17950,
+                  17950,
+                  17950
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/sentimental-cloud/6a0bf9f0142060bed15f8009_IMG_3470.JPG",
+                "span": [
+                  17950,
+                  18861,
+                  18861,
+                  18861
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/sentimental-cloud/6a0bf8f71ca6ace2b4d1a19e_84a674b3f8a5bab437ffceb96ece9740_Screenshot-2026-05-19-at-1.10.46-AM.png",
+                "span": [
+                  18861,
+                  20010,
+                  20010,
+                  20010
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/sentimental-cloud/6a0be36ef5fcf654f57a482d_Video-from-Adobe.gif",
+                "span": [
+                  20010,
+                  20204,
+                  20204,
+                  20204
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/sentimental-cloud/6a0be36f553b65288ff48e62_Video-1-optimized.gif",
+                "span": [
+                  20204,
+                  20341,
+                  20341,
+                  20341
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/sentimental-cloud/6a0be3557f876fb1d1d5cfc9_IMG-3426-optimized.gif",
+                "span": [
+                  20341,
+                  20479,
+                  20479,
+                  20479
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/sentimental-cloud/6a0be3476038f8228f379429_Convert-to-MP4-May-18-2026.gif",
+                "span": [
+                  20479,
+                  20625,
+                  20625,
+                  20625
+                ],
+                "alt": ""
+              },
+              {
+                "image": "/images/case-studies/sentimental-cloud/6a0be4fa0b613111273e67b4_IMG_3084.JPG",
+                "span": [
+                  20625,
+                  21536,
+                  21536,
+                  21536
+                ],
+                "alt": ""
+              }
+            ],
+            "id": "sentimental-cloud-section-2-item-10"
+          },
+          {
+            "kind": "text",
+            "span": [
+              21651,
+              21679,
+              21735,
+              21740
+            ],
+            "text": "Improving cloud visibility through material and lighting",
+            "id": "sentimental-cloud-section-2-item-11"
+          },
+          {
+            "kind": "text",
+            "span": [
+              21740,
+              21774,
+              22145,
+              22149
+            ],
+            "text": "Adding white pigment to the silicone made the cloud more visible and significantly more cloud-like compared to transparent silicone. Lighting placement also played an important role, as stronger lighting helped make the inflation more visible through shadows and highlights on the surface. We found that a bright overhead light source produced the clearest visual effect.",
+            "id": "sentimental-cloud-section-2-item-12"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/sentimental-cloud/6a0be3556142334d4240b32d_IMG-3464-optimized.gif",
+            "span": [
+              22180,
+              22324,
+              22324,
+              22324
+            ],
+            "alt": "",
+            "id": "sentimental-cloud-section-2-item-13"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/sentimental-cloud/6a0be3474b9bfec6ef2553f5_ConverttoMP4May182026-ezgif.com-optimize.gif",
+            "span": [
+              22330,
+              22496,
+              22496,
+              22496
+            ],
+            "alt": "",
+            "id": "sentimental-cloud-section-2-item-14"
+          },
+          {
+            "kind": "text",
+            "span": [
+              22605,
+              22633,
+              22683,
+              22688
+            ],
+            "text": "Reducing noise and improving installation assembly",
+            "id": "sentimental-cloud-section-2-item-15"
+          },
+          {
+            "kind": "text",
+            "span": [
+              22688,
+              22722,
+              23041,
+              23045
+            ],
+            "text": "To reduce mechanical noise, we enclosed the air pumps and valves inside a box. We used translucent white acrylic to diffuse the lighting beneath the cloud and added distance between the LEDs and acrylic for softer light diffusion. The pulse sensor was mounted on a separate acrylic layer to reduce noise from the pumps.",
+            "id": "sentimental-cloud-section-2-item-16"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/sentimental-cloud/6a0bfabbb443178005d079b7_IMG_3498-2.JPG",
+            "span": [
+              23076,
+              23953,
+              23953,
+              23953
+            ],
+            "alt": "",
+            "id": "sentimental-cloud-section-2-item-17"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/sentimental-cloud/6a0bfabbf68ccb3f7251e484_IMG_3484.JPG",
+            "span": [
+              23959,
+              24818,
+              24818,
+              24818
+            ],
+            "alt": "",
+            "id": "sentimental-cloud-section-2-item-18"
+          }
+        ]
+      }
+    ],
+    "media": {
+      "/images/case-studies/sentimental-cloud/6a0b8e4e063bd726389d6360_storm2.gif": "",
+      "/images/case-studies/sentimental-cloud/6a0b959aaa74983206fac0c6_May-18-2026-Screenshot-from-PNG-to-JPG.jpg": "",
+      "/images/case-studies/sentimental-cloud/6a0b8e4efab596bc01e5ca84_default.gif": "",
+      "/images/case-studies/sentimental-cloud/6a0b8e4e32351aa4aaf21ccc_overcast.gif": "",
+      "/images/case-studies/sentimental-cloud/6a0b8e4e77fb8cdbbdfc1986_sunny.gif": "",
+      "/images/case-studies/sentimental-cloud/6a0b8e4e460b7639f9210bf5_storm.gif": "",
+      "/images/case-studies/sentimental-cloud/6a0be94e71e5d63deb93078e_81e5de14173db93ae115f80f04800a5b_Screenshot-2026-05-19-at-12.38.27-AM.png": "",
+      "/images/case-studies/sentimental-cloud/6a0be4faa87c65a6a9c630bf_IMG_2592.JPG": "",
+      "/images/case-studies/sentimental-cloud/6a0beb66d7cc744835888455_2c1925f212f30f340ce74ee0f5d167ca_Screenshot-2026-05-19-at-12.47.28-AM.png": "",
+      "/images/case-studies/sentimental-cloud/6a0be4fbec74c5b3e6a964bb_IMG_2627.JPG": "",
+      "/images/case-studies/sentimental-cloud/6a0be4fa8c060419dcb15f97_IMG_2581.JPG": "",
+      "/images/case-studies/sentimental-cloud/6a0be4fbfc32f4709ae299bd_IMG_2901.JPG": "",
+      "/images/case-studies/sentimental-cloud/6a0be4fa452e32192b649c56_IMG_3085.JPG": "",
+      "/images/case-studies/sentimental-cloud/6a0be4fad9b42b07f197a71a_IMG_3077.JPG": "",
+      "/images/case-studies/sentimental-cloud/6a0be35d90d5fc81d82b2d9b_IMG2694-ezgif.com-optimize.gif": "",
+      "/images/case-studies/sentimental-cloud/6a0be34741635361b2f7f107_MP4-Project-May-18-2026.gif": "",
+      "/images/case-studies/sentimental-cloud/6a0be347db27deaba9ce362e_Video-Optimize.gif": "",
+      "/images/case-studies/sentimental-cloud/6a0be368aac2eef7745ce3a9_Video-from-Adobe-Express.gif": "",
+      "/images/case-studies/sentimental-cloud/6a0be4fb2275f491f99f0077_IMG_3618.JPG": "",
+      "/images/case-studies/sentimental-cloud/6a0bf9f0142060bed15f8009_IMG_3470.JPG": "",
+      "/images/case-studies/sentimental-cloud/6a0bf8f71ca6ace2b4d1a19e_84a674b3f8a5bab437ffceb96ece9740_Screenshot-2026-05-19-at-1.10.46-AM.png": "",
+      "/images/case-studies/sentimental-cloud/6a0be36ef5fcf654f57a482d_Video-from-Adobe.gif": "",
+      "/images/case-studies/sentimental-cloud/6a0be36f553b65288ff48e62_Video-1-optimized.gif": "",
+      "/images/case-studies/sentimental-cloud/6a0be3557f876fb1d1d5cfc9_IMG-3426-optimized.gif": "",
+      "/images/case-studies/sentimental-cloud/6a0be3476038f8228f379429_Convert-to-MP4-May-18-2026.gif": "",
+      "/images/case-studies/sentimental-cloud/6a0be4fa0b613111273e67b4_IMG_3084.JPG": "",
+      "/images/case-studies/sentimental-cloud/6a0be3556142334d4240b32d_IMG-3464-optimized.gif": "",
+      "/images/case-studies/sentimental-cloud/6a0be3474b9bfec6ef2553f5_ConverttoMP4May182026-ezgif.com-optimize.gif": "",
+      "/images/case-studies/sentimental-cloud/6a0bfabbb443178005d079b7_IMG_3498-2.JPG": "",
+      "/images/case-studies/sentimental-cloud/6a0bfabbf68ccb3f7251e484_IMG_3484.JPG": ""
+    },
+    "sourceHash": "e3ef459786e0706f0f7d03f8bf453671fe7cf6b15d99b08064822f520378fab0",
+    "intro": {
+      "span": [
+        0,
+        33,
+        1316,
+        1326
+      ],
+      "title": [
+        376,
+        461,
+        478,
+        483
+      ],
+      "duration": [
+        302,
+        320,
+        340,
+        344
+      ],
+      "overview": [
+        483,
+        513,
+        678,
+        682
+      ],
+      "cover": {
+        "image": "/images/case-studies/sentimental-cloud/6a0b8e4e063bd726389d6360_storm2.gif",
+        "span": [
+          694,
+          820,
+          820,
+          820
+        ],
+        "alt": ""
+      },
+      "details": [
+        820,
+        841,
+        1265,
+        1271
+      ]
+    },
+    "footer": [
+      24846,
+      24870,
+      25024,
+      25034
+    ]
+  },
+  "noya": {
+    "slug": "noya",
+    "title": "Noya",
+    "duration": "May - Aug 2025",
+    "overview": "Led product and brand design at Noya, defining the north star vision and designing early products that validated product–market fit. My work established the product foundation, brand narrative, and a scalable visual system for long-term growth.",
+    "cover": "/images/case-studies/noya/694773bdaf84227880f9713b_temp.png",
+    "details": [
+      {
+        "label": "Role",
+        "body": "Product Design\nVisual Design\nAnimation"
+      },
+      {
+        "label": "Team",
+        "body": "Devin Abbott"
+      },
+      {
+        "label": "tools",
+        "body": "Figma\nLottielab"
+      }
+    ],
+    "sections": [
+      {
+        "id": "noya-section-1",
+        "span": [
+          1714,
+          1764,
+          9006,
+          9016
+        ],
+        "fields": {
+          "label": {
+            "value": "new landing page",
+            "span": [
+              2004,
+              2022,
+              2038,
+              2042
+            ]
+          },
+          "heading": {
+            "value": "New value proposition",
+            "span": [
+              2042,
+              2070,
+              2091,
+              2096
+            ]
+          },
+          "body": {
+            "value": "We pivoted Noya’s value proposition to be a modular AI workspace where users can build, evolve, and maintain products over time. The new design highlights Noya’s composability and connected tools.",
+            "span": [
+              2096,
+              2130,
+              2326,
+              2330
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/noya/69470f84c5a364accbf85df7_1440px.png",
+            "span": [
+              2404,
+              2984,
+              2984,
+              2984
+            ],
+            "alt": "",
+            "id": "noya-section-1-item-1"
+          },
+          {
+            "kind": "text",
+            "span": [
+              3099,
+              3127,
+              3155,
+              3160
+            ],
+            "text": "Defining the visual language",
+            "id": "noya-section-1-item-2"
+          },
+          {
+            "kind": "text",
+            "span": [
+              3160,
+              3194,
+              3328,
+              3332
+            ],
+            "text": "We wanted Noya to feel vibrant, expressive, and modular, so I developed an illustration style that reflects the system’s flexibility.",
+            "id": "noya-section-1-item-3"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/noya/69479abcbc5231bc157bdd49_Screenshot-2025-12-21-at-1.58.59-AM.png",
+            "span": [
+              3431,
+              4424,
+              4424,
+              4424
+            ],
+            "alt": "",
+            "id": "noya-section-1-item-4"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/noya/69479c03aadaa07f746ad0c5_07583b6c613c248076948b531905cd95_Screenshot-2025-12-21-at-2.03.22-AM.png",
+            "span": [
+              4547,
+              5699,
+              5699,
+              5699
+            ],
+            "alt": "",
+            "id": "noya-section-1-item-5"
+          },
+          {
+            "kind": "text",
+            "span": [
+              5857,
+              5885,
+              5927,
+              5932
+            ],
+            "text": "Bringing the ecosystem to life with motion",
+            "id": "noya-section-1-item-6"
+          },
+          {
+            "kind": "text",
+            "span": [
+              5932,
+              5966,
+              6085,
+              6089
+            ],
+            "text": "Showing how Noya’s tools connect as one system through animation, making modularity feel concrete rather than abstract.",
+            "id": "noya-section-1-item-7"
+          },
+          {
+            "kind": "text",
+            "span": [
+              6535,
+              6563,
+              6593,
+              6598
+            ],
+            "text": "Introducing tools, efficiently",
+            "id": "noya-section-1-item-8"
+          },
+          {
+            "kind": "text",
+            "span": [
+              6598,
+              6632,
+              6790,
+              6794
+            ],
+            "text": "Modular layout that introduces each tool through concise taglines and contextual examples, helping users understand their role without breaking the page flow.",
+            "id": "noya-section-1-item-9"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/noya/694715f5c4d9abb898bb5c9b_b824cc6b34d3a0a6baac79d9909d542d_tools.gif",
+            "span": [
+              6868,
+              7027,
+              7027,
+              7027
+            ],
+            "alt": "",
+            "id": "noya-section-1-item-10"
+          },
+          {
+            "kind": "text",
+            "span": [
+              7185,
+              7213,
+              7253,
+              7258
+            ],
+            "text": "Maintain visual consistency across pages",
+            "id": "noya-section-1-item-11"
+          },
+          {
+            "kind": "text",
+            "span": [
+              7258,
+              7292,
+              7449,
+              7453
+            ],
+            "text": "To maintain visual cohesion, we used Noya’s own Vector Art tool to generate blog graphics, reinforcing the idea that the product can power its own marketing.",
+            "id": "noya-section-1-item-12"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/noya/694721b29d75d02ec7fcb725_Slide-16_9---1.png",
+            "span": [
+              7484,
+              8288,
+              8288,
+              8288
+            ],
+            "alt": "",
+            "id": "noya-section-1-item-13"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/noya/69471e73b3aaa974696f4369_blog.png",
+            "span": [
+              8294,
+              8934,
+              8934,
+              8934
+            ],
+            "alt": "",
+            "id": "noya-section-1-item-14"
+          }
+        ]
+      },
+      {
+        "id": "noya-section-2",
+        "span": [
+          9016,
+          9049,
+          13361,
+          13371
+        ],
+        "fields": {
+          "label": {
+            "value": "new workspace",
+            "span": [
+              9289,
+              9307,
+              9320,
+              9324
+            ]
+          },
+          "heading": {
+            "value": "Design a more unified product homepage",
+            "span": [
+              9324,
+              9352,
+              9390,
+              9395
+            ]
+          },
+          "body": {
+            "value": "Restructured the homepage to be more like an all-in-one AI workspace that supports building, evolving, and maintaining products over time.",
+            "span": [
+              9395,
+              9429,
+              9567,
+              9571
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/noya/69476e4cba8cd19b086c5e12_f1896569d275f4ecc7b706dc3618a581_home.png",
+            "span": [
+              9577,
+              10367,
+              10367,
+              10367
+            ],
+            "alt": "",
+            "id": "noya-section-2-item-1"
+          },
+          {
+            "kind": "text",
+            "span": [
+              10476,
+              10504,
+              10533,
+              10538
+            ],
+            "text": "Reframing tools as file types",
+            "id": "noya-section-2-item-2"
+          },
+          {
+            "kind": "text",
+            "span": [
+              10538,
+              10572,
+              10750,
+              10754
+            ],
+            "text": "To support scale and clarity, I introduced a model where each tool is represented as a file type, surfaced through both a persistent side navigation and the “Add New File” menu.",
+            "id": "noya-section-2-item-3"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/noya/69477b14c88ac46d758a65c1_050ea6aa25a8092d08bf588715070e58_file.png",
+            "span": [
+              10760,
+              11550,
+              11550,
+              11550
+            ],
+            "alt": "",
+            "id": "noya-section-2-item-4"
+          },
+          {
+            "kind": "text",
+            "span": [
+              11659,
+              11687,
+              11724,
+              11729
+            ],
+            "text": "Bringing tools and templates together",
+            "id": "noya-section-2-item-5"
+          },
+          {
+            "kind": "text",
+            "span": [
+              11729,
+              11763,
+              11913,
+              11917
+            ],
+            "text": "By combining tools and templates on the same page, we help users see how starting points (templates) and building blocks (tools) can be used together.",
+            "id": "noya-section-2-item-6"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/noya/694773bdaf84227880f9713b_temp.png",
+            "span": [
+              11948,
+              12514,
+              12514,
+              12514
+            ],
+            "alt": "",
+            "id": "noya-section-2-item-7"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/noya/6947778c1b782b6ff118088d_b4c7702f803f8ce968fd86702c851afe_temp2.png",
+            "span": [
+              12520,
+              13316,
+              13316,
+              13316
+            ],
+            "alt": "",
+            "id": "noya-section-2-item-8"
+          }
+        ]
+      },
+      {
+        "id": "noya-section-3",
+        "span": [
+          13371,
+          13404,
+          19898,
+          19908
+        ],
+        "fields": {
+          "label": {
+            "value": "new tool",
+            "span": [
+              13644,
+              13662,
+              13670,
+              13674
+            ]
+          },
+          "heading": {
+            "value": "Building whiteboard with integration in mind",
+            "span": [
+              13674,
+              13702,
+              13746,
+              13751
+            ]
+          },
+          "body": {
+            "value": "Whiteboard provides essential features and serves as the first surface for integrating multiple Noya tools in one workspace.",
+            "span": [
+              13751,
+              13785,
+              13909,
+              13913
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/noya/6947986d2363a9c2aa29cd80_whiteboard.png",
+            "span": [
+              13919,
+              14520,
+              14520,
+              14520
+            ],
+            "alt": "",
+            "id": "noya-section-3-item-1"
+          },
+          {
+            "kind": "text",
+            "span": [
+              14629,
+              14657,
+              14695,
+              14700
+            ],
+            "text": "A modular, familiar editing experience",
+            "id": "noya-section-3-item-2"
+          },
+          {
+            "kind": "text",
+            "span": [
+              14700,
+              14734,
+              14887,
+              14891
+            ],
+            "text": "I designed the whiteboard editor to be familiar, modular, and lightweight. It is easy to express ideas quickly while remaining flexible enough to evolve.",
+            "id": "noya-section-3-item-3"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/noya/69478cdd2ae7a4e3013d140b_e0de723bf01f9fb4d3c4526a08e53b13_Screenshot-2025-12-21-at-12.59.45-AM.png",
+            "span": [
+              14990,
+              15872,
+              15872,
+              15872
+            ],
+            "alt": "",
+            "id": "noya-section-3-item-4"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/noya/69478a3728e360b8872b8a26_Screenshot-2025-12-21-at-12.44.56-AM.png",
+            "span": [
+              16020,
+              16810,
+              16810,
+              16810
+            ],
+            "alt": "",
+            "id": "noya-section-3-item-5"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/noya/69478a375876160de549c7cf_Screenshot-2025-12-21-at-12.48.17-AM.png",
+            "span": [
+              16933,
+              17723,
+              17723,
+              17723
+            ],
+            "alt": "",
+            "id": "noya-section-3-item-6"
+          },
+          {
+            "kind": "text",
+            "span": [
+              17881,
+              17909,
+              17946,
+              17951
+            ],
+            "text": "Embedding tools directly inside files",
+            "id": "noya-section-3-item-7"
+          },
+          {
+            "kind": "text",
+            "span": [
+              17951,
+              17985,
+              18108,
+              18112
+            ],
+            "text": "We introduced an \"Add New File\" system that lets users embed other tools or templates directly within their file.",
+            "id": "noya-section-3-item-8"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/noya/6947949c9e236cb84bc5520b_embed.png",
+            "span": [
+              18143,
+              18716,
+              18716,
+              18716
+            ],
+            "alt": "",
+            "id": "noya-section-3-item-9"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/noya/694794e51ed84e4ff7dad3f2_20ecfba1a619d7fce9974b7faeaf871e_Screenshot-2025-12-21-at-1.33.47-AM.png",
+            "span": [
+              18790,
+              19804,
+              19804,
+              19804
+            ],
+            "alt": "",
+            "id": "noya-section-3-item-10"
+          }
+        ]
+      },
+      {
+        "id": "noya-section-4",
+        "span": [
+          19908,
+          19941,
+          23912,
+          23922
+        ],
+        "fields": {
+          "label": {
+            "value": "new tool",
+            "span": [
+              20181,
+              20199,
+              20207,
+              20211
+            ]
+          },
+          "heading": {
+            "value": "A lightweight approach to web editor",
+            "span": [
+              20211,
+              20239,
+              20275,
+              20280
+            ]
+          },
+          "body": {
+            "value": "For the Website Builder, we prioritized speed and ease of publishing. The editing experience is intentionally simple and modular, allowing users to assemble content quickly without friction.",
+            "span": [
+              20280,
+              20314,
+              20504,
+              20508
+            ]
+          }
+        },
+        "items": [
+          {
+            "kind": "image",
+            "image": "/images/case-studies/noya/6947a2bec2b44a8b69b4bba4_web1.png",
+            "span": [
+              20539,
+              21105,
+              21105,
+              21105
+            ],
+            "alt": "",
+            "id": "noya-section-4-item-1"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/noya/6947a36a8a8f49da7d5f0134_Screenshot-2025-12-21-at-2.34.00-AM.png",
+            "span": [
+              21204,
+              21987,
+              21987,
+              21987
+            ],
+            "alt": "",
+            "id": "noya-section-4-item-2"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/noya/6947a36d86750f58aa522b27_1d26aa7696bfe0d835c4a16b7eda98ce_Screenshot-2025-12-21-at-2.35.02-AM.png",
+            "span": [
+              22135,
+              23149,
+              23149,
+              23149
+            ],
+            "alt": "",
+            "id": "noya-section-4-item-3"
+          },
+          {
+            "kind": "image",
+            "image": "/images/case-studies/noya/6947a3b8a5a8aabcdbd73bce_Screenshot-2025-12-21-at-2.37.22-AM.png",
+            "span": [
+              23272,
+              23845,
+              23845,
+              23845
+            ],
+            "alt": "",
+            "id": "noya-section-4-item-4"
+          }
+        ]
+      }
+    ],
+    "media": {
+      "/images/case-studies/noya/694773bdaf84227880f9713b_temp.png": "",
+      "/images/case-studies/noya/69470f84c5a364accbf85df7_1440px.png": "",
+      "/images/case-studies/noya/69479abcbc5231bc157bdd49_Screenshot-2025-12-21-at-1.58.59-AM.png": "",
+      "/images/case-studies/noya/69479c03aadaa07f746ad0c5_07583b6c613c248076948b531905cd95_Screenshot-2025-12-21-at-2.03.22-AM.png": "",
+      "/images/case-studies/noya/694715f5c4d9abb898bb5c9b_b824cc6b34d3a0a6baac79d9909d542d_tools.gif": "",
+      "/images/case-studies/noya/694721b29d75d02ec7fcb725_Slide-16_9---1.png": "",
+      "/images/case-studies/noya/69471e73b3aaa974696f4369_blog.png": "",
+      "/images/case-studies/noya/69476e4cba8cd19b086c5e12_f1896569d275f4ecc7b706dc3618a581_home.png": "",
+      "/images/case-studies/noya/69477b14c88ac46d758a65c1_050ea6aa25a8092d08bf588715070e58_file.png": "",
+      "/images/case-studies/noya/6947778c1b782b6ff118088d_b4c7702f803f8ce968fd86702c851afe_temp2.png": "",
+      "/images/case-studies/noya/6947986d2363a9c2aa29cd80_whiteboard.png": "",
+      "/images/case-studies/noya/69478cdd2ae7a4e3013d140b_e0de723bf01f9fb4d3c4526a08e53b13_Screenshot-2025-12-21-at-12.59.45-AM.png": "",
+      "/images/case-studies/noya/69478a3728e360b8872b8a26_Screenshot-2025-12-21-at-12.44.56-AM.png": "",
+      "/images/case-studies/noya/69478a375876160de549c7cf_Screenshot-2025-12-21-at-12.48.17-AM.png": "",
+      "/images/case-studies/noya/6947949c9e236cb84bc5520b_embed.png": "",
+      "/images/case-studies/noya/694794e51ed84e4ff7dad3f2_20ecfba1a619d7fce9974b7faeaf871e_Screenshot-2025-12-21-at-1.33.47-AM.png": "",
+      "/images/case-studies/noya/6947a2bec2b44a8b69b4bba4_web1.png": "",
+      "/images/case-studies/noya/6947a36a8a8f49da7d5f0134_Screenshot-2025-12-21-at-2.34.00-AM.png": "",
+      "/images/case-studies/noya/6947a36d86750f58aa522b27_1d26aa7696bfe0d835c4a16b7eda98ce_Screenshot-2025-12-21-at-2.35.02-AM.png": "",
+      "/images/case-studies/noya/6947a3b8a5a8aabcdbd73bce_Screenshot-2025-12-21-at-2.37.22-AM.png": ""
+    },
+    "sourceHash": "ebcbd2b4da03548e50c8f4254bfa04a0396e2a10fb23b653550ccd6071b6c8d0",
+    "intro": {
+      "span": [
+        0,
+        33,
+        1704,
+        1714
+      ],
+      "title": [
+        370,
+        455,
+        459,
+        464
+      ],
+      "duration": [
+        302,
+        320,
+        334,
+        338
+      ],
+      "overview": [
+        464,
+        494,
+        738,
+        742
+      ],
+      "cover": {
+        "image": "/images/case-studies/noya/694773bdaf84227880f9713b_temp.png",
+        "span": [
+          754,
+          1306,
+          1306,
+          1306
+        ],
+        "alt": ""
+      },
+      "details": [
+        1306,
+        1327,
+        1653,
+        1659
+      ]
+    },
+    "footer": [
+      23922,
+      23946,
+      24100,
+      24110
+    ]
+  }
+}

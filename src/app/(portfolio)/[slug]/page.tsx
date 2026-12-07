@@ -1,3 +1,10 @@
+import { EditorialStudy } from "@/components/EditorialStudy";
+import { renderImportedCaseStudy } from "@/components/renderImportedCaseStudy";
+import { editorialImports } from "@/content/case-studies/editorial-import";
+import { isNewCaseStudySlug } from "@/content/case-studies/slug";
+import { isPayloadPilotEnabled } from "@/payload-pilot";
+import { connection } from "next/server";
+import { cache } from "react";
 import { CaseStudyHtml } from "@/components/CaseStudyHtml";
 import {
   caseStudySlugs,
@@ -19,7 +26,31 @@ const titles: Record<CaseStudySlug, string> = {
   noya: "Noya",
 };
 
-function loadCaseStudyHtml(slug: string) {
+const getCaseStudy = cache(async (slug: string) => {
+  if (!isPayloadPilotEnabled()) return undefined;
+  await connection();
+
+  try {
+    const [{ getPayload }, { default: config }] = await Promise.all([
+      import("payload"),
+      import("@/payload.config"),
+    ]);
+    const payload = await getPayload({ config });
+    const { docs } = await payload.find({
+      collection: "case-studies",
+      where: { slug: { equals: slug } },
+      depth: 1,
+      limit: 1,
+      overrideAccess: true,
+    });
+    return docs[0];
+  } catch {
+    console.error(`Could not load case study ${slug} from Payload.`);
+    return undefined;
+  }
+});
+
+function loadCaseStudyHtml(slug: CaseStudySlug) {
   const path = join(process.cwd(), "src/content/case-studies", `${slug}.html`);
   try {
     return readFileSync(path, "utf8");
@@ -38,8 +69,9 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  if (!isCaseStudySlug(slug)) return {};
-  return { title: titles[slug] };
+  if (!isCaseStudySlug(slug) && !isNewCaseStudySlug(slug)) return {};
+  const study = await getCaseStudy(slug);
+  return { title: study?.title ?? (isCaseStudySlug(slug) ? titles[slug] : undefined) };
 }
 
 export default async function CaseStudyPage({
@@ -48,10 +80,17 @@ export default async function CaseStudyPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  if (!isCaseStudySlug(slug)) notFound();
+  const imported = isCaseStudySlug(slug);
+  if (!imported && !isNewCaseStudySlug(slug)) notFound();
+
+  const study = await getCaseStudy(slug);
+  if (study && (!imported || slug === "feltspace")) return <EditorialStudy study={study} />;
+  if (!imported) notFound();
 
   const html = loadCaseStudyHtml(slug);
   if (!html) notFound();
 
-  return <CaseStudyHtml title={titles[slug]} html={html} />;
+  const original = editorialImports[slug];
+  const content = study && original ? renderImportedCaseStudy(html, study, original) : html;
+  return <CaseStudyHtml title={study?.title ?? titles[slug]} html={content} />;
 }

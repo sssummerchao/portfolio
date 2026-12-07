@@ -191,13 +191,13 @@ export interface CaseStudy {
     | null;
   sections?:
     | {
-        layout: 'features' | 'challenges';
+        layout: 'features' | 'challenges' | 'editorial';
         /**
          * The short line displayed above the section title on the page.
          */
         label?: string | null;
-        heading: string;
-        body: string;
+        heading?: string | null;
+        body?: string | null;
         image?: (number | null) | Media;
         features?:
           | {
@@ -212,6 +212,30 @@ export interface CaseStudy {
               heading: string;
               body: string;
               image: number | Media;
+              id?: string | null;
+            }[]
+          | null;
+        content?:
+          | {
+              heading?: string | null;
+              body?: string | null;
+              items?:
+                | {
+                    kind: 'text' | 'image' | 'gallery' | 'link' | 'youtube';
+                    text?: string | null;
+                    image?: (number | null) | Media;
+                    gallery?:
+                      | {
+                          image: number | Media;
+                          id?: string | null;
+                        }[]
+                      | null;
+                    label?: string | null;
+                    url?: string | null;
+                    videoId?: string | null;
+                    id?: string | null;
+                  }[]
+                | null;
               id?: string | null;
             }[]
           | null;
@@ -380,6 +404,30 @@ export interface CaseStudiesSelect<T extends boolean = true> {
               heading?: T;
               body?: T;
               image?: T;
+              id?: T;
+            };
+        content?:
+          | T
+          | {
+              heading?: T;
+              body?: T;
+              items?:
+                | T
+                | {
+                    kind?: T;
+                    text?: T;
+                    image?: T;
+                    gallery?:
+                      | T
+                      | {
+                          image?: T;
+                          id?: T;
+                        };
+                    label?: T;
+                    url?: T;
+                    videoId?: T;
+                    id?: T;
+                  };
               id?: T;
             };
         id?: T;

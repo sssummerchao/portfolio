@@ -51,6 +51,8 @@ export const media: CollectionConfig = {
               { "sections.image": { equals: id } },
               { "sections.features.image": { equals: id } },
               { "sections.challenges.image": { equals: id } },
+              { "sections.content.items.image": { equals: id } },
+              { "sections.content.items.gallery.image": { equals: id } },
             ],
           },
         });

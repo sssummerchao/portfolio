@@ -1,4 +1,6 @@
 import type { CollectionConfig, Field } from "payload";
+import { editorialContent } from "./case-study-editorial.ts";
+import { isNewCaseStudySlug } from "../content/case-studies/slug.ts";
 
 const label: Field = {
   name: "label",
@@ -25,7 +27,7 @@ const features: Field = {
   labels: { singular: "Feature", plural: "Features" },
   admin: {
     ...cardRows,
-    condition: (_, section) => section.layout !== "challenges",
+    condition: (_, section) => section.layout === "features",
   },
   fields: [cardTitle, body, image],
 };
@@ -42,17 +44,31 @@ const challenges: Field = {
 
 export const caseStudies: CollectionConfig = {
   slug: "case-studies",
-  admin: { useAsTitle: "title" },
+  admin: {
+    useAsTitle: "title",
+    preview: (doc) => doc.slug ? `/${doc.slug}` : null,
+  },
   access: {
     read: ({ req }) => Boolean(req.user),
     update: ({ req }) => Boolean(req.user),
-    // The pilot seeds the only record that has a matching page layout.
-    create: () => false,
+    create: ({ req }) => Boolean(req.user),
     delete: () => false,
   },
   fields: [
-    { name: "slug", type: "text", unique: true, required: true, admin: { readOnly: true }, access: { update: () => false } },
     { name: "title", type: "text", required: true },
+    {
+      name: "slug",
+      label: "URL slug",
+      type: "text",
+      unique: true,
+      required: true,
+      admin: { description: "Use lowercase letters, numbers, and hyphens, such as my-project. This sets the URL when you create the case study." },
+      access: { update: () => false },
+      validate: (value: unknown, { operation }: { operation?: string }) =>
+        operation !== "create" || isNewCaseStudySlug(value)
+          ? true
+          : "Enter an available URL slug of up to 60 lowercase letters, numbers, and hyphens.",
+    },
     { name: "duration", label: "Duration and year", type: "text", required: true },
     { name: "overview", type: "textarea", required: true },
     { ...image, name: "cover" },
@@ -72,18 +88,23 @@ export const caseStudies: CollectionConfig = {
           name: "layout",
           type: "select",
           required: true,
-          defaultValue: "features",
+          filterOptions: ({ data, options }) => options.filter((option) => {
+            const value = typeof option === "string" ? option : option.value;
+            return (value === "editorial") === (data.slug !== "qlo");
+          }),
           options: [
             { label: "Features", value: "features" },
             { label: "Challenges", value: "challenges" },
+            { label: "Editorial", value: "editorial" },
           ],
         },
         { ...label, required: false },
-        heading,
-        body,
-        { ...image, required: false },
+        { ...heading, required: false },
+        { ...body, required: false },
+        { ...image, required: false, admin: { condition: (_, section) => section.layout !== "editorial" } },
         features,
         challenges,
+        editorialContent,
       ],
     },
   ],

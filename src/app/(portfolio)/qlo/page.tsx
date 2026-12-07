@@ -64,9 +64,9 @@ function StudySection({
 }: {
   section: {
     label?: string | null;
-    heading: string;
-    body: string;
-    layout: "features" | "challenges";
+    heading?: string | null;
+    body?: string | null;
+    layout: "features" | "challenges" | "editorial";
     image?: StudyImage;
     features?: SectionCard[] | null;
     challenges?: SectionCard[] | null;
